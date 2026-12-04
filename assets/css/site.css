@@ -816,3 +816,18 @@ small, .muted { color: var(--gris); }
 .mng__all summary { cursor: pointer; color: var(--rojo); font-weight: 600; }
 .mng__all p { margin: 10px 0; color: var(--gris); }
 @media (max-width: 900px) { .mng { grid-template-columns: 1fr; gap: 28px; } }
+
+/* ---------- Datos de gasolina dentro de los artículos ---------- */
+.fw { margin: 26px 0; padding: 18px 18px 14px; border: 1px solid var(--linea); border-radius: 16px; background: #fff; }
+.fw__title { font-family: var(--display); font-weight: 800; font-size: 18px; margin: 0 0 10px; color: var(--tinta); }
+.fw__table { width: 100%; border-collapse: collapse; font-size: 15px; font-variant-numeric: tabular-nums; }
+.fw__table th, .fw__table td { text-align: left; padding: 9px 10px 9px 0; border-bottom: 1px solid var(--linea); vertical-align: top; }
+.fw__table thead th { font-size: 13px; font-weight: 600; color: var(--gris); }
+.fw__table tbody th { font-weight: 700; }
+.fw__table small { display: block; font-size: 12.5px; color: var(--gris); font-weight: 500; }
+.fw__table small.is-down, .fw__table small.is-up { display: inline; }
+.fw__table tr.is-best th { color: var(--azul); }
+.fw__table--long tbody tr:nth-child(odd) { background: var(--niebla); }
+.fw__tag { display: inline-block; margin-left: 6px; padding: 1px 8px; border-radius: 999px; background: var(--amarillo); color: var(--tinta); font-size: 12px; font-weight: 700; }
+.fw__note { margin: 10px 0 0; font-size: 13.5px; color: var(--gris); }
+.prose .fw table { margin: 0; }

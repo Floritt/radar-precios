@@ -8,6 +8,7 @@ require_once APP . '/lib/Parsedown.php';
  * Atajos disponibles, cada uno en su propia línea:
  *   [producto:slug-del-producto]         Ficha con precio y botones de compra
  *   [comparativa:slug-uno,slug-dos,...]  Tabla comparando varios productos
+ *   [gasolina:hoy|dias|meses|anio|provincias|marcas|ciudades|deposito]  Datos de gasolina al día
  */
 function render_markdown(?string $text): string
 {
@@ -31,6 +32,14 @@ function render_markdown(?string $text): string
             }
         }
         return $items ? view('partials/compare-table', ['items' => $items]) : '';
+    }, $html) ?? $html;
+
+    // [gasolina:hoy], [gasolina:dias]...: datos de gasolina calculados al abrir la página.
+    $html = preg_replace_callback('~<p>\[gasolina:([a-z]+)\]</p>~', function ($m) {
+        if (!in_array($m[1], FUEL_WIDGETS, true) || !($d = fuel_widget_data($m[1]))) {
+            return '';
+        }
+        return view('partials/fuel-widget', ['type' => $m[1], 'd' => $d]);
     }, $html) ?? $html;
 
     // [amazon:búsqueda|Texto del botón]: solo en su párrafo es un botón; dentro de una frase, un enlace.

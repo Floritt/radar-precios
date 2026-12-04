@@ -736,3 +736,124 @@ function fuel_build_day(array $list, string $day): array
     }
     return [array_values($daily), $stats];
 }
+
+/* ---------- Datos para los artículos: [gasolina:hoy], [gasolina:dias], [gasolina:meses], ... ---------- */
+
+const FUEL_WIDGETS = ['hoy', 'dias', 'meses', 'anio', 'provincias', 'marcas', 'ciudades', 'deposito'];
+
+/** Datos de un bloque de gasolina para un artículo, o null si no hay datos. Se calculan al mostrar la página. */
+function fuel_widget_data(string $type): ?array
+{
+    if (!fuel_enabled()) {
+        return null;
+    }
+    $last = substr((string) val('SELECT MAX(day) FROM fuel_stats WHERE province_id = 0'), 0, 10);
+    if ($last === '') {
+        return null;
+    }
+    switch ($type) {
+        case 'hoy':
+            $rows = [];
+            foreach (FUELS_MAIN as $f) {
+                $now = fuel_avg_on(0, $f, $last);
+                $week = fuel_avg_on(0, $f, date('Y-m-d', strtotime($last . ' -7 days')));
+                $min = val('SELECT MIN(' . $f . ') FROM fuel_stations s WHERE active = 1 AND ' . fuel_low_tax_where(false));
+                $rows[] = ['fuel' => $f, 'avg' => $now, 'diff7' => $now !== null && $week !== null ? $now - $week : null, 'min' => $min !== null ? (float) $min : null];
+            }
+            return ['day' => $last, 'rows' => $rows];
+
+        case 'dias':
+            // Diferencia media de cada día de la semana con la media de su propia semana (lunes a domingo), en el último año.
+            $out = [];
+            foreach (['g95', 'diesel'] as $f) {
+                $byWeek = [];
+                foreach (rows("SELECT day, avg FROM fuel_stats WHERE province_id = 0 AND fuel = ? AND day > ? ORDER BY day", [$f, date('Y-m-d', strtotime($last . ' -371 days'))]) as $r) {
+                    $t = strtotime(substr((string) $r['day'], 0, 10));
+                    $byWeek[date('o-W', $t)][(int) date('N', $t)] = (float) $r['avg'];
+                }
+                $sum = array_fill(1, 7, 0.0);
+                $n = 0;
+                foreach ($byWeek as $days) {
+                    if (count($days) < 7) {
+                        continue;
+                    }
+                    $mean = array_sum($days) / 7;
+                    foreach ($days as $d => $v) {
+                        $sum[$d] += $v - $mean;
+                    }
+                    $n++;
+                }
+                $out[$f] = $n ? array_map(fn ($v) => $v / $n, $sum) : null;
+                $out['weeks'] = $n;
+            }
+            return $out['g95'] ? ['day' => $last, 'g95' => $out['g95'], 'diesel' => $out['diesel'], 'weeks' => $out['weeks']] : null;
+
+        case 'meses':
+            $year = substr($last, 0, 4);
+            $months = [];
+            foreach (rows("SELECT day, fuel, avg FROM fuel_stats WHERE province_id = 0 AND day >= ? AND fuel IN ('g95', 'diesel', 'g98')", [$year . '-01-01']) as $r) {
+                $m = (int) substr((string) $r['day'], 5, 2);
+                $months[$m][$r['fuel']][] = (float) $r['avg'];
+            }
+            ksort($months);
+            $rows = [];
+            foreach ($months as $m => $fuels) {
+                $row = ['month' => $m];
+                foreach (FUELS_MAIN as $f) {
+                    $row[$f] = isset($fuels[$f]) ? array_sum($fuels[$f]) / count($fuels[$f]) : null;
+                }
+                $rows[] = $row;
+            }
+            return $rows ? ['day' => $last, 'year' => $year, 'rows' => $rows] : null;
+
+        case 'anio':
+            $year = substr($last, 0, 4);
+            $rows = [];
+            foreach (FUELS_MAIN as $f) {
+                $lo = row("SELECT day, avg FROM fuel_stats WHERE province_id = 0 AND fuel = ? AND day >= ? ORDER BY avg ASC, day ASC LIMIT 1", [$f, $year . '-01-01']);
+                $hi = row("SELECT day, avg FROM fuel_stats WHERE province_id = 0 AND fuel = ? AND day >= ? ORDER BY avg DESC, day ASC LIMIT 1", [$f, $year . '-01-01']);
+                $first = row("SELECT day, avg FROM fuel_stats WHERE province_id = 0 AND fuel = ? AND day >= ? ORDER BY day ASC LIMIT 1", [$f, $year . '-01-01']);
+                if ($lo && $hi && $first) {
+                    $rows[] = ['fuel' => $f, 'first' => $first, 'lo' => $lo, 'hi' => $hi, 'now' => fuel_avg_on(0, $f, $last)];
+                }
+            }
+            return $rows ? ['day' => $last, 'year' => $year, 'rows' => $rows] : null;
+
+        case 'provincias':
+            $by = [];
+            foreach (rows("SELECT province_id, fuel, avg FROM fuel_stats WHERE day = ? AND province_id > 0 AND fuel IN ('g95', 'diesel')", [$last]) as $r) {
+                $by[(int) $r['province_id']][$r['fuel']] = (float) $r['avg'];
+            }
+            $rows = [];
+            foreach ($by as $pid => $v) {
+                $rows[] = ['id' => $pid, 'name' => FUEL_PROVINCES[$pid] ?? '', 'g95' => $v['g95'] ?? null, 'diesel' => $v['diesel'] ?? null, 'low' => in_array($pid, FUEL_LOW_TAX, true)];
+            }
+            usort($rows, fn ($a, $b) => ($a['g95'] ?? 9) <=> ($b['g95'] ?? 9));
+            return $rows ? ['day' => $last, 'rows' => $rows] : null;
+
+        case 'marcas':
+            $rows = rows("SELECT UPPER(TRIM(name)) AS brand, COUNT(*) AS n, AVG(g95) AS g95, AVG(diesel) AS diesel FROM fuel_stations s
+                WHERE active = 1 AND " . fuel_low_tax_where(false) . " GROUP BY UPPER(TRIM(name)) HAVING COUNT(*) >= 60 ORDER BY AVG(g95) ASC");
+            if (!$rows) {
+                return null;
+            }
+            $all = row("SELECT AVG(g95) AS g95, AVG(diesel) AS diesel FROM fuel_stations s WHERE active = 1 AND " . fuel_low_tax_where(false));
+            return ['day' => $last, 'rows' => array_slice($rows, 0, 18), 'all' => $all];
+
+        case 'ciudades':
+            $rows = rows("SELECT m.id, m.name, m.slug, m.province_id, COUNT(*) AS n, MIN(s.g95) AS lo, AVG(s.g95) AS avg, MAX(s.g95) AS hi FROM fuel_stations s
+                JOIN fuel_munis m ON m.id = s.muni_id WHERE s.active = 1 AND s.g95 IS NOT NULL GROUP BY m.id, m.name, m.slug, m.province_id ORDER BY COUNT(*) DESC LIMIT 12");
+            return $rows ? ['day' => $last, 'rows' => $rows] : null;
+
+        case 'deposito':
+            $rows = [];
+            foreach (['g95', 'diesel'] as $f) {
+                $avg = fuel_avg_on(0, $f, $last);
+                $cheap = val('SELECT AVG(x) FROM (SELECT ' . $f . ' AS x FROM fuel_stations s WHERE active = 1 AND ' . $f . ' IS NOT NULL AND ' . fuel_low_tax_where(false) . ' ORDER BY ' . $f . ' ASC LIMIT 100) t');
+                $dear = val('SELECT AVG(x) FROM (SELECT ' . $f . ' AS x FROM fuel_stations s WHERE active = 1 AND ' . $f . ' IS NOT NULL AND ' . fuel_low_tax_where(false) . ' ORDER BY ' . $f . ' DESC LIMIT 100) t');
+                $rows[] = ['fuel' => $f, 'avg' => $avg, 'cheap' => $cheap !== null ? (float) $cheap : null, 'dear' => $dear !== null ? (float) $dear : null];
+            }
+            return ['day' => $last, 'rows' => $rows, 'litres' => [40, 50, 60]];
+    }
+    return null;
+}

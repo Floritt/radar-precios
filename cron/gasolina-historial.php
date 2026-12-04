@@ -54,41 +54,18 @@ while ($done < $perRun && $next <= $to) {
     if (val('SELECT 1 FROM fuel_stats WHERE day = ? AND province_id = 0 LIMIT 1', [$day])) {
         echo "$day ya estaba\n";
     } else {
-        if ($dir) {
-            $raw = is_file("$dir/$day.json") ? (string) file_get_contents("$dir/$day.json") : '';
-            $code = $raw === '' ? 404 : 200;
-        } else {
-            $ch = curl_init(str_replace('/EstacionesTerrestres/', '/EstacionesTerrestresHist/', FUEL_SOURCE_URL) . date('d-m-Y', strtotime($day)));
-            curl_setopt_array($ch, [
-                CURLOPT_RETURNTRANSFER => true,
-                CURLOPT_TIMEOUT => 240,
-                CURLOPT_CONNECTTIMEOUT => 20,
-                CURLOPT_HTTPHEADER => ['Accept: application/json'],
-                CURLOPT_USERAGENT => 'CuandoComprar/1.0 (+' . absolute_url('gasolina') . ')',
-                CURLOPT_ENCODING => '',
-            ]);
-            $raw = (string) curl_exec($ch);
-            $code = (int) curl_getinfo($ch, CURLINFO_RESPONSE_CODE);
-            curl_close($ch);
-        }
-        $list = $code === 200 ? (json_decode($raw, true)['ListaEESSPrecio'] ?? []) : [];
-        unset($raw);
-        if (count($list) < ($dir ? 1 : 5000)) {
+        [$ok, $msg] = fuel_hist_import_day($day, $dir);
+        if (!$ok) {
             // Se reintenta en la siguiente pasada; a los 3 fallos seguidos el día se salta.
             $fails = (int) setting('fuel_hist_fail', '0') + 1;
-            echo "$day: error (HTTP $code, " . count($list) . " gasolineras), intento $fails\n";
+            echo "$day: error ($msg), intento $fails\n";
             if ($fails < 3) {
                 save_setting('fuel_hist_fail', (string) $fails);
                 break;
             }
             echo "$day: se salta\n";
         } else {
-            [$daily, $stats] = fuel_build_day($list, $day);
-            unset($list);
-            fuel_upsert('fuel_daily', ['station_id', 'day', 'g95', 'diesel', 'g98'], ['station_id', 'day'], $daily);
-            fuel_upsert('fuel_stats', ['day', 'province_id', 'fuel', 'avg', 'min', 'stations'], ['day', 'province_id', 'fuel'], $stats);
-            $es = array_values(array_filter($stats, fn ($r) => $r['province_id'] === 0 && $r['fuel'] === 'g95'));
-            echo "$day: ", count($daily), ' gasolineras', $es ? ', gasolina 95 a ' . number_format((float) $es[0]['avg'], 3, ',', '') : '', "\n";
+            echo "$day: $msg\n";
         }
     }
     save_setting('fuel_hist_fail', '0');

@@ -10,7 +10,7 @@ $updated = 'Datos del Ministerio a ' . fuel_day_text($d['day']) . '. Se actualiz
 ?>
 <figure class="fw fw--<?= e($type) ?>">
 <?php if ($type === 'hoy'): ?>
-  <figcaption class="fw__title">Precio medio en España hoy</figcaption>
+  <figcaption class="fw__title">Precio medio en España <?= $d['day'] === date('Y-m-d') ? 'hoy' : 'el ' . e(fuel_day_text($d['day'])) ?></figcaption>
   <div class="table-scroll"><table class="fw__table">
     <thead><tr><th scope="col">Carburante</th><th scope="col">Media</th><th scope="col">En 7 días</th><th scope="col">La más barata*</th></tr></thead>
     <tbody>

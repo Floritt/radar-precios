@@ -24,6 +24,7 @@ function page_home(): void
         }
         $fuel = [
             'key' => $key,
+            'day' => $day,
             'today' => fuel_today(0),
             'verdict' => fuel_verdict(0, $key),
             'series' => fuel_series(0, 90),

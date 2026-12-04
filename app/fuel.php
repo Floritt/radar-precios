@@ -857,3 +857,59 @@ function fuel_widget_data(string $type): ?array
     }
     return null;
 }
+
+/**
+ * Descarga del histórico del Ministerio los precios de un día que falta y los guarda (precio de cada gasolinera
+ * y medias). Devuelve [ok, texto]. $dir: carpeta con AAAA-MM-DD.json en lugar de descargar (pruebas).
+ */
+function fuel_hist_import_day(string $day, ?string $dir = null): array
+{
+    if ($dir) {
+        $raw = is_file("$dir/$day.json") ? (string) file_get_contents("$dir/$day.json") : '';
+        $code = $raw === '' ? 404 : 200;
+    } else {
+        $ch = curl_init(str_replace('/EstacionesTerrestres/', '/EstacionesTerrestresHist/', FUEL_SOURCE_URL) . date('d-m-Y', strtotime($day)));
+        curl_setopt_array($ch, [
+            CURLOPT_RETURNTRANSFER => true,
+            CURLOPT_TIMEOUT => 240,
+            CURLOPT_CONNECTTIMEOUT => 20,
+            CURLOPT_HTTPHEADER => ['Accept: application/json'],
+            CURLOPT_USERAGENT => 'CuandoComprar/1.0 (+' . absolute_url('gasolina') . ')',
+            CURLOPT_ENCODING => '',
+        ]);
+        $raw = (string) curl_exec($ch);
+        $code = (int) curl_getinfo($ch, CURLINFO_RESPONSE_CODE);
+        curl_close($ch);
+    }
+    $list = $code === 200 ? (json_decode($raw, true)['ListaEESSPrecio'] ?? []) : [];
+    unset($raw);
+    if (count($list) < ($dir ? 1 : 5000)) {
+        return [false, "HTTP $code, " . count($list) . ' gasolineras'];
+    }
+    [$daily, $stats] = fuel_build_day($list, $day);
+    unset($list);
+    fuel_upsert('fuel_daily', ['station_id', 'day', 'g95', 'diesel', 'g98'], ['station_id', 'day'], $daily);
+    fuel_upsert('fuel_stats', ['day', 'province_id', 'fuel', 'avg', 'min', 'stations'], ['day', 'province_id', 'fuel'], $stats);
+    $es = array_values(array_filter($stats, fn ($r) => $r['province_id'] === 0 && $r['fuel'] === 'g95'));
+    return [true, count($daily) . ' gasolineras' . ($es ? ', gasolina 95 a ' . number_format((float) $es[0]['avg'], 3, ',', '') : '')];
+}
+
+/** Días de los últimos $back (sin contar hoy) que no tienen medias guardadas. */
+function fuel_missing_days(int $back = 10): array
+{
+    $have = array_map(fn ($d) => substr((string) $d, 0, 10), array_column(rows('SELECT DISTINCT day FROM fuel_stats WHERE province_id = 0 AND day >= ?', [date('Y-m-d', strtotime("-$back days"))]), 'day'));
+    $out = [];
+    for ($i = $back; $i >= 1; $i--) {
+        $d = date('Y-m-d', strtotime("-$i days"));
+        if (!in_array($d, $have, true)) {
+            $out[] = $d;
+        }
+    }
+    return $out;
+}
+
+/** Último día con precios guardados (AAAA-MM-DD) o ''. */
+function fuel_last_day(): string
+{
+    return substr((string) val('SELECT MAX(day) FROM fuel_stats WHERE province_id = 0'), 0, 10);
+}

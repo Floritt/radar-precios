@@ -62,7 +62,8 @@ $spark = function (array $series, string $key, int $w, int $h, float $lo, float 
 
     <div class="totem-wrap">
       <div class="totem" role="group" aria-labelledby="totem-title">
-        <p class="totem__head" id="totem-title">Media en España hoy</p>
+        <?php $stale = $fuel['day'] !== '' && $fuel['day'] < date('Y-m-d', strtotime('-1 day')); ?>
+        <p class="totem__head" id="totem-title"><?= $fuel['day'] === date('Y-m-d') || $fuel['day'] === '' ? 'Media en España hoy' : 'Media en España el ' . e(fuel_day_text($fuel['day'])) ?></p>
         <ul class="totem__rows">
           <?php foreach (FUELS_MAIN as $f): $row = $t[$f]; if ($row['avg'] === null) continue; $d = $row['diff7']; ?>
           <li class="totem__row<?= $f === $k ? ' is-current' : '' ?>">
@@ -88,7 +89,9 @@ $spark = function (array $series, string $key, int $w, int $h, float $lo, float 
           <figcaption><span class="totem__key totem__key--g95">Gasolina 95</span> <span class="totem__key totem__key--diesel">Diésel</span> en los últimos <?= count($fuel['series']['labels']) ?> días</figcaption>
         </figure>
         <?php endif; ?>
-        <?php if ($fuel['verdict']): $vd = $fuel['verdict']; ?>
+        <?php if ($stale): ?>
+          <p class="totem__verdict">El Ministerio no publica precios nuevos desde el <?= e(fuel_day_text($fuel['day'])) ?>. Mostramos los últimos y se actualizarán solos cuando vuelva el servicio.</p>
+        <?php elseif ($fuel['verdict']): $vd = $fuel['verdict']; ?>
           <p class="totem__verdict totem__verdict--<?= e($vd[0]) ?>"><strong><?= e($vd[1]) ?>.</strong> <?= e($vd[2]) ?></p>
         <?php endif; ?>
       </div>

@@ -56,6 +56,20 @@ foreach ($argv as $arg) {
 }
 echo 'ID de afiliado: ', amazon_tag() ?: 'sin poner', "\n";
 echo 'Aviso legal: titular ', setting('legal_owner') ?: 'sin poner', ' | NIF ', setting('legal_nif') !== '' ? 'visible' : 'quitado', "\n";
+// --gasolina comprueba si el servicio del Ministerio responde (hoy y el histórico de ayer).
+if (in_array('--gasolina', $argv, true)) {
+    echo 'Gasolina: última importación ', setting('fuel_last_run') ?: '-', ' | ', setting('fuel_last_result') ?: '-', "\n";
+    foreach ([FUEL_SOURCE_URL, str_replace('/EstacionesTerrestres/', '/EstacionesTerrestresHist/', FUEL_SOURCE_URL) . date('d-m-Y', strtotime('yesterday'))] as $u) {
+        $ch = curl_init($u);
+        curl_setopt_array($ch, [CURLOPT_RETURNTRANSFER => true, CURLOPT_TIMEOUT => 150, CURLOPT_CONNECTTIMEOUT => 20, CURLOPT_HTTPHEADER => ['Accept: application/json'], CURLOPT_USERAGENT => 'CuandoComprar/1.0', CURLOPT_ENCODING => '']);
+        $raw = (string) curl_exec($ch);
+        echo basename(parse_url($u, PHP_URL_PATH)), ': HTTP ', curl_getinfo($ch, CURLINFO_RESPONSE_CODE), ', ', strlen($raw), ' bytes, ', round((float) curl_getinfo($ch, CURLINFO_TOTAL_TIME), 1), ' s', curl_error($ch) ? ', ' . curl_error($ch) : '', "\n";
+        if (strlen($raw) < 5000) {
+            echo '  ', mb_substr(trim(preg_replace('/\s+/', ' ', strip_tags($raw))), 0, 200), "\n";
+        }
+        curl_close($ch);
+    }
+}
 echo 'Lema: ', setting('tagline') ?: 'sin poner', "\n";
 echo 'Correo: ', mail_enabled() ? 'activado' : 'sin configurar', "\n";
 if (mail_enabled() && setting('mail_token') !== 'log') {

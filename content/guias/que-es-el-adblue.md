@@ -1,0 +1,33 @@
+---
+title: ¿Qué es el AdBlue y qué pasa si se acaba?
+seo_title: Qué es el AdBlue y qué pasa si se acaba
+type: blog
+excerpt: Es un líquido que llevan muchos diésel modernos para reducir las emisiones. Va en un depósito aparte. Si se acaba, el coche avisa antes y luego puede no volver a arrancar.
+---
+El AdBlue es un líquido hecho de urea y agua desmineralizada que usan muchos diésel modernos para reducir los óxidos de nitrógeno que salen por el escape. Va en un depósito aparte, no se mezcla con el gasóleo. Si se acaba, el coche avisa con antelación y, si no lo rellenas, puede no volver a arrancar.
+
+## Cómo saber si tu coche lo lleva
+
+- La tapa de llenado es azul y suele estar junto a la del gasóleo, o en el maletero o bajo el capó.
+- Lo indica el manual del coche.
+- Lo llevan muchos de los diésel con norma Euro 6, los que se venden desde hace unos años.
+
+## Cada cuánto se rellena
+
+Depende del coche y de cómo se conduzca. En muchos turismos, un depósito da para varios miles de kilómetros. El coche avisa en el cuadro cuando queda poco y, en muchos modelos, cuenta los kilómetros que quedan.
+
+## Dónde comprarlo
+
+En gasolineras, talleres, tiendas de recambios y por internet, en garrafas. Muchas gasolineras tienen también surtidor de AdBlue, que suele salir más barato por litro que la garrafa.
+
+[amazon:AdBlue garrafa 10 litros|Ver AdBlue en Amazon]
+
+## Lo que no debes hacer
+
+- **Nunca lo eches en el depósito del gasóleo.** Si te pasa, no arranques y llama a tu seguro, como explicamos en [qué pasa si echas el combustible equivocado](/blog/que-pasa-si-echo-gasolina-a-un-diesel).
+- **No lo diluyas con agua del grifo.** Tiene que cumplir la norma ISO 22241.
+- **No lo guardes al sol** ni con calor fuerte: se degrada.
+
+## Si se enciende el aviso
+
+Rellénalo en cuanto puedas. Si el aviso no se apaga tras rellenar, puede ser un fallo del sistema: llévalo al taller. Más sobre avisos del cuadro en [qué hacer si se enciende un testigo del coche](/blog/que-hacer-si-se-enciende-un-testigo-del-coche).

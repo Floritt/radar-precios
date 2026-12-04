@@ -108,5 +108,28 @@ $updated = 'Datos del Ministerio a ' . fuel_day_text($d['day']) . '. Se actualiz
     </tbody>
   </table></div>
   <p class="fw__note">Media de España y media de las 100 gasolineras más baratas de la península y Baleares. <?= e($updated) ?></p>
+<?php elseif ($type === 'viaje'): ?>
+  <figcaption class="fw__title">Cuánto cuesta recorrer <?= e(number_format($d['km'], 0, ',', '.')) ?> km con el precio de hoy</figcaption>
+  <div class="table-scroll"><table class="fw__table">
+    <thead><tr><th scope="col">Si tu coche gasta</th><?php foreach ($d['rows'] as $r): ?><th scope="col"><?= e(fuel_name($r['fuel'])) ?></th><?php endforeach; ?></tr></thead>
+    <tbody>
+    <?php foreach ($d['cons'] as $c): ?>
+      <tr><th scope="row"><?= (int) $c ?> l cada 100 km</th><?php foreach ($d['rows'] as $r): ?><td><?= $r['avg'] !== null ? e(number_format($d['km'] * $c / 100 * $r['avg'], 2, ',', '.')) . ' €' : '–' ?></td><?php endforeach; ?></tr>
+    <?php endforeach; ?>
+    </tbody>
+  </table></div>
+  <p class="fw__note">Solo ida, con el precio medio en España (<?php foreach ($d['rows'] as $i => $r): ?><?= $i ? ' y ' : '' ?><?= e(mb_strtolower(fuel_name($r['fuel']))) ?> a <?= e($price($r['avg'])) ?> €/l<?php endforeach; ?>). Para ida y vuelta, multiplica por dos. <?= e($updated) ?></p>
+
+<?php elseif ($type === 'ruta'): ?>
+  <figcaption class="fw__title">Precio medio en las provincias del camino</figcaption>
+  <div class="table-scroll"><table class="fw__table">
+    <thead><tr><th scope="col">Provincia</th><th scope="col">Gasolina 95</th><th scope="col">Diésel</th></tr></thead>
+    <tbody>
+    <?php foreach ($d['rows'] as $r): ?>
+      <tr<?= $r['id'] === $d['best']['g95'] || $r['id'] === $d['best']['diesel'] ? ' class="is-best"' : '' ?>><th scope="row"><a href="<?= e(fuel_province_url($r['id'])) ?>"><?= e($r['name']) ?></a></th><td><?= $r['g95'] !== null ? e($price($r['g95'])) . ' €/l' : '–' ?><?= $r['id'] === $d['best']['g95'] ? ' <span class="fw__tag">la más barata</span>' : '' ?></td><td><?= $r['diesel'] !== null ? e($price($r['diesel'])) . ' €/l' : '–' ?><?= $r['id'] === $d['best']['diesel'] ? ' <span class="fw__tag">la más barata</span>' : '' ?></td></tr>
+    <?php endforeach; ?>
+    </tbody>
+  </table></div>
+  <p class="fw__note">En el orden en que las cruzas. Pulsa una provincia para ver sus gasolineras más baratas. <?= e($updated) ?></p>
 <?php endif; ?>
 </figure>

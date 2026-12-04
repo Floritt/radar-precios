@@ -9,6 +9,7 @@ require_once APP . '/lib/Parsedown.php';
  *   [producto:slug-del-producto]         Ficha con precio y botones de compra
  *   [comparativa:slug-uno,slug-dos,...]  Tabla comparando varios productos
  *   [gasolina:hoy|dias|meses|anio|provincias|marcas|ciudades|deposito]  Datos de gasolina al día
+ *   [gasolina:viaje:621]  Coste de un viaje de 621 km   [gasolina:ruta:28-19-50]  Precio por provincia del camino
  */
 function render_markdown(?string $text): string
 {
@@ -35,8 +36,8 @@ function render_markdown(?string $text): string
     }, $html) ?? $html;
 
     // [gasolina:hoy], [gasolina:dias]...: datos de gasolina calculados al abrir la página.
-    $html = preg_replace_callback('~<p>\[gasolina:([a-z]+)\]</p>~', function ($m) {
-        if (!in_array($m[1], FUEL_WIDGETS, true) || !($d = fuel_widget_data($m[1]))) {
+    $html = preg_replace_callback('~<p>\[gasolina:([a-z]+)(?::([0-9-]{1,60}))?\]</p>~', function ($m) {
+        if (!in_array($m[1], FUEL_WIDGETS, true) || !($d = fuel_widget_data($m[1], $m[2] ?? ''))) {
             return '';
         }
         return view('partials/fuel-widget', ['type' => $m[1], 'd' => $d]);

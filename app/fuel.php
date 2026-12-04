@@ -739,10 +739,10 @@ function fuel_build_day(array $list, string $day): array
 
 /* ---------- Datos para los artículos: [gasolina:hoy], [gasolina:dias], [gasolina:meses], ... ---------- */
 
-const FUEL_WIDGETS = ['hoy', 'dias', 'meses', 'anio', 'provincias', 'marcas', 'ciudades', 'deposito'];
+const FUEL_WIDGETS = ['hoy', 'dias', 'meses', 'anio', 'provincias', 'marcas', 'ciudades', 'deposito', 'viaje', 'ruta'];
 
 /** Datos de un bloque de gasolina para un artículo, o null si no hay datos. Se calculan al mostrar la página. */
-function fuel_widget_data(string $type): ?array
+function fuel_widget_data(string $type, string $arg = ''): ?array
 {
     if (!fuel_enabled()) {
         return null;
@@ -854,6 +854,41 @@ function fuel_widget_data(string $type): ?array
                 $rows[] = ['fuel' => $f, 'avg' => $avg, 'cheap' => $cheap !== null ? (float) $cheap : null, 'dear' => $dear !== null ? (float) $dear : null];
             }
             return ['day' => $last, 'rows' => $rows, 'litres' => [40, 50, 60]];
+
+        case 'viaje':
+            // [gasolina:viaje:621]: lo que cuesta recorrer esos kilómetros con distintos consumos.
+            $km = (int) $arg;
+            if ($km < 1 || $km > 5000) {
+                return null;
+            }
+            $rows = [];
+            foreach (['g95', 'diesel'] as $f) {
+                $rows[] = ['fuel' => $f, 'avg' => fuel_avg_on(0, $f, $last)];
+            }
+            return ['day' => $last, 'km' => $km, 'rows' => $rows, 'cons' => [5, 6, 7, 8]];
+
+        case 'ruta':
+            // [gasolina:ruta:28-19-50]: precio medio en cada provincia del camino, en orden.
+            $rows = [];
+            foreach (array_unique(array_map('intval', explode('-', $arg))) as $id) {
+                if (!isset(FUEL_PROVINCES[$id])) {
+                    continue;
+                }
+                $g = fuel_avg_on($id, 'g95', $last);
+                $dz = fuel_avg_on($id, 'diesel', $last);
+                if ($g !== null || $dz !== null) {
+                    $rows[] = ['id' => $id, 'name' => FUEL_PROVINCES[$id], 'g95' => $g, 'diesel' => $dz];
+                }
+            }
+            if (count($rows) < 2) {
+                return null;
+            }
+            $best = [];
+            foreach (['g95', 'diesel'] as $f) {
+                $vals = array_filter(array_column($rows, $f, 'id'), fn ($v) => $v !== null);
+                $best[$f] = $vals ? array_keys($vals, min($vals))[0] : null;
+            }
+            return ['day' => $last, 'rows' => $rows, 'best' => $best];
     }
     return null;
 }

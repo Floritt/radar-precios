@@ -1,0 +1,32 @@
+---
+title: ¿Qué fiambreras comprar?
+seo_title: Qué fiambreras comprar para llevar comida
+type: guide
+niche: cocina-para-las-fiestas
+excerpt: De cristal de borosilicato con tapa hermética de cuatro cierres para calentar en el microondas, y de plástico sin BPA o acero si te pesan. Un set de varios tamaños.
+---
+De cristal de borosilicato con tapa hermética de cuatro cierres, que van del congelador al microondas sin la tapa y no cogen olores ni manchas de tomate. Si las vas a llevar todos los días y te pesan, de plástico sin BPA o de acero. Un set de varios tamaños cubre comidas, guarniciones y sobras.
+
+[producto:fiambreras-cristal]
+
+## Cristal, plástico o acero
+
+| | Cristal | Plástico | Acero |
+|---|---|---|---|
+| Microondas | Sí, sin tapa | Si lo indica | No |
+| Peso | Pesa | Ligero | Ligero |
+| Olores y manchas | No | Sí, con el tiempo | No |
+| Se rompe | Puede | No | No |
+
+## Qué mirar
+
+- **Cierre hermético** de verdad.
+- **Tapas** aptas para lavavajillas.
+- **Compartimentos**, si te gustan separados.
+- **Apilables**, para la nevera.
+
+## Para llevar la comida caliente
+
+Un [termo para comida](/blog/que-termo-para-comida-comprar) la mantiene caliente hasta la hora de comer sin microondas.
+
+[amazon:fiambrera electrica calentar|Ver fiambreras eléctricas en Amazon]

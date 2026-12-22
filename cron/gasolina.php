@@ -37,18 +37,7 @@ if (!$lock || !flock($lock, LOCK_EX | LOCK_NB)) {
 if ($file) {
     $raw = (string) file_get_contents($file);
 } else {
-    $ch = curl_init(FUEL_SOURCE_URL);
-    curl_setopt_array($ch, [
-        CURLOPT_RETURNTRANSFER => true,
-        CURLOPT_TIMEOUT => 180,
-        CURLOPT_CONNECTTIMEOUT => 20,
-        CURLOPT_HTTPHEADER => ['Accept: application/json'],
-        CURLOPT_USERAGENT => 'CuandoComprar/1.0 (+' . absolute_url('gasolina') . ')',
-        CURLOPT_ENCODING => '',
-    ]);
-    $raw = (string) curl_exec($ch);
-    $code = (int) curl_getinfo($ch, CURLINFO_RESPONSE_CODE);
-    curl_close($ch);
+    [$code, $raw] = fuel_source_fetch('EstacionesTerrestres/');
     if ($code !== 200) {
         save_setting('fuel_last_result', "Error HTTP $code al descargar");
         echo "Error HTTP $code\n";

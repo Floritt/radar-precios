@@ -6,7 +6,53 @@ declare(strict_types=1);
  * Transición Ecológica. cron/gasolina.php los descarga; aquí están las utilidades que usan las páginas.
  */
 
-const FUEL_SOURCE_URL = 'https://sedeaplicaciones.minetur.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/EstacionesTerrestres/';
+/**
+ * Direcciones del servicio REST del Ministerio, por orden de preferencia. En diciembre de 2026 pasó de
+ * sedeaplicaciones.minetur.gob.es (que responde 503) a energia.serviciosmin.gob.es. Se prueba la que funcionó
+ * la última vez y, si falla, las demás.
+ */
+const FUEL_SOURCE_HOSTS = [
+    'https://energia.serviciosmin.gob.es/ServiciosRestCarburantes/PreciosCarburantes/',
+    'https://sedeaplicaciones.minetur.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/',
+];
+
+const FUEL_SOURCE_URL = FUEL_SOURCE_HOSTS[0] . 'EstacionesTerrestres/';
+
+/**
+ * Descarga una ruta del servicio del Ministerio («EstacionesTerrestres/» o «EstacionesTerrestresHist/21-12-2026»)
+ * probando cada dirección. Devuelve [código HTTP, cuerpo, dirección usada]. Guarda la que funciona para la próxima vez.
+ */
+function fuel_source_fetch(string $path, int $timeout = 180): array
+{
+    $hosts = FUEL_SOURCE_HOSTS;
+    $last = (string) setting('fuel_source_host', '');
+    if ($last !== '' && in_array($last, $hosts, true)) {
+        $hosts = array_values(array_unique(array_merge([$last], $hosts)));
+    }
+    $code = 0;
+    $raw = '';
+    foreach ($hosts as $host) {
+        $ch = curl_init($host . $path);
+        curl_setopt_array($ch, [
+            CURLOPT_RETURNTRANSFER => true,
+            CURLOPT_TIMEOUT => $timeout,
+            CURLOPT_CONNECTTIMEOUT => 20,
+            CURLOPT_HTTPHEADER => ['Accept: application/json'],
+            CURLOPT_USERAGENT => 'CuandoComprar/1.0 (+' . absolute_url('gasolina') . ')',
+            CURLOPT_ENCODING => '',
+        ]);
+        $raw = (string) curl_exec($ch);
+        $code = (int) curl_getinfo($ch, CURLINFO_RESPONSE_CODE);
+        curl_close($ch);
+        if ($code === 200 && strlen($raw) > 1000) {
+            if ($host !== $last) {
+                save_setting('fuel_source_host', $host);
+            }
+            return [$code, $raw, $host];
+        }
+    }
+    return [$code, $raw, ''];
+}
 
 /** Carburantes que se muestran: clave interna => [nombre corto, campo del Ministerio]. */
 const FUELS = [
@@ -903,18 +949,7 @@ function fuel_hist_import_day(string $day, ?string $dir = null): array
         $raw = is_file("$dir/$day.json") ? (string) file_get_contents("$dir/$day.json") : '';
         $code = $raw === '' ? 404 : 200;
     } else {
-        $ch = curl_init(str_replace('/EstacionesTerrestres/', '/EstacionesTerrestresHist/', FUEL_SOURCE_URL) . date('d-m-Y', strtotime($day)));
-        curl_setopt_array($ch, [
-            CURLOPT_RETURNTRANSFER => true,
-            CURLOPT_TIMEOUT => 240,
-            CURLOPT_CONNECTTIMEOUT => 20,
-            CURLOPT_HTTPHEADER => ['Accept: application/json'],
-            CURLOPT_USERAGENT => 'CuandoComprar/1.0 (+' . absolute_url('gasolina') . ')',
-            CURLOPT_ENCODING => '',
-        ]);
-        $raw = (string) curl_exec($ch);
-        $code = (int) curl_getinfo($ch, CURLINFO_RESPONSE_CODE);
-        curl_close($ch);
+        [$code, $raw] = fuel_source_fetch('EstacionesTerrestresHist/' . date('d-m-Y', strtotime($day)), 240);
     }
     $list = $code === 200 ? (json_decode($raw, true)['ListaEESSPrecio'] ?? []) : [];
     unset($raw);

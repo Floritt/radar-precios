@@ -2,7 +2,7 @@
 /**
  * Rellena el historial de precios con los datos históricos del Ministerio (EstacionesTerrestresHist/dd-mm-aaaa):
  * el precio de cada gasolinera cada día y las medias por provincia y de España. No toca el listado de hoy.
- * php cron/gasolina-historial.php [--desde=2026-01-01] [--hasta=AAAA-MM-DD] [--dias=5] [--carpeta=ruta]
+ * php cron/gasolina-historial.php [--desde=2026-01-01] [--hasta=AAAA-MM-DD] [--dias=5] [--carpeta=ruta] [--reiniciar]
  * Cada pasada procesa --dias días a partir del siguiente pendiente (se guarda en fuel_hist_next), así que se puede
  * programar cada pocos minutos hasta que diga «Historial completo». Los días que ya tienen medias se saltan.
  * --carpeta lee AAAA-MM-DD.json de una carpeta en lugar de descargarlos (pruebas).
@@ -45,7 +45,8 @@ if (!$lock || !flock($lock, LOCK_EX | LOCK_NB)) {
 }
 
 $next = (string) setting('fuel_hist_next', '');
-if ($next === '' || $next < $from) {
+// --reiniciar empieza en --desde aunque una pasada anterior ya hubiera llegado más lejos.
+if ($next === '' || $next < $from || in_array('--reiniciar', $argv, true)) {
     $next = $from;
 }
 $done = 0;

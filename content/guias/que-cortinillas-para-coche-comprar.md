@@ -28,3 +28,17 @@ Unas de malla para las ventanillas laterales traseras. Las de tipo funda, que se
 Tienes todo lo que hay que saber sobre sillas y asientos en [cómo llevar a los niños en el coche](/blog/como-llevar-a-los-ninos-en-el-coche). Y para tener a mano juguetes y botellas, un [organizador para el respaldo](/blog/que-organizador-de-asiento-trasero-comprar).
 
 [amazon:parasol ventanilla coche ninos|Ver más parasoles laterales en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Son legales las cortinillas en el coche?
+En las ventanillas traseras y en la luneta, sí, siempre que el coche tenga los dos retrovisores exteriores. En las ventanillas delanteras y en el parabrisas, no.
+
+### ¿Malla o lámina tintada?
+La malla se pone y se quita cuando quieres y no necesita instalación. Las láminas tintadas son permanentes, se instalan en un taller y tienen que estar homologadas.
+
+### ¿Protegen del calor?
+Reducen el sol directo sobre los niños, que es lo que más molesta. El coche se calienta igual con el sol, así que en verano conviene también un parasol para el parabrisas.
+
+### ¿Se pueden bajar las ventanillas con cortinillas puestas?
+Con las de tipo funda, sí. Con las de ventosa, no: hay que quitarlas.

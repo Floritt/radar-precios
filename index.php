@@ -59,6 +59,7 @@ $routes = [
     ['GET', '#^/gasolina/historico/(20\d\d-\d\d)$#', 'fuel_history_month_page'],
     ['GET', '#^/gasolina/calculadora$#', 'fuel_calc_page'],
     ['GET', '#^/gasolina/24-horas$#', 'fuel_24h_index_page'],
+    ['GET', '#^/gasolina/adblue$#', 'fuel_adblue_page'],
     ['GET', '#^/gasolina/([a-z0-9\-]+)/24-horas$#', 'fuel_24h_page'],
     ['GET', '#^/gasolina/gasolinera/(\d+)(?:-[a-z0-9\-]*)?$#', 'fuel_station'],
     ['GET', '#^/gasolina/([a-z0-9\-]+)$#', 'fuel_province'],

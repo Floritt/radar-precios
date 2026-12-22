@@ -345,7 +345,7 @@ function page_sitemap(): void
         foreach (rows('SELECT id, province_id, slug FROM fuel_munis WHERE stations > 0 ORDER BY province_id, slug') as $m) {
             $urls[] = [fuel_muni_path($m), $today];
         }
-        foreach (['gasolina/marcas', 'gasolina/24-horas', 'gasolina/historico', 'gasolina/calculadora'] as $p) {
+        foreach (['gasolina/marcas', 'gasolina/24-horas', 'gasolina/historico', 'gasolina/calculadora', 'gasolina/adblue'] as $p) {
             $urls[] = [$p, $today];
         }
         foreach (fuel_brands() as $b) {

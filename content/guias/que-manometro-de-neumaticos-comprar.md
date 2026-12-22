@@ -33,3 +33,17 @@ El manómetro solo mide. Si además quieres inflar en casa, un compresor con par
 Más detalles en [cada cuánto revisar la presión de los neumáticos](/blog/cada-cuanto-revisar-la-presion-de-los-neumaticos) y [cuándo cambiar los neumáticos](/blog/cuando-cambiar-los-neumaticos).
 
 [amazon:manometro digital neumaticos|Ver más manómetros en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cada cuánto hay que medir la presión?
+Una vez al mes y antes de un viaje largo, siempre con las ruedas en frío.
+
+### ¿Por qué se mide en frío?
+Porque al rodar el neumático se calienta y la presión sube. Si mides en caliente y quitas aire, se quedará baja al enfriarse.
+
+### ¿Cuántos psi es un bar?
+Un bar son unos 14,5 psi. La pegatina del coche suele venir en bar, y muchos manómetros muestran las dos unidades.
+
+### ¿Son fiables los manómetros de las gasolineras?
+No siempre: algunos están descalibrados. Un manómetro propio te sirve para comprobarlo.

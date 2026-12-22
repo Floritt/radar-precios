@@ -54,3 +54,17 @@ Protege el asiento trasero de pelos y barro.
 Lee los códigos de avería en el móvil cuando se enciende un testigo. Lo explicamos en [qué hacer si se enciende un testigo del coche](/blog/que-hacer-si-se-enciende-un-testigo-del-coche).
 
 Si es para Navidad, mira [cuándo comprar los regalos para que lleguen a tiempo](/blog/cuando-comprar-regalos-para-que-lleguen-a-tiempo).
+
+## Preguntas frecuentes
+
+### ¿Qué regalo de coche es más útil?
+Un arrancador de batería, porque saca de un apuro sin depender de nadie. Para el día a día, un soporte para el móvil o un cargador rápido.
+
+### ¿Qué regalar si ya lo tiene todo?
+Algo para cuidarlo: un kit de limpieza con buena toalla de microfibra, o un compresor portátil para la presión de las ruedas.
+
+### ¿Hay algo obligatorio que pueda faltarle?
+La baliza V16 conectada, que desde 2026 sustituye a los triángulos. Si aún lleva una V16 antigua sin conexión, ya no le vale.
+
+### ¿Y para alguien que viaja con niños o perro?
+Para niños, un organizador para el respaldo o parasoles laterales. Para el perro, una funda para el asiento trasero o un cinturón con arnés.

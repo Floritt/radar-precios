@@ -33,3 +33,17 @@ Fijado bajo el asiento del copiloto o en un lateral del maletero. Nunca suelto.
 La [baliza V16](/producto/baliza-v16-conectada) y el [chaleco](/producto/chaleco-reflectante-homologado). Más ideas en [qué llevar en el coche en invierno](/blog/que-llevar-en-el-coche-en-invierno).
 
 [amazon:extintor coche 2kg|Ver más extintores para coche en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Es obligatorio llevar extintor en el coche?
+En un turismo particular, no. Sí lo es en autobuses, camiones y otros vehículos profesionales, según su tipo.
+
+### ¿Qué tipo de extintor es mejor para un coche?
+Uno de polvo ABC, que vale para fuegos de sólidos, líquidos y gases, de 1 o 2 kilos.
+
+### ¿Caduca un extintor?
+Sí: mira la fecha que indica el fabricante y el manómetro, que debe marcar en verde. Si ha perdido presión o ya se ha usado, cámbialo.
+
+### ¿Sirve para un coche eléctrico?
+Para un fuego pequeño del habitáculo, sí. Si arde la batería, no intentes apagarlo: aléjate y llama al 112.

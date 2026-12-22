@@ -35,3 +35,17 @@ Uno de carretilla si lo vas a usar en el garaje, porque es más estable y sube r
 El paso a paso para cambiar una rueda está en [cómo cambiar una rueda del coche](/blog/como-cambiar-una-rueda-del-coche).
 
 [amazon:gato hidraulico coche|Ver más gatos hidráulicos en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Qué capacidad de gato necesito para un turismo?
+Uno de 2 toneladas suele bastar, porque al levantar una esquina solo soporta una parte del peso. Comprueba el peso de tu coche en la ficha técnica y deja margen.
+
+### ¿Se puede trabajar debajo del coche con el gato?
+No. El gato solo sirve para subir el coche. Para meterte debajo, apóyalo en borriquetas en los puntos que indica el manual.
+
+### ¿Dónde se pone el gato?
+En los puntos de elevación del manual, normalmente reforzados junto a los bajos, detrás de las ruedas delanteras y delante de las traseras.
+
+### ¿Sirve para cambiar una rueda en carretera?
+El de botella, sí, y es más cómodo que el gato del coche. Lo explicamos en [cómo cambiar una rueda del coche](/blog/como-cambiar-una-rueda-del-coche).

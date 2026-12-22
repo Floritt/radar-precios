@@ -30,3 +30,17 @@ Para proteger el asiento, una funda tipo hamaca:
 [producto:funda-asiento-perro]
 
 [amazon:cinturon seguridad perro coche|Ver más cinturones para perro en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Es obligatorio que el perro vaya sujeto?
+La norma obliga a que lo que llevas no pueda moverse ni molestar al conductor, y eso incluye a los animales. Un cinturón para perro con arnés lo cumple en el asiento trasero.
+
+### ¿Collar o arnés?
+Siempre arnés. En un frenazo, todo el tirón iría al cuello si lo enganchas al collar.
+
+### ¿Qué longitud debe tener?
+La justa para que pueda sentarse y tumbarse, pero no llegar a los asientos delanteros ni saltar al hueco de los pies.
+
+### ¿Sirve para perros grandes?
+Para perros grandes suele ser mejor el maletero con una [rejilla separadora](/blog/que-rejilla-separadora-para-perro-comprar), si tu coche lo permite.

@@ -39,3 +39,17 @@ Quédate en el coche con las luces de emergencia. Arranca el motor de vez en cua
 ## Cadenas, fundas o neumáticos de invierno
 
 Lo comparamos en [cadenas o fundas para la nieve](/blog/cadenas-o-fundas-para-la-nieve) y en [neumáticos de invierno o all season](/blog/neumaticos-de-invierno-o-all-season).
+
+## Preguntas frecuentes
+
+### ¿En qué marcha se arranca con nieve?
+En segunda, soltando el embrague con suavidad para que las ruedas no patinen. Muchos coches automáticos tienen un modo de nieve.
+
+### ¿Funciona el ABS en la nieve?
+Sí: evita que las ruedas se bloqueen y te deja girar mientras frenas, pero no hace que el coche se pare antes. Con nieve, la distancia de frenado es mucho mayor.
+
+### ¿Hay que llevar cadenas en invierno?
+Llevarlas no es obligatorio en general; montarlas, sí, cuando una señal lo indica en la vía. Entonces valen cadenas, fundas homologadas o neumáticos de invierno. Si vas a zona de nieve, llévalas.
+
+### ¿Cuánta distancia de seguridad hay que dejar?
+Varias veces la que dejarías en seco, porque sobre nieve frenar cuesta mucho más.

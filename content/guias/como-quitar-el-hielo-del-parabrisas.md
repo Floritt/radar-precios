@@ -35,3 +35,17 @@ Una funda puesta por la noche evita casi todo el trabajo. Vale también contra e
 Cuando el hielo se va, los cristales suelen empañarse por dentro. Te contamos cómo evitarlo en [cómo desempañar los cristales del coche](/blog/como-desempanar-los-cristales-del-coche).
 
 Más ideas para estos meses en [qué llevar en el coche en invierno](/blog/que-llevar-en-el-coche-en-invierno).
+
+## Preguntas frecuentes
+
+### ¿Por qué no se puede echar agua caliente?
+Porque el cambio brusco de temperatura puede agrietar o romper el cristal, sobre todo si ya tiene alguna piedra.
+
+### ¿Sirve el alcohol para quitar el hielo?
+Sí: una mezcla de dos partes de alcohol isopropílico y una de agua ayuda con el hielo fino. También hay sprays descongelantes para coche.
+
+### ¿Cuánto tarda en quitarse el hielo con la calefacción?
+Unos minutos con el aire caliente al parabrisas y el motor en marcha, menos si rascas a la vez. Con una funda puesta por la noche te ahorras casi todo.
+
+### ¿Me pueden multar por circular con el cristal helado?
+Sí, si no tienes buena visibilidad por todos los cristales. Quita el hielo y la nieve del todo antes de arrancar.

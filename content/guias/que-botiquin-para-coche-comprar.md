@@ -29,3 +29,17 @@ En la guantera o en el maletero, bien sujeto. Que todos los que conducen sepan d
 Primero protégete y llama al 112 si hay heridos. Lo explicamos en [qué hacer en un accidente leve](/blog/que-hacer-en-un-accidente-leve).
 
 [amazon:manta termica emergencia|Ver mantas térmicas en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Es obligatorio llevar botiquín en el coche?
+En un turismo particular, no. Sí lo es en algunos vehículos profesionales, como autobuses o vehículos de transporte escolar. Aun así, es muy útil llevar uno.
+
+### ¿Dónde se guarda?
+En la guantera, bajo un asiento o en el maletero, bien sujeto para que no salga disparado en un frenazo.
+
+### ¿Caducan las cosas del botiquín?
+Sí: los desinfectantes, el suero y los medicamentos tienen fecha de caducidad. Revísalo una vez al año, por ejemplo cuando pases la revisión del coche.
+
+### ¿Qué hago si hay heridos en un accidente?
+Protégete primero (chaleco, baliza V16), llama al 112 y sigue sus indicaciones. No muevas a los heridos salvo que haya peligro inmediato.

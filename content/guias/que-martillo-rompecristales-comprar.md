@@ -31,3 +31,17 @@ En el hueco de la puerta del conductor, la consola central o colgado de las llav
 La [baliza V16](/producto/baliza-v16-conectada) y el [chaleco](/producto/chaleco-reflectante-homologado). Tienes la lista completa en [qué llevar en el coche en invierno](/blog/que-llevar-en-el-coche-en-invierno).
 
 [amazon:martillo emergencia coche|Ver más martillos de emergencia en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Sirve para cualquier ventanilla?
+No. Rompe el cristal templado, pero no el laminado, que se usa en el parabrisas y cada vez más en ventanillas laterales. Mira la marca grabada en el cristal.
+
+### ¿Cómo sé si mis ventanillas son laminadas?
+En la marca de cada cristal suele aparecer una indicación de laminado o de templado. Si tienes dudas, el manual o el concesionario lo confirman.
+
+### ¿Dónde se golpea el cristal?
+En una esquina de la ventanilla, no en el centro, que es donde más cede el cristal.
+
+### ¿Dónde llevarlo para tenerlo a mano?
+Fijado en la puerta del conductor, en la consola central o colgado de las llaves, al alcance con el cinturón puesto. Nunca suelto.

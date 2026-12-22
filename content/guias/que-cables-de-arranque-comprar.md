@@ -28,3 +28,17 @@ Si no quieres depender de otro coche, un arrancador portátil hace lo mismo tú 
 [producto:noco-boost-plus-gb40]
 
 [amazon:cables arranque coche 25mm2|Ver más cables de arranque en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Qué sección deben tener los cables de arranque?
+Al menos 16 mm² para un coche de gasolina pequeño y 25 mm² o más para un diésel o un motor grande. Con cables finos, el coche puede no arrancar y los cables se calientan.
+
+### ¿Cuánto deben medir?
+De 3 a 5 metros. Con menos de 3 metros puede que no lleguen si los coches no pueden ponerse de frente.
+
+### ¿Cables o arrancador portátil?
+Los cables son más baratos pero necesitas otro coche; el arrancador lo haces tú solo, en cualquier sitio. Si sueles aparcar en la calle o en garajes solitarios, el arrancador compensa.
+
+### ¿Se pueden estropear los coches al usar cables?
+Si conectas en el orden correcto y con los motores apagados al conectar, no. Lo explicamos paso a paso en [cómo arrancar el coche con la batería descargada](/blog/como-arrancar-el-coche-con-la-bateria-descargada).

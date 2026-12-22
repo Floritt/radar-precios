@@ -35,3 +35,17 @@ Aunque tengan dibujo, las gomas se endurecen con los años. La fecha de fabricac
 [producto:compresor-aire-portatil]
 
 Si vas a la nieve, mira [neumáticos de invierno o all season](/blog/neumaticos-de-invierno-o-all-season).
+
+## Preguntas frecuentes
+
+### ¿Cuál es la profundidad mínima legal del dibujo?
+1,6 milímetros en España. Por debajo, el neumático no pasa la ITV y te pueden multar. Para frenar bien con lluvia, mejor no bajar de unos 3 milímetros.
+
+### ¿Cada cuántos kilómetros se cambian los neumáticos?
+Depende del neumático, del coche y de cómo conduzcas; muchos duran entre 30.000 y 50.000 km. Lo que manda es el dibujo y el estado, no los kilómetros.
+
+### ¿Cuántos años puede tener un neumático?
+No hay un límite legal. Muchos fabricantes recomiendan revisarlos a partir de unos 5 años y cambiarlos si tienen grietas o la goma está muy endurecida.
+
+### ¿Se pueden cambiar solo dos?
+Sí, los del mismo eje. Los nuevos suelen ir detrás para que el coche sea más estable, pero sigue lo que te indique el taller para tu coche.

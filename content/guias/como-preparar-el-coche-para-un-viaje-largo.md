@@ -37,3 +37,17 @@ Unos días antes, revisa la presión y el dibujo de las ruedas, los niveles de a
 ## Durante el viaje
 
 Para cada dos horas o 200 km, más o menos. Y para saber qué te costará en combustible y dónde repostar más barato por el camino, mira nuestras rutas, como [Madrid a Valencia](/blog/cuanto-cuesta-ir-de-madrid-a-valencia-en-coche) o [Madrid a Sevilla](/blog/cuanto-cuesta-ir-de-madrid-a-sevilla-en-coche), o calcula la tuya con [cómo calcular cuánto cuesta un viaje en coche](/blog/como-calcular-cuanto-cuesta-un-viaje-en-coche).
+
+## Preguntas frecuentes
+
+### ¿Cada cuánto hay que parar en un viaje largo?
+Cada dos horas o unos 200 km, más o menos, y siempre que notes cansancio. Parar unos minutos y caminar un poco despeja más que un café.
+
+### ¿Qué presión hay que poner para un viaje cargado?
+La de coche cargado que indica la pegatina del marco de la puerta o de la tapa del depósito, medida en frío. Suele ser algo más alta que la normal.
+
+### ¿Cuánto me costará la gasolina del viaje?
+Depende de los kilómetros y de lo que gaste tu coche. Con la [calculadora de gasolina](/gasolina/calculadora) lo sabes con el precio de hoy, y tenemos [rutas ya calculadas](/blog/como-calcular-cuanto-cuesta-un-viaje-en-coche).
+
+### ¿Dónde es más barato repostar por el camino?
+Lejos de las áreas de servicio de la autovía, que suelen ser de las más caras. Mira las gasolineras más baratas de la provincia por la que pasas en [Gasolina](/gasolina).

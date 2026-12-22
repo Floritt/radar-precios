@@ -28,3 +28,17 @@ Uno con GPS y conexión móvil para ver el coche en tiempo real desde cualquier 
 Una [barra antirrobo para el volante](/blog/que-barra-antirrobo-volante-comprar) disuade antes de que ocurra.
 
 [amazon:localizador gps moto|Ver localizadores para moto en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Es legal poner un localizador GPS en mi coche?
+En tu propio coche, sí. Ponerlo en el coche de otra persona sin su permiso para seguirla no lo es.
+
+### ¿Sirve un AirTag como localizador del coche?
+Puede ayudar, pero depende de que pase cerca un móvil compatible y avisa a los iPhone cercanos de que hay un AirTag desconocido viajando con ellos, lo que puede alertar al ladrón.
+
+### ¿Dónde se esconde un localizador?
+En un sitio donde no se vea y le llegue señal: evita cajas metálicas cerradas. Los que van conectados a la batería se suelen instalar bajo el salpicadero.
+
+### ¿Hace falta pagar una cuota?
+Los GPS con conexión móvil, sí, porque llevan una tarjeta de datos. Los Bluetooth no tienen cuota, pero no dan la posición en tiempo real.

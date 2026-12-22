@@ -33,3 +33,17 @@ Uno rígido con apertura por los dos lados, que facilita cargarlo desde cualquie
 Si no tienes barras, empieza por [qué barras de techo comprar](/blog/que-barras-de-techo-comprar). Y para ordenar el resto, [cómo organizar el maletero](/blog/como-organizar-el-maletero).
 
 [amazon:bolsa techo coche plegable|Ver bolsas de techo plegables en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Qué capacidad de cofre necesito?
+Para una familia que viaja con maletas, entre 400 y 500 litros es lo más habitual. Si llevas esquís, mira también la longitud interior.
+
+### ¿Cuánto gasta de más un cofre de techo?
+Bastante, porque frena el coche con el aire, sobre todo en autovía. Quítalo cuando no lo uses.
+
+### ¿Qué velocidad máxima con cofre?
+La que indique el fabricante del cofre, que suele rondar los 130 km/h. Con carga en el techo, el coche también es más sensible al viento lateral.
+
+### ¿Cofre o portaequipajes flexible?
+El rígido protege mejor de la lluvia y se cierra con llave; el flexible es más barato y se guarda plegado, pero no es tan estanco ni seguro.

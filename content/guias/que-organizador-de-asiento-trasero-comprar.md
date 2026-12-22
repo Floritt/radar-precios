@@ -28,3 +28,17 @@ Objetos pesados o duros en los bolsillos altos: en un frenazo pueden golpear. De
 - Paradas cada dos horas, más o menos.
 
 [amazon:organizador asiento trasero coche|Ver más organizadores en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Es seguro llevar la tablet en el reposacabezas?
+En una funda o soporte bien fijado, sí. Una tablet suelta en un frenazo se convierte en un proyectil.
+
+### ¿Se puede usar con una silla a contramarcha?
+Si la silla apoya en el respaldo del asiento delantero, el organizador no debe quedar entre los dos. Mira el manual de la silla.
+
+### ¿Qué conviene llevar en el organizador?
+Cosas ligeras: toallitas, agua, cuentos, juguetes blandos. Lo pesado, en el suelo o en el maletero.
+
+### ¿Se puede lavar?
+Los de tela impermeable se limpian con un paño húmedo; algunos admiten lavadora en frío. Mira la etiqueta.

@@ -42,3 +42,17 @@ Un testigo de motor que parpadea suele indicar un problema más serio que uno fi
 ## Lo que dice tu manual
 
 Cada marca usa dibujos parecidos, pero no idénticos. El manual del coche tiene la lista completa con lo que significa cada uno.
+
+## Preguntas frecuentes
+
+### ¿Qué significa si el testigo del motor parpadea?
+Suele indicar un fallo de encendido que puede dañar el catalizador. Baja la velocidad, evita acelerar fuerte y llévalo al taller cuanto antes.
+
+### ¿Puedo pasar la ITV con un testigo encendido?
+Muchos testigos encendidos, como el del airbag, el del ABS o el del motor, son motivo de defecto en la ITV. Revísalo antes de ir.
+
+### ¿Qué hago si se enciende el testigo de presión de los neumáticos?
+Para cuando puedas, mira si alguna rueda está baja y ajusta la presión en frío. Si se vuelve a encender, puede haber un pinchazo lento.
+
+### ¿Qué indican los testigos verdes y azules?
+Son informativos: luces encendidas, intermitentes, control de crucero. No avisan de ninguna avería.

@@ -31,3 +31,17 @@ Todas las opciones y lo que dice la norma en [cómo llevar al perro en el coche]
 - Una [rampa](/blog/que-rampa-para-perro-coche-comprar) si es mayor o le cuesta subir.
 
 [amazon:rejilla separadora perro coche|Ver más rejillas en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Es obligatoria la rejilla separadora?
+No como tal, pero el perro tiene que ir sujeto para que no pueda moverse por el coche ni molestar. Para perros grandes en el maletero, la rejilla es la forma más habitual.
+
+### ¿Sirve en cualquier coche?
+En coches con el maletero abierto al habitáculo, como familiares y SUV. En los que tienen bandeja y maletero cerrado, no tiene sentido.
+
+### ¿Rejilla metálica o red?
+Metálica para perros grandes o nerviosos: una red sirve para equipaje ligero, pero no frena a un perro.
+
+### ¿Se puede ir con la rejilla siempre puesta?
+Sí, si no te tapa la visión por el retrovisor interior más de lo necesario. Las regulables se pueden quitar cuando no viaja el perro.

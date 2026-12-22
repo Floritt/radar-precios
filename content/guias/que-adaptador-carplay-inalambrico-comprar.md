@@ -28,3 +28,17 @@ Uno compatible con tu móvil, CarPlay para iPhone o Android Auto para Android, o
 Las opciones son un transmisor FM o un adaptador Bluetooth: lo contamos en [qué transmisor FM Bluetooth comprar](/blog/que-transmisor-fm-bluetooth-comprar). Y para el móvil, un [soporte magnético](/producto/soporte-movil-coche-magnetico).
 
 [amazon:adaptador carplay inalambrico|Ver más adaptadores en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Funciona un adaptador inalámbrico en cualquier coche?
+Solo en coches que ya tienen CarPlay o Android Auto con cable. El adaptador convierte esa conexión en inalámbrica, pero no la añade si el coche no la tiene.
+
+### ¿Gasta mucha batería del móvil?
+Más que con cable, porque usa wifi y Bluetooth a la vez. En viajes largos conviene cargar el móvil mientras tanto.
+
+### ¿Hay retraso en la música o en la pantalla?
+Puede haber un pequeño retraso, sobre todo al tocar la pantalla. Para escuchar música o seguir el navegador, casi no se nota.
+
+### ¿Un adaptador vale para CarPlay y Android Auto?
+Algunos sí, y otros solo para uno de los dos. Míralo en la caja antes de comprarlo.

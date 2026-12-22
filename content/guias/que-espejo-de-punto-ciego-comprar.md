@@ -30,3 +30,17 @@ En un espejo convexo los coches parecen más lejos de lo que están. Úsalo para
 Si te cuesta aparcar, mira también [qué sensores de aparcamiento comprar](/blog/que-sensores-de-aparcamiento-comprar).
 
 [amazon:espejo punto ciego|Ver más espejos de punto ciego en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Sustituyen a mirar por encima del hombro?
+No. Ayudan a ver lo que queda en el ángulo muerto, pero antes de cambiar de carril sigue siendo necesario girar un poco la cabeza.
+
+### ¿Cristal o plástico?
+De cristal: se rayan menos y la imagen se deforma menos. Los de plástico son más baratos pero se estropean antes con el sol y el lavado.
+
+### ¿Se pueden quitar sin dañar el retrovisor?
+Sí, con paciencia: calentando un poco el adhesivo y pasando un hilo por detrás. Los restos se limpian con alcohol.
+
+### ¿Hacen falta si el coche tiene detector de ángulo muerto?
+Normalmente no, aunque algunos conductores los usan igual como ayuda extra.

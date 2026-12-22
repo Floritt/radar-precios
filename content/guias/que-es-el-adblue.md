@@ -34,7 +34,7 @@ Rellénalo en cuanto puedas. Si el aviso no se apaga tras rellenar, puede ser un
 
 ## Cuánto cuesta y dónde es más barato
 
-En el surtidor suele salir más barato por litro que en garrafa. Muchas gasolineras comunican al Ministerio el precio de su AdBlue: cuando lo hacen, lo verás en la ficha de la gasolinera, junto al del gasóleo. Búscalas en [Gasolina](/gasolina).
+En el surtidor suele salir más barato por litro que en garrafa. Muchas gasolineras comunican al Ministerio el precio de su AdBlue de surtidor. En [precio del AdBlue](/gasolina/adblue) tienes la media de hoy, las gasolineras donde está más barato y la media de cada provincia; y en la ficha de cada gasolinera, su precio junto al del gasóleo.
 
 ## Preguntas frecuentes
 

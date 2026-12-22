@@ -26,3 +26,17 @@ Uno que se fije firme a las dos barras del reposacabezas delantero, que admita e
 Para tener todo a mano, un [organizador para el respaldo](/blog/que-organizador-de-asiento-trasero-comprar). Y lo que hay que saber de sillas en [cómo llevar a los niños en el coche](/blog/como-llevar-a-los-ninos-en-el-coche).
 
 [amazon:auriculares infantiles volumen limitado|Ver auriculares infantiles en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Es legal que los niños vean la tablet en el coche?
+Sí, siempre que el conductor no pueda verla mientras conduce. Colócala en el respaldo delantero, mirando hacia atrás.
+
+### ¿Qué tamaño de tablet admite?
+Lo indica cada soporte en pulgadas. Mide la tablet con su funda, que suele ser lo que no entra.
+
+### ¿Se marean menos los niños viendo la tablet?
+Al contrario: mirar una pantalla puede marear. Mejor sesiones cortas, a la altura de los ojos, y paradas cada dos horas.
+
+### ¿Un soporte de una barra o de dos?
+De dos: queda mucho más firme y no se mueve con los baches ni en un frenazo.

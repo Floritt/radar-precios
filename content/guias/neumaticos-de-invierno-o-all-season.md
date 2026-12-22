@@ -35,3 +35,17 @@ Son la opción más sencilla. Comparamos fundas y cadenas en [cadenas o fundas p
 - Si eliges de invierno, piensa dónde vas a guardar los de verano.
 
 Y para conducir con nieve, lee [cómo conducir con nieve](/blog/como-conducir-con-nieve).
+
+## Preguntas frecuentes
+
+### ¿Merecen la pena los neumáticos de cuatro estaciones?
+Si vives en una zona de clima suave con alguna helada o nevada al año, sí: evitas cambiar de neumáticos dos veces al año y vas preparado para el frío.
+
+### ¿Qué significa el símbolo de la montaña con el copo de nieve?
+Que el neumático ha superado una prueba de agarre en nieve. Se llama 3PMSF y es la marca que conviene buscar.
+
+### ¿Gastan más combustible los neumáticos de invierno?
+Algo más, por su goma más blanda y su dibujo. Por eso no conviene llevarlos todo el año en un clima cálido.
+
+### ¿Hay que avisar al seguro si cambio a neumáticos de invierno?
+Si son del mismo tamaño e índices que indica la ficha técnica, no hace falta. Si cambias de medida, consulta antes si está homologada para tu coche.

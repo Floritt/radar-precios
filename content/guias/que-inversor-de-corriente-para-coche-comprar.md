@@ -28,3 +28,17 @@ La mayoría de tomas de mechero admiten poca potencia y llevan un fusible. Por e
 Para cargar solo el móvil, basta un [cargador USB-C](/producto/cargador-coche-usb-c).
 
 [amazon:inversor corriente 300W coche|Ver más inversores en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Qué potencia de inversor necesito?
+Suma los vatios de lo que vas a enchufar a la vez y deja margen. Para un portátil y un móvil basta uno pequeño; para algo con motor o resistencia, mucho más.
+
+### ¿Vale un inversor de onda modificada?
+Para aparatos sencillos, a veces. Para portátiles, cargadores y electrónica en general, mejor de onda senoidal pura: con onda modificada pueden calentarse o zumbar.
+
+### ¿Cuánto aguanta la batería del coche?
+Con el motor apagado, poco si gastas mucho. Para potencias altas, úsalo con el motor en marcha o con una batería auxiliar.
+
+### ¿Se puede conectar a la toma de mechero?
+Solo los de poca potencia. Por encima de lo que admite la toma, el inversor va directo a la batería con su cable y su fusible.

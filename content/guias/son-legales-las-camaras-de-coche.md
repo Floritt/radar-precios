@@ -31,3 +31,17 @@ Llevar una cámara en el coche para uso personal no está prohibido en España. 
 3. Rellena el parte amistoso y avisa a tu seguro de que tienes grabación.
 
 Lo explicamos en [qué hacer en un accidente leve](/blog/que-hacer-en-un-accidente-leve).
+
+## Preguntas frecuentes
+
+### ¿Puedo usar el vídeo de la cámara como prueba?
+Puedes aportarlo a tu seguro y, en un juicio, el juez decide si lo admite y qué valor le da.
+
+### ¿Puedo subir el vídeo a redes sociales?
+Con cuidado: difumina caras y matrículas. Publicar grabaciones donde se reconoce a personas puede darte problemas con la protección de datos.
+
+### ¿Me pueden multar por llevarla?
+Por llevarla, no. Sí por manipularla mientras conduces o si te quita visión por estar mal colocada.
+
+### ¿El modo aparcamiento gasta batería?
+Sí. Para usarlo, conviene un kit de conexión que corte la alimentación si la batería baja de cierto nivel.

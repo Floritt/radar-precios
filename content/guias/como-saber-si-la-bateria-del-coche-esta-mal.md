@@ -37,3 +37,17 @@ Te explicamos cómo usarlo, o cómo hacerlo con pinzas y otro coche, en [cómo a
 ## Al cambiarla
 
 Pon una de la capacidad y el tamaño que indica el manual. Los coches con arranque y parada automáticos suelen necesitar baterías de un tipo especial (EFB o AGM). La vieja se entrega para reciclar: no la tires a la basura.
+
+## Preguntas frecuentes
+
+### ¿Cuánto dura la batería de un coche?
+Muchas duran entre cuatro y seis años, pero depende del uso, del clima y de si el coche hace muchos trayectos cortos o pasa mucho tiempo parado.
+
+### ¿Cuántos voltios debe tener una batería de coche?
+Con el coche apagado desde hace unas horas, alrededor de 12,6 voltios si está bien. Bastante por debajo de 12,4 indica que está descargada o envejecida.
+
+### ¿Se descarga la batería con el coche parado?
+Sí, poco a poco, porque algunos sistemas siguen consumiendo. Si el coche va a pasar semanas sin moverse, un cargador de mantenimiento la mantiene a punto: lo explicamos en [qué cargador de batería de coche comprar](/blog/que-cargador-de-bateria-de-coche-comprar).
+
+### ¿Puedo cambiar yo la batería?
+En muchos coches, sí, con unas herramientas básicas. En los que tienen arranque y parada automáticos o mucha electrónica, a veces hay que registrar la batería nueva en el sistema: en ese caso, mejor en el taller.

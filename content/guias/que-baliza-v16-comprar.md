@@ -32,3 +32,17 @@ En la guantera o en el bolsillo de la puerta del conductor, nunca en el maletero
 ## Completa el kit
 
 Ya que revisas lo que llevas en el coche, comprueba también el [chaleco](/producto/chaleco-reflectante-homologado) y, si el coche pasa días parado, un [arrancador de batería](/producto/noco-boost-plus-gb40) evita la grúa por una batería descargada.
+
+## Preguntas frecuentes
+
+### ¿Valen todavía los triángulos?
+No. Desde el 1 de enero de 2026, la única señal válida para un coche detenido en la vía es la baliza V16 conectada.
+
+### ¿Hay que pagar una cuota por la conexión?
+La conexión con la DGT va incluida durante los años que indica cada modelo. Compara ese dato antes de comprar.
+
+### ¿Dónde se pone la baliza?
+En el techo del coche, sacando el brazo por la ventanilla, sin bajar. Lleva un imán en la base para que no se caiga.
+
+### ¿Qué pasa si llevo una V16 que no es conectada?
+Que no vale: desde 2026 solo sirven las conectadas que envían la ubicación a la DGT. Busca en la caja que lo indique y el código de certificación.

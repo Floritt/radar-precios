@@ -34,3 +34,17 @@ Depende de la ciudad. En las que la exigen, llevarla puesta evita problemas con 
 ## Si crees que te corresponde otra
 
 Si tu coche cumple una norma Euro superior a la que indica su fecha, puedes pedir la corrección a la DGT con un certificado del fabricante.
+
+## Preguntas frecuentes
+
+### ¿Cuánto cuesta la pegatina de la DGT?
+En Correos cuesta 5 euros. Se compra presentando el permiso de circulación del coche.
+
+### ¿Puedo conseguir una etiqueta mejor para mi coche?
+La etiqueta depende del motor y de su norma de emisiones, y no cambia sola. Solo cambia si cambia la clasificación técnica del coche, por ejemplo con una transformación a gas homologada.
+
+### ¿Qué pasa si mi coche no tiene etiqueta?
+Puede circular con normalidad fuera de las zonas de bajas emisiones. Dentro de ellas, cada ciudad decide si puede entrar, cuándo y con qué excepciones.
+
+### ¿Las motos también tienen etiqueta?
+Sí, con sus propias fechas y normas de emisiones. Se comprueba igual, con la matrícula en la web de la DGT o en miDGT.

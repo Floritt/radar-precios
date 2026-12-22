@@ -30,3 +30,17 @@ Las de goma, con agua y jabón neutro, y bien secas antes de volver a ponerlas. 
 Una [funda para el asiento trasero](/producto/funda-asiento-perro) completa la protección.
 
 [amazon:alfombrillas coche goma|Ver más alfombrillas en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Mejor de goma o de moqueta?
+De goma si en tu coche entra agua, barro, nieve o arena: se limpian con agua y protegen mejor. De moqueta si buscas mejor aspecto y menos ruido.
+
+### ¿Sirven las alfombrillas universales?
+Sirven, pero cubren peor el suelo y se mueven más. Las de tu modelo encajan con los anclajes del coche y quedan fijas.
+
+### ¿Por qué no se pueden poner dos alfombrillas juntas?
+Porque la de encima puede deslizarse y quedarse bajo el acelerador o el freno.
+
+### ¿Cómo se quita el olor a goma?
+Déjalas airear unos días al sol antes de ponerlas. Las de TPE suelen oler menos desde el principio.

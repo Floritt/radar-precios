@@ -29,3 +29,17 @@ Hay máquinas limpiatapicerías que inyectan agua con jabón y la aspiran. Son l
 - Usar lejía o productos de casa agresivos.
 
 El resto del interior, en [cómo limpiar el coche por dentro](/blog/como-limpiar-el-coche-por-dentro).
+
+## Preguntas frecuentes
+
+### ¿Cómo quito el mal olor del coche?
+Aspira bien, airea el coche y, en la tela, espolvorea bicarbonato, déjalo unas horas y vuelve a aspirar. Si el olor viene del aire acondicionado, puede tocar cambiar el filtro de habitáculo.
+
+### ¿Se puede limpiar el techo del coche?
+Sí, con cuidado: echa el producto en el paño y no directamente en la tela, porque el adhesivo del techo puede despegarse con la humedad.
+
+### ¿Cuánto tarda en secar la tapicería?
+Unas horas con las ventanillas abiertas, si no la has empapado. Con una máquina limpiatapicerías, algo más.
+
+### ¿Vale el mismo limpiador para cuero?
+No. El cuero necesita un limpiador específico y después un acondicionador para que no se agriete.

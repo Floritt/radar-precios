@@ -33,3 +33,17 @@ Ventila el garaje mientras carga y mantén lejos chispas y llamas.
 [amazon:cargador bateria coche inteligente|Ver más cargadores en Amazon]
 
 Si no sabes si tu batería está bien, mira [cómo saber si la batería del coche está mal](/blog/como-saber-si-la-bateria-del-coche-esta-mal).
+
+## Preguntas frecuentes
+
+### ¿Cuánto tarda en cargar una batería de coche?
+Depende de lo descargada que esté y de los amperios del cargador: con uno de 4 a 10 A, varias horas. Los cargadores inteligentes indican cuándo ha terminado.
+
+### ¿Se puede dejar el cargador conectado siempre?
+Uno inteligente con modo de mantenimiento, sí: regula la carga solo. Es útil para coches que pasan semanas parados.
+
+### ¿Hace falta quitar la batería del coche para cargarla?
+En la mayoría de los casos, no: se carga en el coche, con el motor apagado. Sigue el orden de conexión que indique el cargador.
+
+### ¿Sirve para baterías de moto?
+Muchos cargadores tienen un modo de 6 V o de baja intensidad para motos. Míralo en la caja antes de comprar.

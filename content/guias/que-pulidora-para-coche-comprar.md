@@ -30,3 +30,17 @@ Pasa la uña por encima: si no se engancha, suele ser superficial y se puede pul
 Para lavar sin rayar, mira [qué kit de limpieza de coche comprar](/blog/que-kit-de-limpieza-de-coche-comprar).
 
 [amazon:kit pulimento coche almohadillas|Ver kits de pulido en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Se pueden quitar los arañazos con una pulidora?
+Los superficiales, sí. Si la uña se engancha en el arañazo, probablemente necesite retoque de pintura.
+
+### ¿Roto-orbital o rotativa?
+Roto-orbital si empiezas: calienta menos la pintura y es difícil estropearla. La rotativa corta más rápido, pero requiere práctica.
+
+### ¿Cada cuánto se puede pulir un coche?
+Pocas veces: cada pulido quita una capa fina de barniz. Una o dos veces al año como mucho, y protegiendo con cera entre medias.
+
+### ¿Hace falta cera después de pulir?
+Sí. El pulido deja la pintura limpia y sin protección; la cera o el sellador la protegen del sol y la suciedad.

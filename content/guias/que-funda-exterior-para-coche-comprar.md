@@ -28,3 +28,17 @@ Una de la talla de tu coche, impermeable pero transpirable para que no se conden
 Una [funda para el parabrisas](/producto/funda-parabrisas-antihielo) es más rápida de poner y evita el hielo por las mañanas.
 
 [amazon:funda coche exterior|Ver más fundas para coche en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Raya la pintura una funda exterior?
+Puede, si la pones sobre el coche sucio o si el viento la mueve. Con el coche limpio, forro suave y cintas bien ajustadas, el riesgo es mínimo.
+
+### ¿Funda de exterior o de garaje?
+La de garaje solo protege del polvo. Para la calle hace falta una impermeable y transpirable, con cintas para el viento.
+
+### ¿Protege del granizo?
+Una funda normal, poco. Hay fundas acolchadas especiales para granizo, más gruesas y más caras.
+
+### ¿Se puede poner con el coche mojado?
+Mejor no: la humedad queda atrapada debajo y puede dejar marcas. Espera a que esté seco.

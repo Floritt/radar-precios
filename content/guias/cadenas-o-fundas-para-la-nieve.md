@@ -37,3 +37,17 @@ Mira la medida en el lateral del neumático, por ejemplo 205/55 R16, y búscala 
 - Lleva unos guantes y una linterna en la misma bolsa.
 - Con ellas puestas, no pases de 50 km/h y quítalas en cuanto pises asfalto limpio.
 - Deja también en el parabrisas una [funda antihielo](/producto/funda-parabrisas-antihielo) si el coche duerme fuera.
+
+## Preguntas frecuentes
+
+### ¿Son legales las fundas textiles?
+Sí, si cumplen la norma EN 16662-1. Con ella valen igual que las cadenas metálicas cuando son obligatorias.
+
+### ¿En qué ruedas se ponen?
+En las de tracción: delante en un coche de tracción delantera y detrás en uno de propulsión. En un todoterreno, mira el manual.
+
+### ¿A qué velocidad se puede ir con cadenas?
+Con cadenas o fundas, no pases de 50 km/h o del máximo que indique el fabricante, y quítalas en cuanto el asfalto esté limpio.
+
+### ¿Necesito cadenas si llevo neumáticos de invierno?
+No para cumplir la señal: los neumáticos de invierno o de cuatro estaciones homologados para nieve valen cuando las cadenas son obligatorias. Aun así, conviene llevarlas si vas a zona de mucha nieve.

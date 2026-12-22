@@ -38,3 +38,17 @@ En un sitio llano y seguro, con el freno de mano puesto, afloja un poco los torn
 - Dejar a los pasajeros dentro.
 
 Si no estás seguro, mira [qué hacer si pinchas una rueda](/blog/que-hacer-si-pinchas-una-rueda) para ver las otras opciones.
+
+## Preguntas frecuentes
+
+### ¿Cuánto se puede circular con la rueda de repuesto estrecha?
+La de emergencia está pensada para llegar al taller: respeta la velocidad de su pegatina, normalmente 80 km/h, y no hagas muchos kilómetros con ella.
+
+### ¿Y si mi coche no lleva rueda de repuesto?
+Muchos coches traen un kit antipinchazos, con un sellador y un compresor. Sirve para pinchazos pequeños en la banda de rodadura, no para cortes en el lateral. Lo explicamos en [qué kit antipinchazos comprar](/blog/que-kit-antipinchazos-comprar).
+
+### ¿Con qué fuerza se aprietan los tornillos?
+Con la que indica el manual. Si no tienes llave dinamométrica, aprieta con firmeza y pide que los revisen en el taller.
+
+### ¿Puedo cambiar una rueda en la autovía?
+Solo si el coche está completamente fuera de la calzada y en un sitio seguro. Si el arcén es estrecho o hay poca visibilidad, señaliza, ponte detrás de la barrera y llama a la asistencia.

@@ -36,3 +36,17 @@ Los pelos se quitan mejor con un guante de goma o un cepillo de goma pasado en u
 ## Para mantenerlo
 
 Un [organizador de maletero](/producto/organizador-maletero) evita que las cosas rueden y se acumulen. Te damos ideas en [cómo organizar el maletero](/blog/como-organizar-el-maletero).
+
+## Preguntas frecuentes
+
+### ¿Cada cuánto conviene limpiarlo?
+Un repaso rápido cada pocas semanas y una limpieza a fondo cada pocos meses, o antes si llevas niños o perro.
+
+### ¿Con qué se limpia el salpicadero?
+Con un paño de microfibra húmedo y limpiador de plásticos, o agua con un poco de jabón neutro. Evita los productos que dejan brillo grasiento: se reflejan en el parabrisas.
+
+### ¿Cómo se quitan las manchas de la tapicería?
+Con un limpiador de tapicería, probándolo antes en una zona que no se vea, y frotando con suavidad. Lo explicamos en [qué limpiador de tapicería de coche comprar](/blog/que-limpiador-de-tapiceria-de-coche-comprar).
+
+### ¿Cómo quito el mal olor del coche?
+Limpia a fondo, ventila, cambia el filtro del habitáculo si toca y deja el coche al sol con las ventanillas un poco abiertas. Los ambientadores solo tapan el olor.

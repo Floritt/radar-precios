@@ -25,3 +25,17 @@ Un kit de cuatro sensores traseros con aviso sonoro y una pequeña pantalla con 
 Lo ideal es combinar los dos.
 
 [amazon:sensores aparcamiento delanteros|Ver sensores delanteros en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Es difícil instalar sensores de aparcamiento?
+Hay que taladrar el paragolpes y pasar el cable hasta la luz de marcha atrás. Con maña se puede hacer en casa, pero en un taller queda mejor.
+
+### ¿Se pueden pintar los sensores?
+Muchos sí, del color del coche, con pintura fina. Una capa gruesa puede afectar a la detección.
+
+### ¿Funcionan con la bola de remolque puesta?
+La bola puede hacer que piten sin motivo. Algunos kits permiten ignorarla; si no, desmonta la bola cuando no la uses.
+
+### ¿Sensores delanteros o solo traseros?
+Los traseros son los más útiles. Los delanteros ayudan en garajes estrechos y con coches de morro largo.

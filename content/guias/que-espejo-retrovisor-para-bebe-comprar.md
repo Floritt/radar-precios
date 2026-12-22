@@ -31,3 +31,17 @@ Uno de material irrompible, de buen tamaño y que se fije con doble correa al re
 Sillas, contramarcha y normas en [cómo llevar a los niños en el coche](/blog/como-llevar-a-los-ninos-en-el-coche). Y para el sol, unos [parasoles laterales](/blog/que-cortinillas-para-coche-comprar).
 
 [amazon:espejo retrovisor bebe coche|Ver más espejos para bebé en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Es seguro un espejo para ver al bebé?
+Si es de material irrompible y va bien sujeto con doble correa, sí. Evita los de cristal y los que quedan sueltos.
+
+### ¿Dónde va mejor la silla del bebé?
+La plaza central trasera suele ser la más protegida si la silla se puede instalar bien allí. Si no, en una de las laterales traseras, siguiendo el manual de la silla y del coche.
+
+### ¿Hasta cuándo hace falta?
+Mientras el bebé viaje a contramarcha y no puedas verle la cara desde el retrovisor interior.
+
+### ¿Es mejor uno con luces o música?
+Mejor sin luces: de noche pueden distraerte y deslumbrar. Si quieres entretenerle, un juguete blando que no se convierta en proyectil.

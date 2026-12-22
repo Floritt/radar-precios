@@ -34,3 +34,17 @@ De bola de remolque si tu coche la tiene: es el más cómodo de cargar y el que 
 Si además necesitas barras de techo, mira [qué barras de techo comprar](/blog/que-barras-de-techo-comprar).
 
 [amazon:portabicicletas porton trasero|Ver portabicis de portón en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Hace falta la señal V-20 con portabicicletas?
+Sí, cuando las bicis o el soporte sobresalen por detrás del coche. Si sobresalen por todo el ancho, hacen falta dos.
+
+### ¿Qué pasa si el portabicis tapa la matrícula o las luces?
+Que tiene que llevar sus propias luces y una placa con la matrícula. Muchos de bola ya las traen; si no, la multa es de 200 euros.
+
+### ¿Hay que homologar el portabicicletas?
+Los de techo y de portón se consideran carga y no se homologan, siempre que no tapen luces ni matrícula. La bola de remolque sí tiene que estar homologada y en la ficha técnica.
+
+### ¿Se pueden llevar bicis eléctricas?
+Sí, con un portabicis que admita su peso. Pesan bastante más que una bici normal: suma las dos y compara con lo que aguantan el soporte y la bola.

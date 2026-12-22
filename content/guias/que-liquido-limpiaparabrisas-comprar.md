@@ -28,3 +28,17 @@ No lo confundas con el depósito del refrigerante ni con el del líquido de fren
 Revisa también las [escobillas](/blog/que-escobillas-limpiaparabrisas-comprar) y mira [qué llevar en el coche en invierno](/blog/que-llevar-en-el-coche-en-invierno).
 
 [amazon:liquido limpiaparabrisas verano antimosquitos|Ver líquidos de verano en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Se puede poner agua sola en el limpiaparabrisas?
+En verano, sí, aunque limpia peor los insectos y la grasa. En invierno, no: puede congelarse en el depósito y en los conductos.
+
+### ¿Se pueden mezclar dos líquidos distintos?
+En general sí, si son líquidos limpiaparabrisas, aunque la mezcla rebaja la protección contra el frío del que la tenga mayor. Sigue la etiqueta.
+
+### ¿Qué pasa si se congela el depósito?
+Que te quedas sin limpiaparabrisas y la bomba puede estropearse si insistes en accionarlo. Espera a que se descongele y rellena con líquido con anticongelante.
+
+### ¿Dónde está el depósito del limpiaparabrisas?
+Bajo el capó, con el símbolo del parabrisas y el chorro de agua, normalmente con tapa azul. No lo confundas con el del refrigerante ni con el del líquido de frenos.

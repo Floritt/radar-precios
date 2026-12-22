@@ -29,3 +29,17 @@ Uno que combine sellador y compresor de 12 V, con fecha de caducidad larga y fá
 Con un corte en el flanco, solo vale la rueda de repuesto o la grúa. Lo explicamos en [qué hacer si pinchas una rueda](/blog/que-hacer-si-pinchas-una-rueda).
 
 [amazon:kit reparacion pinchazos mechas|Ver kits de mechas en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cuántos kilómetros puedo hacer después de usar el kit?
+Los que indique el kit, normalmente a velocidad reducida y solo hasta el taller. Es una reparación de emergencia, no definitiva.
+
+### ¿Caduca el sellador?
+Sí, y conviene revisarlo: la fecha va en el bote. Un sellador caducado puede no sellar bien el pinchazo.
+
+### ¿Estropea el sensor de presión?
+Algunos selladores pueden dañarlo. Si tu coche tiene sensores en las válvulas, elige uno que indique que es compatible.
+
+### ¿Se puede reparar el neumático después?
+Muchas veces sí, si el pinchazo es pequeño. Avisa en el taller de que has usado sellador, porque tienen que limpiarlo por dentro.

@@ -50,3 +50,17 @@ Con un arrancador no dependes de otro coche ni de la grúa. Te explicamos cómo 
 - Revisa la presión de las ruedas en frío; con las bajadas de temperatura baja un poco.
 - Comprueba el líquido limpiaparabrisas y que lleve anticongelante.
 - Mira el estado de las carreteras en la web de la DGT si vas a zona de montaña.
+
+## Preguntas frecuentes
+
+### ¿Es obligatorio llevar cadenas en invierno?
+No siempre. Son obligatorias cuando la señal lo indica en un tramo con nieve o hielo, y en esos casos suelen admitirse también los neumáticos de invierno y otros dispositivos homologados.
+
+### ¿Valen las fundas textiles cuando piden cadenas?
+Las fundas homologadas suelen admitirse como dispositivo antideslizante. Fíjate en lo que indique la señal y las indicaciones de la DGT para cada tramo.
+
+### ¿Qué hago si me quedo atrapado por la nieve?
+Quédate en el coche, abrigado, y llama al 112. Si enciendes el motor para calentarte, que sea de vez en cuando, con una ventanilla algo abierta y el tubo de escape libre de nieve.
+
+### ¿Hay que revisar la presión más a menudo en invierno?
+Conviene: con el frío la presión baja. Revísala una vez al mes y antes de un viaje largo, siempre en frío.

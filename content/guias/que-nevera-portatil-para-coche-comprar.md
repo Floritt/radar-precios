@@ -30,3 +30,17 @@ De compresor si quieres frío de verdad, incluso congelar, independientemente de
 Una nevera pasiva con acumuladores pesa menos y no necesita enchufe: mira [qué nevera de playa comprar](/blog/que-nevera-de-playa-comprar).
 
 [amazon:nevera termoelectrica coche|Ver neveras termoeléctricas en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cuánto enfría una nevera termoeléctrica?
+Unos grados por debajo de la temperatura de fuera, según el modelo. Con mucho calor no mantiene frío de verdad: para eso, una de compresor.
+
+### ¿Se puede dejar enchufada con el coche apagado?
+Una de compresor con protección de batería, durante un tiempo, porque se apaga antes de vaciarla. Una termoeléctrica consume siempre y puede descargar la batería.
+
+### ¿Qué capacidad necesito?
+Para una escapada de pareja, una pequeña basta. Para una familia o varios días, una más grande, y mejor si cabe una botella de pie.
+
+### ¿Cómo enfría más rápido?
+Enchúfala en casa a 230 V la noche antes y métela con la comida ya fría. Así en el coche solo tiene que mantener el frío.

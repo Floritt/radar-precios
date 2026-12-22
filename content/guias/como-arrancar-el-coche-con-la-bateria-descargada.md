@@ -48,3 +48,17 @@ En esos casos, llama a tu seguro.
 - Si el coche pasa semanas parado, arráncalo y muévelo de vez en cuando.
 - No dejes luces ni aparatos conectados con el motor apagado.
 - Lleva un arrancador en el maletero, sobre todo en invierno. Tienes otras ideas en [qué llevar en el coche en invierno](/blog/que-llevar-en-el-coche-en-invierno).
+
+## Preguntas frecuentes
+
+### ¿Cuánto hay que circular para cargar la batería?
+Al menos 20 o 30 minutos, mejor por carretera. Con trayectos cortos el alternador no tiene tiempo de recargarla.
+
+### ¿Se puede arrancar con pinzas un coche automático?
+Sí, igual que uno manual. Lo que no se puede en un automático es arrancarlo empujando.
+
+### ¿Sirve empujar el coche?
+Solo en coches con cambio manual, y muchos fabricantes no lo recomiendan. Es más seguro un arrancador o unas pinzas.
+
+### ¿Qué arrancador o qué pinzas compro?
+Con potencia de sobra para tu motor, porque los diésel grandes necesitan más, y con protección contra la conexión al revés. Lo explicamos en [qué cables de arranque comprar](/blog/que-cables-de-arranque-comprar).

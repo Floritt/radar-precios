@@ -30,3 +30,17 @@ Al frenar, la nieve del techo cae sobre el parabrisas y te deja sin visibilidad.
 Más trucos en [cómo quitar el hielo del parabrisas](/blog/como-quitar-el-hielo-del-parabrisas) y [cómo conducir con nieve](/blog/como-conducir-con-nieve). Para evitar el hielo, una [funda para el parabrisas](/producto/funda-parabrisas-antihielo).
 
 [amazon:cepillo rascador nieve coche|Ver más cepillos quitanieves en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Es obligatorio quitar la nieve del techo?
+Es responsabilidad del conductor que la carga y el coche no supongan un peligro; la nieve del techo puede caer sobre el parabrisas o salir volando hacia otros coches. Quítala siempre antes de salir.
+
+### ¿Raya la pintura un cepillo quitanieves?
+Uno de cerdas suaves o con espátula de espuma, no. Evita los cepillos duros y no arrastres la nieve con hielo o arena pegada.
+
+### ¿Sirve el rascador para el parabrisas?
+Sí, el de plástico. Nunca uses objetos metálicos, que rayan el cristal.
+
+### ¿Qué hago si el hielo es muy grueso?
+Deja el aire caliente al parabrisas unos minutos y rasca cuando se ablande. Nunca eches agua caliente. Más en [cómo quitar el hielo del parabrisas](/blog/como-quitar-el-hielo-del-parabrisas).

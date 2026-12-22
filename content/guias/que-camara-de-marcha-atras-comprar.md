@@ -34,3 +34,17 @@ Una con buena visión nocturna, líneas de guía en pantalla y resistente al agu
 Para grabar lo que pasa delante y detrás mientras conduces, lo que buscas es una cámara de coche: te contamos [si son legales](/blog/son-legales-las-camaras-de-coche).
 
 [amazon:camara marcha atras coche|Ver más cámaras de marcha atrás en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Es difícil instalar una cámara de marcha atrás?
+Las inalámbricas son sencillas: la cámara se conecta a la luz de marcha atrás y la pantalla, a la toma de 12 V. Las de cable necesitan pasar el cable por el coche hasta el salpicadero, mejor en un taller.
+
+### ¿Se puede ver en la pantalla del coche?
+Solo si la pantalla tiene entrada de cámara o un adaptador para tu modelo. Si no, la imagen se ve en una pantalla propia, en el retrovisor o en el móvil.
+
+### ¿Sensores de aparcamiento o cámara?
+Los sensores avisan con pitidos y son más baratos; la cámara te deja ver qué hay detrás. Juntos funcionan mejor. Comparamos sensores en [qué sensores de aparcamiento comprar](/blog/que-sensores-de-aparcamiento-comprar).
+
+### ¿Funcionan de noche?
+Las que tienen visión nocturna o leds infrarrojos, sí. Mira ese dato si aparcas en garajes oscuros.

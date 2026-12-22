@@ -30,3 +30,17 @@ Unas compatibles con tu modelo exacto y tu tipo de techo, liso, con barras longi
 Para el equipaje, [qué cofre de techo comprar](/blog/que-cofre-de-techo-comprar); para las bicis, [qué portabicicletas comprar](/blog/que-portabicicletas-comprar).
 
 [amazon:barras techo coche|Ver más barras de techo en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cuánto peso aguantan las barras de techo?
+Lo que indique la menor de las dos cifras: la carga máxima de las barras y la del techo de tu coche, que viene en el manual. Muchos turismos admiten entre 50 y 100 kg, contando el peso de las barras y del cofre.
+
+### ¿Se pueden poner barras en un techo liso?
+Sí, con un kit específico para tu modelo que se sujeta al marco de las puertas.
+
+### ¿Gastan más gasolina las barras vacías?
+Sí, algo: frenan el coche con el aire y hacen ruido. Quítalas cuando no las vayas a usar en un tiempo.
+
+### ¿Aluminio o acero?
+Las de aluminio con perfil aerodinámico pesan menos, hacen menos ruido y gastan menos; las de acero son más baratas.

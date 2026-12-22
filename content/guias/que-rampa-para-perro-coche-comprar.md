@@ -29,3 +29,17 @@ Una plegable o telescópica, con superficie antideslizante, que aguante el peso 
 Llévalo sujeto: con [rejilla separadora](/blog/que-rejilla-separadora-para-perro-comprar) si va en el maletero o con [cinturón y arnés](/blog/que-cinturon-de-seguridad-para-perro-comprar) en el asiento. Todo en [cómo llevar al perro en el coche](/blog/como-llevar-al-perro-en-el-coche).
 
 [amazon:rampa perro coche|Ver más rampas en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Rampa o escalera para perros?
+La rampa es mejor para perros mayores o con problemas de articulaciones, porque sube sin saltar. La escalera ocupa menos, pero cuesta más a los perros grandes.
+
+### ¿Qué longitud necesito?
+Cuanto más alto el maletero, más larga, para que la pendiente sea suave. Los SUV necesitan rampas más largas que un familiar.
+
+### ¿Cuánto peso aguanta una rampa?
+Lo que indique el fabricante. Elige una que soporte el peso de tu perro con margen.
+
+### ¿Y si mi perro no quiere subir?
+Enséñale poco a poco: primero en el suelo con premios, luego a poca altura. Si tiene dolor al moverse, consúltalo con el veterinario.

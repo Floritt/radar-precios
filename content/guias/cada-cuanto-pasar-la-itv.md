@@ -37,3 +37,17 @@ Si el resultado es desfavorable, tienes un plazo para arreglarlo y volver. Te lo
 ## Si se te pasa la fecha
 
 Circular con la ITV caducada se puede multar. Pide cita en cuanto te des cuenta: en muchas comunidades se puede reservar por internet.
+
+## Preguntas frecuentes
+
+### ¿Puedo pasar la ITV antes de la fecha?
+Sí. En general, si la pasas en los 30 días anteriores a la fecha en que caduca, la siguiente se cuenta desde esa fecha y no desde el día en que la pasas, así que no pierdes días.
+
+### ¿Cuánto cuesta la ITV?
+Depende de la comunidad autónoma, de la estación y del tipo de motor. Consulta la tarifa de tu estación al pedir cita.
+
+### ¿Hace falta cita?
+En muchas estaciones sí, y en casi todas se puede pedir por internet. Algunas atienden también sin cita, con más espera.
+
+### ¿Qué documentación hay que llevar?
+El permiso de circulación y la tarjeta ITV, o la ficha técnica electrónica en los coches más recientes. Algunas estaciones comprueban también que el seguro esté en vigor.

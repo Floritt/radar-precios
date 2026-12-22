@@ -32,3 +32,17 @@ Uno con Bluetooth reciente, micrófono y botón para manos libres, carga rápida
 [amazon:adaptador bluetooth aux coche|Ver adaptadores Bluetooth a AUX en Amazon]
 
 Recuerda usar el manos libres sin tocar el móvil: te contamos qué está permitido en [es legal llevar el móvil en un soporte](/blog/es-legal-llevar-el-movil-en-un-soporte-en-el-coche).
+
+## Preguntas frecuentes
+
+### ¿Es legal un transmisor FM?
+Sí, si tiene marcado CE: emite con muy poca potencia, solo para la radio de tu coche.
+
+### ¿Por qué se oye con ruido?
+Porque la frecuencia elegida tiene alguna emisora cerca. Busca otra donde solo se oiga ruido de fondo y cámbiala al viajar.
+
+### ¿Sirve como manos libres?
+Los que tienen micrófono, sí. La calidad depende del micrófono y del ruido del coche: en autovía se nota más.
+
+### ¿Lo necesito si mi coche tiene Bluetooth?
+No. Si la radio ya tiene Bluetooth o entrada auxiliar, conecta el móvil directamente y se oye mejor.

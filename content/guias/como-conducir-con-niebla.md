@@ -30,3 +30,17 @@ No pares en la calzada ni en el arcén si puedes evitarlo: busca un área de ser
 ## Antes de salir
 
 Comprueba que funcionan todas las luces, incluidas las antiniebla. Lleva el depósito con margen por si hay retenciones. Más consejos para estas fechas en [qué llevar en el coche en invierno](/blog/que-llevar-en-el-coche-en-invierno).
+
+## Preguntas frecuentes
+
+### ¿Cuándo se puede encender la antiniebla trasera?
+Solo con niebla densa, lluvia o nieve muy intensas, o con muy poca visibilidad. Llevarla encendida sin motivo deslumbra a quien va detrás y se puede multar.
+
+### ¿A qué velocidad se conduce con niebla?
+A la que te permita parar dentro de la distancia que ves. Si ves 50 metros, tienes que poder detenerte antes.
+
+### ¿Por qué no se ponen las largas?
+Porque la luz rebota en las gotas de agua de la niebla y forma una pared blanca: ves menos que con las de cruce.
+
+### ¿Qué hago si la niebla es muy cerrada?
+Sal de la vía en un área de servicio o una salida y espera a que mejore. No te detengas en la calzada.

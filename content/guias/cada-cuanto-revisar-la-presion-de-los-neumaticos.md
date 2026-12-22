@@ -44,3 +44,17 @@ No olvides la rueda de repuesto si la llevas.
 - Después de pasar por un bache fuerte o subir un bordillo.
 
 Llevar las ruedas bien es también uno de los trucos de [cómo ahorrar gasolina](/blog/como-ahorrar-gasolina).
+
+## Preguntas frecuentes
+
+### ¿Qué presión deben llevar los neumáticos?
+La que indica la pegatina de tu coche, en el marco de la puerta o en la tapa del depósito. En muchos turismos está entre 2,0 y 2,6 bar, pero cambia según el coche, la medida de la rueda y la carga.
+
+### ¿Pasa algo por llevar las ruedas con más presión?
+Un poco más de la recomendada no es grave, pero en exceso el neumático agarra peor, el coche rebota más y la banda central se desgasta antes.
+
+### ¿Puedo medirla en la gasolinera?
+Sí, casi todas tienen un aparato para medir e inflar. Hazlo nada más llegar, antes de que las ruedas se calienten más.
+
+### ¿Es normal que pierda presión?
+Un poco con el tiempo, sí. Si una rueda pierde bastante más que las otras en pocos días, puede tener un pinchazo lento: llévala a revisar.

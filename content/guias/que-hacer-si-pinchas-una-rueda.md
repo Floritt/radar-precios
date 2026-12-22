@@ -35,3 +35,17 @@ Las ruedas de repuesto estrechas (de galleta) tienen una velocidad máxima, norm
 Revisa la presión una vez al mes: una rueda baja de presión se daña más fácilmente. Lo contamos en [cada cuánto revisar la presión de los neumáticos](/blog/cada-cuanto-revisar-la-presion-de-los-neumaticos).
 
 [producto:compresor-aire-portatil]
+
+## Preguntas frecuentes
+
+### ¿A qué velocidad se puede ir con la rueda de repuesto de emergencia?
+A la que indique la propia rueda, normalmente 80 km/h como máximo. Es una solución para llegar al taller, no para seguir el viaje.
+
+### ¿Se puede reparar un neumático pinchado?
+Si el pinchazo es pequeño y está en la banda de rodadura, muchas veces sí. Si está en el flanco o el neumático ha rodado deshinchado, toca cambiarlo.
+
+### ¿Qué hago si pincho en la autovía?
+Sal al arcén lo más a la derecha posible, señaliza con la baliza V16, ponte el chaleco y espera detrás de la barrera. Lo más seguro es llamar a la asistencia en carretera.
+
+### ¿Cubre el seguro un pinchazo?
+La asistencia en carretera de la mayoría de seguros incluye el cambio de rueda o la grúa. El neumático nuevo normalmente no, salvo que tengas una cobertura específica.

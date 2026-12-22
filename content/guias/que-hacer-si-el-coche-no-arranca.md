@@ -34,3 +34,17 @@ Con un arrancador o con pinzas y otro coche lo puedes arrancar tú. Te lo explic
 ## Si no es la batería
 
 No insistas mucho rato con el motor de arranque: puedes agotar la batería o estropear otras piezas. Si se enciende algún testigo, un [lector OBD2](/producto/lector-obd2-bluetooth) te dice el código de avería. Llama a la asistencia de tu seguro.
+
+## Preguntas frecuentes
+
+### ¿Por qué hace clic y no arranca?
+Casi siempre por la batería descargada: el motor de arranque no tiene fuerza para girar. Prueba con un arrancador o con pinzas y otro coche.
+
+### ¿Cuánto tiempo seguido se puede intentar arrancar?
+No más de unos 10 segundos cada vez, con una pausa entre intentos. Insistir mucho descarga del todo la batería y calienta el motor de arranque.
+
+### ¿Puede ser la llave?
+Sí, si la pila está gastada el coche puede no detectarla. Mira en el manual dónde acercar la llave para arrancar igualmente.
+
+### ¿A quién llamo si no consigo arrancarlo?
+A la asistencia en carretera de tu seguro, que suele incluir el arranque con pinzas o la grúa. El teléfono está en la póliza o en la app del seguro.

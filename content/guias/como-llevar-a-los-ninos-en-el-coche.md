@@ -29,3 +29,17 @@ Los menores de 135 cm deben ir detrás, salvo excepciones: que el coche no tenga
 ## En viajes largos
 
 Para cada dos horas, más o menos. Lleva agua, algo de comer y entretenimiento que no se convierta en un proyectil en un frenazo. Tienes una lista para el viaje en [cómo preparar el coche para un viaje largo](/blog/como-preparar-el-coche-para-un-viaje-largo).
+
+## Preguntas frecuentes
+
+### ¿Hasta qué edad tienen que ir en silla?
+La norma no va por edad sino por altura: hasta los 135 cm tienen que ir en un sistema de retención infantil, y se recomienda seguir con elevador hasta unos 150 cm.
+
+### ¿Cuánto tiempo a contramarcha?
+Todo el que permita la silla. Los expertos recomiendan alargarlo lo más posible, porque a contramarcha la cabeza y el cuello van más protegidos en un choque frontal.
+
+### ¿Se puede llevar a un niño en brazos en un trayecto corto?
+No. Ni en trayectos cortos ni en taxis privados sin silla: un frenazo a poca velocidad ya es peligroso para un niño sin sujetar.
+
+### ¿Qué silla es mejor, i-Size o R44?
+Las que se venden ahora nuevas son i-Size (R129), que se eligen por la altura y han pasado pruebas más exigentes, incluido el choque lateral. Una R44 en buen estado se puede seguir usando.

@@ -35,3 +35,17 @@ Acostúmbralo con trayectos cortos que acaben en algo agradable, como un paseo. 
 Un [aspirador de mano](/producto/aspirador-coche-sin-cable) quita el pelo de la tapicería. Te damos el paso a paso en [cómo limpiar el coche por dentro](/blog/como-limpiar-el-coche-por-dentro).
 
 Más regalos y accesorios para perros en [qué regalar a un perro o a un gato](/blog/regalos-para-perros-y-gatos).
+
+## Preguntas frecuentes
+
+### ¿Es obligatorio llevar al perro atado en el coche?
+La norma obliga a que lo que transportas no pueda moverse ni molestar al conductor, y eso incluye a los animales. Un perro suelto que te distraiga se puede multar.
+
+### ¿Puede ir el perro en el asiento delantero?
+Mejor no: en un choque el airbag puede hacerle mucho daño, y es más fácil que te distraiga. Detrás o en el maletero, bien sujeto.
+
+### ¿Qué es mejor, arnés o transportín?
+Para perros pequeños, el transportín bien fijado es lo más seguro. Para medianos, un arnés de coche enganchado al cinturón. Para grandes, el maletero con una rejilla separadora.
+
+### ¿Cada cuánto hay que parar?
+Cada dos horas, más o menos, para que beba, estire las patas y haga sus necesidades.

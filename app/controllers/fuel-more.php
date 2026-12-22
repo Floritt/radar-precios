@@ -222,6 +222,47 @@ function fuel_24h_index_page(): void
     ]);
 }
 
+/** Precio del AdBlue en las gasolineras que lo venden en surtidor y lo comunican al Ministerio. */
+function fuel_adblue_page(): void
+{
+    fuel_require();
+    $all = row('SELECT AVG(adblue) AS avg, MIN(adblue) AS min, MAX(adblue) AS max, COUNT(*) AS n FROM fuel_stations s WHERE s.active = 1 AND s.adblue IS NOT NULL');
+    if (!$all || !(int) $all['n']) {
+        not_found();
+    }
+    $cheapest = rows('SELECT s.*, m.name AS muni_name, m.slug AS muni_slug FROM fuel_stations s LEFT JOIN fuel_munis m ON m.id = s.muni_id
+        WHERE s.active = 1 AND s.adblue IS NOT NULL ORDER BY s.adblue ASC, s.name LIMIT 20');
+    $provs = [];
+    foreach (rows('SELECT s.province_id, COUNT(*) AS n, AVG(s.adblue) AS avg, MIN(s.adblue) AS min FROM fuel_stations s WHERE s.active = 1 AND s.adblue IS NOT NULL GROUP BY s.province_id') as $r) {
+        $provs[] = ['id' => (int) $r['province_id'], 'name' => FUEL_PROVINCES[(int) $r['province_id']] ?? '', 'n' => (int) $r['n'], 'avg' => (float) $r['avg'], 'min' => (float) $r['min']];
+    }
+    usort($provs, fn ($a, $b) => $a['avg'] <=> $b['avg']);
+    $total = (int) val('SELECT COUNT(*) FROM fuel_stations WHERE active = 1');
+    $avg = (float) $all['avg'];
+    $faqs = [
+        ['¿Cuánto cuesta el AdBlue en la gasolinera?', 'Hoy, el AdBlue de surtidor cuesta de media ' . fuel_money($avg) . ' en las ' . number_format((int) $all['n'], 0, ',', '.') . ' gasolineras que comunican su precio al Ministerio. El más barato está a ' . fuel_money($all['min']) . '. Rellenar 10 litros sale de media por ' . number_format($avg * 10, 2, ',', '.') . ' €.'],
+        ['¿Es más barato el AdBlue en surtidor o en garrafa?', 'Por litro, el de surtidor suele salir más barato que el de garrafa, y no tienes que cargar ni tirar el envase. La garrafa es útil si tu gasolinera no tiene surtidor o para llevar en el coche en un viaje largo.'],
+        ['¿Dónde está el AdBlue más barato?', $cheapest ? 'Hoy, en ' . $cheapest[0]['name'] . ', ' . $cheapest[0]['address'] . ' (' . $cheapest[0]['muni_name'] . ', ' . (FUEL_PROVINCES[(int) $cheapest[0]['province_id']] ?? '') . '), a ' . fuel_money($cheapest[0]['adblue']) . '. En la tabla de provincias ves dónde sale más barato de media.' : ''],
+        ['¿Todas las gasolineras venden AdBlue?', 'No. ' . number_format((int) $all['n'], 0, ',', '.') . ' de las ' . number_format($total, 0, ',', '.') . ' gasolineras comunican al Ministerio el precio de su AdBlue de surtidor. Otras lo venden solo en garrafa, en la tienda.'],
+    ];
+    $faqs = array_values(array_filter($faqs, fn ($f) => $f[1] !== ''));
+    $GLOBALS['track'] = ['fbrand', 1];
+    render('fuel-adblue', [
+        'meta' => meta([
+            'title' => 'Precio del AdBlue hoy: las gasolineras más baratas',
+            'description' => 'Precio medio del AdBlue de surtidor hoy en España, las gasolineras donde está más barato y la media de cada provincia. Datos oficiales del Ministerio.',
+            'canonical' => absolute_url('gasolina/adblue'),
+            'jsonld' => [jsonld_breadcrumbs([['Inicio', ''], ['Gasolina', 'gasolina'], ['AdBlue', 'gasolina/adblue']]), jsonld_faq($faqs)],
+        ]),
+        'all' => $all,
+        'cheapest' => $cheapest,
+        'provs' => $provs,
+        'total' => $total,
+        'faqs' => $faqs,
+        'updated' => setting('fuel_last_run'),
+    ]);
+}
+
 /** Meses con datos: [AAAA-MM => días con medias]. */
 function fuel_history_months(): array
 {

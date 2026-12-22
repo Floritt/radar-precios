@@ -31,3 +31,17 @@ Apunta su matrícula y, si hay testigos, sus datos. Si hay discusión o algo rar
 - Admitir la culpa de palabra antes de rellenar el parte con calma.
 - Quedarte en la calzada sin chaleco.
 - Irte sin intercambiar datos.
+
+## Preguntas frecuentes
+
+### ¿Cuánto tiempo tengo para dar el parte al seguro?
+El plazo legal general es de siete días desde el accidente. Mejor hacerlo cuanto antes, con la declaración amistosa y las fotos.
+
+### ¿Hay que llamar a la policía en un accidente leve?
+No es necesario si no hay heridos y os ponéis de acuerdo. Llama si hay heridos, si el otro conductor no quiere dar sus datos o si hay una discusión.
+
+### ¿Qué hago si el otro coche no tiene seguro?
+Apunta la matrícula y los datos del conductor y avisa a tu seguro. El Consorcio de Compensación de Seguros cubre en esos casos los daños que causa un vehículo sin seguro.
+
+### ¿Tengo que firmar la declaración amistosa allí mismo?
+No es obligatorio, pero es lo más práctico. Si no estás de acuerdo con lo que pone, no la firmes y anota tu versión.

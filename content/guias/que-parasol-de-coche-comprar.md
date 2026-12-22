@@ -32,3 +32,17 @@ Uno reflectante de la medida de tu parabrisas, para que no queden huecos por don
 Nunca dejes niños ni animales dentro de un coche al sol, aunque lleve parasol.
 
 [amazon:parasol parabrisas coche|Ver más parasoles en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Sirve de verdad un parasol?
+Sí, sobre todo para que el volante, el salpicadero y los asientos no quemen al volver al coche. El aire del interior también se calienta menos, aunque no se queda fresco.
+
+### ¿Cómo sé la medida de mi parabrisas?
+Mide de lado a lado y de arriba abajo por dentro, o busca un parasol indicado para tu modelo. Mejor que sobre un poco a que falte.
+
+### ¿Parasol de paraguas o plegable?
+El de paraguas se abre y se guarda en un segundo, pero hay que acertar con la medida. El plegable de acordeón se adapta mejor a parabrisas grandes.
+
+### ¿Se puede dejar a un niño o un perro en el coche con parasol?
+Nunca. Aunque lleve parasol, la temperatura dentro de un coche al sol sube muy deprisa.

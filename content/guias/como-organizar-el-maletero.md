@@ -38,3 +38,17 @@ Una rejilla separadora o un transportín bien sujeto. Te lo contamos en [cómo l
 ## Y por dentro
 
 Para el resto del coche, mira [cómo limpiar el coche por dentro](/blog/como-limpiar-el-coche-por-dentro).
+
+## Preguntas frecuentes
+
+### ¿Qué es obligatorio llevar en el coche?
+La baliza V16 conectada y el chaleco reflectante, al alcance desde el asiento. La rueda de repuesto o el kit antipinchazos vienen con el coche. Lo demás es recomendable, no obligatorio.
+
+### ¿Se puede llevar carga por encima de los asientos?
+No conviene: en un frenazo sale disparada hacia delante. Si no cabe, mejor un cofre o unas barras de techo. Lo comparamos en [qué cofre de techo comprar](/blog/que-cofre-de-techo-comprar).
+
+### ¿Cómo evito que las cosas se muevan?
+Con un organizador con base antideslizante, rellenando los huecos con bolsas blandas y usando las anillas de amarre que traen muchos maleteros.
+
+### ¿Gasta más el coche con el maletero lleno?
+Un poco, por el peso. Lo que más se nota es llevar cosas en el techo, porque frena el coche con el aire.

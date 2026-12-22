@@ -32,3 +32,17 @@ Dentro del coche hay más humedad que fuera: la respiración, la ropa mojada, lo
 Un poco más, pero solo unos minutos y es una cuestión de seguridad. Lo explicamos en [gasta más el aire acondicionado o las ventanillas bajadas](/blog/gasta-mas-el-aire-acondicionado-o-las-ventanillas-bajadas).
 
 Si además hay hielo por fuera, mira [cómo quitar el hielo del parabrisas](/blog/como-quitar-el-hielo-del-parabrisas).
+
+## Preguntas frecuentes
+
+### ¿Por qué se empaña el coche por dentro?
+Porque dentro hay más humedad que fuera y, al tocar el cristal frío, el vapor se condensa.
+
+### ¿Sirve pasar un paño?
+En un apuro, sí, pero deja marcas que luego se empañan más. Es mejor el aire acondicionado con calor y, después, limpiar bien los cristales por dentro.
+
+### ¿Funcionan los productos antivaho?
+Ayudan: forman una capa que evita que el vapor se condense en gotas. Aplícalos con el cristal limpio y seco.
+
+### ¿Por qué se empaña más cuando llueve?
+Por la ropa y los paraguas mojados y porque se va con las ventanillas cerradas: sube la humedad dentro del coche.

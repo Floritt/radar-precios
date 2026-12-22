@@ -31,3 +31,17 @@ Para cada dos horas o 200 km, más o menos, y camina unos minutos. Tienes más c
 Y si pasas muchas horas sentado también en casa, mira [qué reposapiés para oficina comprar](/blog/que-reposapies-para-oficina-comprar).
 
 [amazon:cojin lumbar coche|Ver más cojines lumbares en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Sirve un cojín lumbar para el dolor de espalda?
+Puede ayudar a mantener la curva natural de la espalda en viajes largos, sobre todo si el asiento no tiene ajuste lumbar. Si el dolor es habitual, consulta a un profesional sanitario.
+
+### ¿A qué altura se pone?
+A la altura de la parte baja de la espalda, justo por encima del cinturón, de forma que rellene el hueco sin empujarte hacia delante.
+
+### ¿Viscoelástico o hinchable?
+El viscoelástico se adapta a la espalda y recupera la forma; el hinchable permite regular la firmeza y ocupa poco, pero puede perder aire.
+
+### ¿Qué más puedo hacer en viajes largos?
+Ajustar bien el asiento y parar cada dos horas para caminar unos minutos. Lo explicamos en [cómo preparar el coche para un viaje largo](/blog/como-preparar-el-coche-para-un-viaje-largo).

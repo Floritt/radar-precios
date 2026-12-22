@@ -39,3 +39,17 @@ Si se enciende el testigo de presión de aceite, para el coche en cuanto puedas:
 ## Y el filtro
 
 Se cambia normalmente junto con el aceite. Si te hacen solo el aceite, pregunta por el filtro.
+
+## Preguntas frecuentes
+
+### ¿Cada cuántos kilómetros se cambia el aceite?
+Lo marca cada fabricante. En muchos coches modernos el intervalo está entre 15.000 y 30.000 km, o cada uno o dos años, lo que llegue antes; en coches más antiguos suele ser bastante menos. Mira el libro de mantenimiento del tuyo.
+
+### ¿Qué pasa si me paso del cambio de aceite?
+Pasarse unos pocos cientos de kilómetros no estropea el motor, pero un aceite viejo protege peor y, si se convierte en costumbre, acelera el desgaste. Si el coche está en garantía, saltarse las revisiones puede darte problemas con ella.
+
+### ¿Es normal que el coche gaste aceite?
+Un poco, sí, sobre todo en motores con muchos kilómetros. Si tienes que rellenar a menudo o ves manchas bajo el coche, llévalo al taller.
+
+### ¿Puedo cambiar el aceite yo mismo?
+Se puede, pero necesitas herramientas, el aceite y el filtro correctos, y llevar el aceite usado a un punto limpio: no se puede tirar por el desagüe ni a la basura.

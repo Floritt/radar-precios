@@ -35,3 +35,17 @@ Uno con guante de lavado, una toalla de secado de microfibra de gramaje alto y v
 Para el interior, un [aspirador de mano](/producto/aspirador-coche-sin-cable) y el paso a paso en [cómo limpiar el coche por dentro](/blog/como-limpiar-el-coche-por-dentro).
 
 [amazon:kit limpieza coche microfibra|Ver más kits de limpieza en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cada cuánto conviene lavar el coche?
+Cada dos o tres semanas, o antes si está muy sucio. Los excrementos de pájaro y la resina, cuanto antes, porque manchan la pintura.
+
+### ¿Se puede lavar con lavavajillas?
+Mejor no: quita la cera y la protección de la pintura. Usa champú para coches, que limpia sin dejarla desprotegida.
+
+### ¿Cómo se lavan las toallas de microfibra?
+En la lavadora, con agua templada y sin suavizante, que tapa las fibras y les quita capacidad de secado.
+
+### ¿Lavado a mano o túnel?
+A mano con el método de los dos cubos raya menos. Los túneles con rodillos son más rápidos, pero pueden dejar marcas finas en la pintura oscura.

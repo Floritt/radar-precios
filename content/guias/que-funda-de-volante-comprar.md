@@ -28,3 +28,17 @@ Mide de borde exterior a borde exterior pasando por el centro. La mayoría de tu
 Para protegerte del sol en verano, mira [qué parasol de coche comprar](/blog/que-parasol-de-coche-comprar).
 
 [amazon:funda volante coche|Ver más fundas de volante en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Qué medida de funda de volante necesito?
+La del diámetro de tu volante, de borde exterior a borde exterior. La mayoría de turismos rondan los 37 a 39 cm.
+
+### ¿Afecta la funda al airbag?
+Una funda normal no, porque solo cubre el aro y deja libre el centro del volante.
+
+### ¿Cómo se pone una funda de volante?
+Déjala un rato al sol o en agua templada para que ceda, empieza por la parte de arriba y ve estirándola hacia abajo por los dos lados a la vez.
+
+### ¿Cuero, microfibra o silicona?
+El cuero y la microfibra agarran bien y transpiran; la silicona es barata y fácil de limpiar, pero puede resultar pegajosa con calor.

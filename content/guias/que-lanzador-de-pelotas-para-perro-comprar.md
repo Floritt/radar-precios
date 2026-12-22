@@ -37,3 +37,17 @@ Uno con distancia regulable, para jugar en casa o en el jardín, un sensor que n
 [producto:kong-classic]
 
 [amazon:pelotas lanzador perro|Ver pelotas de recambio en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Es bueno para todos los perros?
+Para perros obsesionados con la pelota, conviene limitar las sesiones. El temporizador de descanso ayuda a que no juegue sin parar.
+
+### ¿Qué pelotas usa?
+Las del tamaño que indica el fabricante. Nunca uses pelotas tan pequeñas que tu perro pueda tragárselas.
+
+### ¿Se puede usar dentro de casa?
+Con la distancia más corta y en un pasillo o salón despejado, sí.
+
+### ¿Y en verano?
+Juega a primera hora o al atardecer y para a menudo para que beba. Con calor se agotan antes de lo que parece.

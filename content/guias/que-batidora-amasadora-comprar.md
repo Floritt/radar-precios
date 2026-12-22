@@ -24,3 +24,17 @@ Una estable, que no se mueva al amasar, con potencia suficiente para masas de pa
 - **[Robot de cocina](/blog/merece-la-pena-un-robot-de-cocina):** cocina, pica y amasa, pero con menos capacidad para masas grandes.
 
 [amazon:batidora varillas mano|Ver batidoras de varillas en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Sirve para amasar pan?
+Sí, con el gancho. Para masas de pan a menudo, elige una estable, potente y con bol grande, porque las masas duras exigen mucho al motor.
+
+### ¿Cuánto tiempo se amasa el pan?
+Unos 8 a 10 minutos a velocidad baja o media, hasta que la masa esté lisa y elástica. Sigue tu receta.
+
+### ¿Sirve para montar claras y nata?
+Sí, con las varillas, y en mucha más cantidad que una batidora de mano.
+
+### ¿Hace mucho ruido?
+Algo, sobre todo a velocidades altas. Mira los decibelios si cocinas en una cocina abierta al salón.

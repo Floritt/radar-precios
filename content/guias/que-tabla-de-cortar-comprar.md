@@ -39,3 +39,17 @@ Usa tablas distintas para lo crudo y para lo que se come sin cocinar. Cambia la 
 Para tener los cuchillos a punto, mira [qué afilador de cuchillos comprar](/blog/que-afilador-de-cuchillos-comprar).
 
 [amazon:tablas cortar plastico colores|Ver tablas de plástico por colores en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cómo se limpia una tabla de madera?
+Con agua caliente y jabón justo después de usarla, secándola de pie. De vez en cuando, un poco de aceite mineral alimentario.
+
+### ¿Cuándo hay que cambiar la de plástico?
+Cuando tenga cortes profundos, porque ahí se acumula suciedad que cuesta limpiar.
+
+### ¿Hace falta una tabla para la carne cruda?
+Es lo recomendable: una para carne y pescado crudos y otra para verdura, pan o comida ya cocinada.
+
+### ¿Y las de bambú?
+Son resistentes y bonitas, pero más duras que la madera normal y desgastan antes el filo.

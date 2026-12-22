@@ -32,3 +32,17 @@ Un cuchillo cebollero o de chef de unos 20 cm, de buen acero, que esté equilibr
 - Guardado en un taco o barra magnética, no suelto.
 
 [amazon:barra magnetica cuchillos|Ver barras magnéticas en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Se puede lavar un buen cuchillo en el lavavajillas?
+Mejor no: el calor y los golpes estropean el filo y el mango. Lávalo a mano y sécalo enseguida.
+
+### ¿Acero alemán o japonés?
+El alemán suele ser más blando y resistente a golpes. El japonés es más duro, coge un filo más fino y es más delicado.
+
+### ¿Qué tabla de cortar es mejor para el filo?
+De madera o de plástico. Las de cristal o piedra mellan el filo enseguida.
+
+### ¿Cuántos cuchillos hacen falta en casa?
+Con tres basta para casi todo: un cebollero, uno de pelar y uno de sierra.

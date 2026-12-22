@@ -26,3 +26,17 @@ Una con una app clara, que reconozca a varios usuarios y se sincronice con la ap
 Para medir actividad y sueño, mira [pulsera de actividad o reloj deportivo](/comparativas/pulsera-de-actividad-o-reloj-deportivo).
 
 [amazon:bascula baño digital|Ver básculas digitales en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Es fiable el porcentaje de grasa?
+Es orientativo. Se mide por bioimpedancia y cambia con lo que hayas bebido o comido. Fíjate en la tendencia más que en un día concreto.
+
+### ¿La puede usar cualquiera?
+Los fabricantes desaconsejan la medición por bioimpedancia con marcapasos u otros implantes electrónicos y durante el embarazo. Muchas tienen un modo solo peso.
+
+### ¿Hace falta usar la app?
+Para el peso, no. La app sirve para guardar el historial, separar usuarios y ver el resto de medidas.
+
+### ¿Reconoce a cada persona de la casa?
+Muchas sí, por el peso y la medida de cada usuario. Si dos personas pesan parecido, puede confundirlas.

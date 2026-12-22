@@ -34,3 +34,17 @@ Una fregona de calidad con cubo de pedal sigue siendo lo más barato y eficaz:
 Si quieres olvidarte, un [robot aspirador que también friega](/producto/cecotec-conga).
 
 [amazon:fregasuelos aspira friega|Ver fregasuelos en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Sirve para parquet o tarima?
+Con poca agua y mopas bien escurridas, muchas sí. Las de vapor, mejor no en madera ni laminado salvo que el fabricante lo permita.
+
+### ¿Qué producto se pone en el depósito?
+Solo el que indique el fabricante o agua sola. Algunos limpiadores hacen espuma o estropean la bomba.
+
+### ¿Se pueden lavar las mopas?
+Sí, la mayoría en lavadora, sin suavizante, que resta capacidad de absorción.
+
+### ¿Sustituye a la fregona de siempre?
+Para fregar a diario, sí. Para manchas muy pegadas, sigue siendo útil frotar a mano.

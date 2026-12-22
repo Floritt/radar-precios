@@ -27,3 +27,17 @@ Lo que más tarda, abajo, cerca del vapor; lo más rápido, arriba. Y el pescado
 - Muchas [arroceras](/blog/que-arrocera-comprar) traen cesta de vapor.
 
 [amazon:cesta vapor bambu|Ver cestas de vapor en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cuánto tarda en hacer verduras al vapor?
+Según el tamaño de los trozos, entre unos 10 y 20 minutos. El pescado en lomos, poco más o menos lo mismo.
+
+### ¿Se puede hacer arroz?
+Sí, en el cuenco para arroz que traen muchas, con su medida de agua.
+
+### ¿Hay que descalcificarla?
+Sí, cada cierto tiempo, sobre todo con agua dura. Con vinagre o ácido cítrico, como un hervidor.
+
+### ¿Conserva mejor los alimentos que hervirlos?
+Al no estar sumergidos en agua, pierden menos sabor y nutrientes que hervidos, y no se deshacen.

@@ -26,3 +26,17 @@ Ropa con reflectantes o una [linterna frontal](/blog/que-linterna-frontal-compra
 Mira [cómo elegir un localizador GPS para perros](/blog/como-elegir-un-localizador-gps-para-perros).
 
 [amazon:luz clip arnes perro|Ver luces de clip para arnés en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cuánto dura la batería?
+Varias horas por carga, según el modo: el intermitente suele durar más que el fijo.
+
+### ¿Se puede mojar?
+Los resistentes al agua aguantan lluvia y charcos. Para baños en ríos o en el mar, mira que indique que se puede sumergir.
+
+### ¿Sustituye a llevarlo atado?
+No. Sirve para que se le vea de noche; en la calle y cerca de coches tiene que ir con correa.
+
+### ¿Le molesta al perro?
+Si pesa poco y está bien ajustado, no. Que quepan dos dedos entre el collar y el cuello.

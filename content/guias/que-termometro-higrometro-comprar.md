@@ -28,3 +28,17 @@ Como referencia general se suele recomendar entre el 40 y el 60 %. Si pasa mucho
 - **Habitación fría:** revisa corrientes con un [burlete](/blog/que-burlete-para-puertas-comprar).
 
 [amazon:termometro higrometro bluetooth|Ver higrómetros con conexión al móvil en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Son precisos los higrómetros baratos?
+Dan una buena orientación, aunque pueden variar unos puntos de humedad entre aparatos. Para comparar, fíjate en cómo cambia más que en la cifra exacta.
+
+### ¿Dónde se pone?
+Lejos de ventanas, radiadores, la cocina y el sol directo, a media altura en la habitación.
+
+### ¿Por qué aparece condensación en las ventanas?
+Por humedad alta dentro de casa y el cristal frío. Ventilar y bajar la humedad lo reduce.
+
+### ¿Cada cuánto hay que cambiar las pilas?
+Cada varios meses, según el modelo. Los que tienen conexión al móvil gastan algo más.

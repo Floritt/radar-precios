@@ -28,3 +28,17 @@ Muchas [batidoras de mano](/producto/braun-multiquick) traen un accesorio de pic
 - Para la carne, mejor fría.
 
 [amazon:picadora manual cuerda|Ver picadoras manuales en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Puede picar carne?
+En pequeñas cantidades y en trozos, sí. Para mucha carne, mejor una picadora de carne o un robot de cocina.
+
+### ¿Pica hielo?
+La mayoría no están pensadas para hielo. Mira si la ficha lo permite.
+
+### ¿Sirve para frutos secos?
+Sí, por pulsos. Si la dejas funcionando seguida, acabas haciendo una pasta.
+
+### ¿Picadora o batidora de mano con accesorio?
+Si ya tienes una batidora de mano con picadora, puede bastar. Una picadora aparte es más cómoda si picas a diario.

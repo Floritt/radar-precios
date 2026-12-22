@@ -31,3 +31,17 @@ Para dormir, uno de pie con motor DC: es muy silencioso, tiene muchas velocidade
 Un ventilador mueve el aire pero no lo enfría. Para bajar la temperatura, mira [qué aire acondicionado portátil comprar](/blog/que-aire-acondicionado-portatil-comprar). O fijo en el techo: [qué ventilador de techo comprar](/blog/que-ventilador-de-techo-comprar).
 
 [amazon:ventilador torre|Ver ventiladores de torre en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cuánto consume un ventilador?
+Poco: uno de motor DC suele quedarse en unas decenas de vatios, mucho menos que un aire acondicionado.
+
+### ¿Ventilador o climatizador evaporativo?
+El ventilador mueve el aire. El evaporativo enfría un poco con agua, funciona mejor en climas secos y sube la humedad.
+
+### ¿Es malo dormir con el ventilador puesto?
+Mejor que no te dé directamente toda la noche: ponlo oscilando y con temporizador.
+
+### ¿Cómo se limpia?
+Desenchúfalo, quita la rejilla y limpia aspas y rejilla con un paño húmedo. Con polvo mueve menos aire.

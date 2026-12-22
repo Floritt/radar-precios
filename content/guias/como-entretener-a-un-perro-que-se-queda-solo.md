@@ -40,3 +40,17 @@ Permite ver al perro desde el móvil, hablarle y lanzarle premios. Algunas funci
 Si ladra sin parar, rompe cosas o se hace daño cada vez que se queda solo, puede tener ansiedad por separación. Consulta con tu veterinario o un educador canino.
 
 Más ideas en [qué regalar a un perro o a un gato](/blog/regalos-para-perros-y-gatos).
+
+## Preguntas frecuentes
+
+### ¿Cuántas horas puede quedarse solo un perro?
+Depende de su edad y carácter: un cachorro aguanta mucho menos que un adulto. La ley de bienestar animal prohíbe dejar a un perro sin supervisión más de 24 horas seguidas, pero lo recomendable es mucho menos.
+
+### ¿Qué hago si ladra o llora cuando me voy?
+Practica salidas cortas que vayas alargando poco a poco y no hagas de la despedida un momento especial. Si no mejora, consulta con un educador canino o el veterinario.
+
+### ¿Ayuda dejar la radio o la tele?
+A algunos perros sí, porque tapa los ruidos de la calle que les ponen nerviosos.
+
+### ¿Es buena idea dejarle juguetes rellenos?
+Sí, si son de su talla y resistentes. Retira los que estén rotos para que no se trague trozos.

@@ -31,3 +31,17 @@ Empuja primero con las piernas, después inclina el tronco y al final tira con l
 Para elegir entre aparatos de cardio, mira también [qué bicicleta estática comprar](/blog/que-bicicleta-estatica-comprar).
 
 [amazon:remo agua casa|Ver remos de agua en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Qué músculos trabaja la máquina de remo?
+Piernas, espalda, abdomen y brazos: casi todo el cuerpo, sin impacto.
+
+### ¿Cuál es la técnica básica?
+Empuja primero con las piernas, después lleva la espalda un poco atrás y al final tira con los brazos. Para volver, al revés.
+
+### ¿Cuánto espacio ocupa?
+Bastante a lo largo, más de dos metros en muchas. Algunas se pliegan o se guardan de pie.
+
+### ¿Hace ruido?
+Las magnéticas son muy silenciosas. Las de aire hacen bastante ruido al remar fuerte, y las de agua, un sonido suave.

@@ -26,3 +26,17 @@ Busca en tu tele el puerto HDMI con la etiqueta ARC o eARC y activa el control H
 Con un [proyector](/blog/que-proyector-comprar), una barra marca mucha diferencia.
 
 [amazon:soporte pared barra sonido|Ver soportes para barra de sonido en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Qué diferencia hay entre ARC y eARC?
+Las dos sirven para conectar la barra con un solo cable HDMI y el mando de la tele. eARC tiene más ancho de banda y admite formatos de sonido de más calidad.
+
+### ¿Necesito subwoofer?
+Para películas, se nota mucho en los graves. Para tele y voces, una barra sin subwoofer puede bastar.
+
+### ¿Merece la pena Dolby Atmos?
+En salones pequeños y con la barra bien colocada, da más sensación de sonido envolvente. La diferencia depende mucho del modelo y de la habitación.
+
+### ¿Se puede colgar en la pared?
+Muchas traen soporte de pared o lo venden aparte. Colócala justo debajo de la tele, centrada.

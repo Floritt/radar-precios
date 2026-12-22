@@ -42,3 +42,17 @@ Música, radio y recordatorios por voz.
 - Una caja de herramientas básica: mira [qué herramientas necesitas en casa](/blog/herramientas-basicas-para-casa).
 - Una planta.
 - Una cena hecha el primer fin de semana, cuando aún no hay nada en la nevera.
+
+## Preguntas frecuentes
+
+### ¿Qué regalar a alguien que se muda si no conozco su estilo?
+Algo práctico antes que decoración: herramientas, una aspiradora sin cable, bombillas inteligentes o una regleta buena. La decoración la elige mejor quien vive allí.
+
+### ¿Cuál es el regalo más útil?
+Un taladro atornillador, porque en una casa nueva siempre hay que colgar y montar cosas.
+
+### ¿Y un regalo pequeño?
+Un metro láser, un juego de destornilladores o unas bombillas inteligentes.
+
+### ¿Y para una pareja?
+Un robot aspirador o un altavoz inteligente, que usan los dos a diario.

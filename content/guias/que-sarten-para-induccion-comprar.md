@@ -40,3 +40,17 @@ Una con la base gruesa, ferromagnética y el símbolo de inducción, porque la p
 Más ideas para la cocina en [qué regalar a alguien que le gusta cocinar](/blog/que-regalar-a-alguien-que-le-gusta-cocinar).
 
 [amazon:juego sartenes induccion|Ver juegos de sartenes para inducción en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Por qué la placa no detecta la sartén?
+Porque la base no es ferromagnética o es más pequeña que el fuego. Prueba con un imán y usa un fuego del tamaño de la base.
+
+### ¿Cuánto dura una sartén antiadherente?
+Unos años, según el uso. Dura más si no la calientas vacía a tope, no usas utensilios metálicos y la lavas a mano.
+
+### ¿Se puede meter en el lavavajillas?
+Aunque lo permita, el antiadherente dura más lavado a mano.
+
+### ¿Se puede calentar al máximo?
+En inducción calienta muy rápido: a máxima potencia y vacía puede deformarse o estropear el antiadherente. Mejor potencia media.

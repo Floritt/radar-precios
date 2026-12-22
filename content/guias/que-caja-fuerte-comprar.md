@@ -27,3 +27,17 @@ Una de acero grueso con cerradura electrónica y llave de emergencia, del tamañ
 En un sitio discreto, dentro de un armario y anclada a una pared maciza o al suelo.
 
 [amazon:caja ignifuga documentos|Ver cajas ignífugas para documentos en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cubre el seguro de hogar lo que guardo en la caja fuerte?
+Depende de la póliza. Algunos seguros cubren más joyas o dinero si están en una caja fuerte anclada y, a veces, certificada con un grado de seguridad.
+
+### ¿Qué significa el grado de seguridad?
+Es la clasificación de la norma UNE-EN 1143-1 para cajas fuertes certificadas. Muchas cajas domésticas no tienen grado; si tu seguro lo pide, compruébalo antes de comprar.
+
+### ¿Qué hago si olvido el código?
+Usa la llave de emergencia, que no debe guardarse dentro de la caja ni a su lado. Algunas permiten también cambiar el código con ella.
+
+### ¿Son ignífugas todas las cajas fuertes?
+No. Si es para documentos, busca una que indique resistencia al fuego y durante cuántos minutos.

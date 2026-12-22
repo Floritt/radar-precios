@@ -31,3 +31,17 @@ Si tu agua es dura, llena el hervidor con agua y vinagre a partes iguales o con 
 Con un [molinillo de café](/blog/que-molinillo-de-cafe-comprar) y agua a la temperatura justa, el café de filtro mejora mucho.
 
 [amazon:hervidor agua cuello de cisne|Ver hervidores de cuello de cisne en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cuánto gasta un hervidor de agua?
+Aunque tenga mucha potencia, funciona pocos minutos. Calentar un litro de agua gasta alrededor de 0,1 kWh.
+
+### ¿Es mejor que el microondas para calentar agua?
+Sí, suele ser más rápido y aprovechar mejor la energía. Calienta solo el agua que vas a usar.
+
+### ¿Cómo se quita la cal?
+Hierve agua con vinagre o ácido cítrico, déjalo reposar un rato y aclara bien varias veces.
+
+### ¿Se puede dejar agua dentro?
+Mejor vaciarlo: el agua estancada deja más cal y coge sabor.

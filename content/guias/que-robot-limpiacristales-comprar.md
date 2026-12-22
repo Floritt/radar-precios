@@ -28,3 +28,17 @@ Uno con cable de seguridad para que no caiga si pierde succión, batería de res
 Para mamparas y ventanas al alcance, un [limpiacristales eléctrico](/blog/merece-la-pena-un-limpiacristales-electrico) hace un gran trabajo.
 
 [amazon:robot limpiacristales|Ver más robots limpiacristales en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Es seguro en ventanas altas?
+Solo con el cable de seguridad atado por dentro. Aunque tenga batería de respaldo, nunca lo uses sin él.
+
+### ¿Limpia el cristal por fuera?
+Sí, es para lo que más se usa, siempre con el cable atado y la ventana bien cerrada sobre él si el modelo lo permite.
+
+### ¿Deja marcas?
+En cristales muy sucios, las primeras pasadas pueden dejar marcas. Quita antes la suciedad gruesa y usa paños limpios.
+
+### ¿Sirve para mamparas y espejos?
+En superficies con marco, sí. En cristales sin marco puede no detectar el borde y no funcionar bien.

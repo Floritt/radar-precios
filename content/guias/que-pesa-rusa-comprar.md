@@ -30,3 +30,17 @@ Aprende el balanceo con alguien que sepa o con vídeos fiables: la técnica prot
 [Mancuernas ajustables](/blog/que-mancuernas-ajustables-comprar) y una [esterilla](/blog/que-esterilla-de-yoga-comprar).
 
 [amazon:kettlebell ajustable|Ver kettlebells ajustables en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Qué peso de pesa rusa para empezar?
+Para aprender el swing, muchas personas empiezan con entre 8 y 16 kg, según su fuerza y experiencia. Mejor quedarse corto y aprender bien la técnica.
+
+### ¿Hierro o recubierta de vinilo?
+La de hierro es más compacta y dura. La de vinilo protege más el suelo, pero abulta más para el mismo peso.
+
+### ¿Necesito proteger el suelo?
+Sí, una esterilla gruesa o un suelo de goma, sobre todo si la apoyas mucho.
+
+### ¿Cuál es el ejercicio básico?
+El swing, que se hace con la cadera, no con los brazos. Si es tu primera vez, aprende la técnica con alguien que sepa.

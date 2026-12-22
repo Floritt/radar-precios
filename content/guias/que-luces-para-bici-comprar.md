@@ -33,3 +33,17 @@ De noche, en túneles o con poca visibilidad, la bici debe llevar luz delantera 
 - Un [soporte de móvil](/blog/que-soporte-de-movil-para-bici-comprar) para el navegador.
 
 [amazon:chaleco reflectante ciclismo|Ver chalecos reflectantes para bici en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Es obligatorio llevar luces en la bici?
+Sí, de noche, en túneles y con poca visibilidad: delantera blanca, trasera roja y catadióptrico trasero. Circular sin ellas en esas situaciones se multa con 200 euros.
+
+### ¿Cuántos lúmenes necesito?
+Para ciudad con farolas, una delantera moderada basta para que te vean. Para carreteras o caminos sin luz, mucha más potencia para ver.
+
+### ¿Hay que llevar algo más fuera de la ciudad?
+En vías interurbanas, de noche o con poca visibilidad, también una prenda reflectante.
+
+### ¿Cuánto dura la batería?
+Lo que indique el modo que uses: el intermitente dura más que el fijo. Cárgalas en casa a menudo, no esperes a que se apaguen.

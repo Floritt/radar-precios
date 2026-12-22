@@ -28,3 +28,17 @@ Uno compatible con tu caldera, que es lo primero que hay que comprobar, con prog
 Cada grado de menos se nota en la factura. Combínalo con [burletes](/blog/que-burlete-para-puertas-comprar) y [cortinas térmicas](/blog/que-cortinas-opacas-comprar).
 
 [amazon:valvula termostatica inteligente radiador|Ver válvulas termostáticas inteligentes en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cuánto se ahorra con un termostato inteligente?
+Depende de cómo uses la calefacción. El ahorro viene sobre todo de no calentar la casa vacía y de bajar la temperatura de noche.
+
+### ¿Qué temperatura conviene poner?
+El IDAE recomienda entre 20 y 21 grados de día, con la casa ocupada, y entre 15 y 17 por la noche. Calcula que cada grado de más sube el consumo en torno a un 7 %.
+
+### ¿Lo puedo instalar yo?
+Muchos se instalan en lugar del termostato actual con los mismos cables. Si tienes dudas con la conexión a la caldera, que lo haga un técnico.
+
+### ¿Sirve con calefacción central?
+Si no controlas la caldera, lo útil son válvulas termostáticas inteligentes en los radiadores, que regulan cada habitación.

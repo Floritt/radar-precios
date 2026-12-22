@@ -33,3 +33,17 @@ Potencia en kW × horas × precio del kWh. Un calefactor de 2.000 W una hora gas
 [Burletes](/blog/que-burlete-para-puertas-comprar) en puertas y ventanas y [cortinas térmicas](/blog/que-cortinas-opacas-comprar).
 
 [amazon:radiador aceite bajo consumo|Ver radiadores de aceite en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cuánto consume un calefactor?
+Lo que indica su potencia: uno de 2.000 W a tope gasta 2 kWh cada hora. Por eso sirve para calentar rápido un rato, no para toda la casa.
+
+### ¿Cerámico o radiador de aceite?
+El cerámico calienta en segundos una estancia pequeña. El radiador de aceite tarda más, pero mantiene el calor más rato y no reseca tanto el aire.
+
+### ¿Se puede dejar encendido por la noche?
+No. No lo dejes encendido durmiendo ni al salir de casa, aunque tenga protecciones.
+
+### ¿Se puede usar en el baño?
+Solo uno indicado para baños, con la protección contra salpicaduras adecuada, bien lejos de la bañera y la ducha.

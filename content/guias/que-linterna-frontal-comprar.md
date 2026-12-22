@@ -30,3 +30,17 @@ Para correr, una ligera y recargable, con cinta ancha que no bote y, mejor, con 
 - Un reloj con GPS: mira [pulsera de actividad o reloj deportivo](/comparativas/pulsera-de-actividad-o-reloj-deportivo).
 
 [amazon:linterna frontal senderismo alta potencia|Ver frontales para montaña en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cuántos lúmenes necesito?
+Para ciudad con farolas, pocos, unos 100 o 200. Para caminos y montaña de noche, bastantes más, con un haz que llegue lejos.
+
+### ¿Pilas o recargable?
+Recargable si la usas a menudo. Con pilas, puedes llevar repuesto en rutas largas lejos de un enchufe.
+
+### ¿Para qué sirve la luz roja?
+Para ver de cerca sin deslumbrar a los demás ni perder la visión nocturna, por ejemplo en un camping. Detrás, para que te vean.
+
+### ¿Aguanta la lluvia?
+La mayoría resisten salpicaduras y lluvia. Para usarla bajo una tormenta o mojarla mucho, mira su grado de protección.

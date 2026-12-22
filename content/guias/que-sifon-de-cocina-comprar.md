@@ -37,3 +37,17 @@ Uno de acero inoxidable, de medio litro para casa, con varias boquillas y que us
 Nata para el chocolate caliente, espumas para los entrantes o mousse en segundos. Más ideas en [qué regalar a alguien que le gusta cocinar](/blog/que-regalar-a-alguien-que-le-gusta-cocinar).
 
 [amazon:cargas N2O sifon nata|Ver cargas para sifón en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cuánto dura la nata en el sifón?
+Unos días en la nevera, según la fecha de la nata. Agita antes de cada uso.
+
+### ¿Por qué sale líquida?
+Porque la nata no estaba bien fría, tenía poca grasa o no se ha agitado lo suficiente. Usa nata para montar fría.
+
+### ¿Se pueden hacer espumas calientes?
+Solo en sifones que lo permitan. Mira el manual antes de meter preparaciones calientes.
+
+### ¿Para qué son las cargas de N2O?
+Solo para uso culinario. Inhalar el gas es peligroso para la salud.

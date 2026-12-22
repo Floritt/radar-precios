@@ -25,3 +25,17 @@ Una con buena ventilación por varios lados, correa interior para engancharla al
 Para el coche y el veterinario, [qué transportín para gato comprar](/blog/que-transportin-para-gato-comprar).
 
 [amazon:bolso transportin gato|Ver bolsos transportín en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Le gusta al gato ir en mochila?
+A muchos sí, si se acostumbran poco a poco en casa. A otros nunca: no lo fuerces.
+
+### ¿Vale para ir al veterinario?
+Para trayectos a pie, sí. En coche es más seguro un transportín rígido bien sujeto.
+
+### ¿Se puede llevar en avión?
+Depende de la aerolínea, que pone sus medidas y su peso máximo para cabina. Pregunta antes de comprar.
+
+### ¿Se calienta al sol?
+Las de cúpula transparente, mucho. Evita el sol directo y mira que tenga buena ventilación.

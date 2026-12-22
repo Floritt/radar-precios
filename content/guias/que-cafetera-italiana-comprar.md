@@ -28,3 +28,17 @@ Una de acero inoxidable si tienes placa de inducción, porque las de aluminio no
 Café recién molido con un [molinillo](/blog/que-molinillo-de-cafe-comprar) y leche espumada con un [espumador](/blog/que-espumador-de-leche-comprar).
 
 [amazon:cafetera italiana electrica|Ver cafeteras italianas eléctricas en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Por qué sale amargo el café de la italiana?
+Por el fuego demasiado alto, por dejarla al fuego cuando ya ha subido o por apretar el café. Fuego medio y retírala en cuanto borbotee.
+
+### ¿Cómo se limpia?
+Solo con agua y sin jabón fuerte, sobre todo las de aluminio, que no van al lavavajillas. Deja secar las piezas separadas.
+
+### ¿Cada cuánto se cambia la goma?
+Cuando deje escapar agua o vapor por la rosca, normalmente una vez al año si la usas a diario.
+
+### ¿Sirve en inducción?
+Las de acero inoxidable con base magnética, sí. Las de aluminio necesitan un disco adaptador.

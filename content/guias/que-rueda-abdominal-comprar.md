@@ -28,3 +28,17 @@ Si notas molestias en la espalda, para y consulta con un profesional.
 Para el suelo, una [esterilla](/blog/que-esterilla-de-yoga-comprar).
 
 [amazon:rueda abdominal muelle|Ver ruedas con muelle de retorno en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Es buena para principiantes?
+Sí, empezando de rodillas y con recorridos cortos. Ve alargando solo cuando no se te hunda la zona lumbar.
+
+### ¿Puede dañar la espalda?
+Si la zona lumbar se hunde, carga la espalda. Mantén el abdomen apretado y no llegues más lejos de lo que controles.
+
+### ¿Cuántas repeticiones hacer?
+Pocas y bien hechas. Mejor varias series cortas con buena técnica que muchas forzando.
+
+### ¿Rueda doble o simple?
+La doble o ancha es más estable y fácil para empezar. La simple exige más control.

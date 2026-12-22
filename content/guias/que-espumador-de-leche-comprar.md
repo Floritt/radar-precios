@@ -29,3 +29,17 @@ Funciona con cualquiera: cápsulas, italiana o espresso. Si tienes una espresso 
 Comparamos las cafeteras en [Nespresso o cafetera espresso](/comparativas/nespresso-o-cafetera-espresso). Y para moler el café, [qué molinillo de café comprar](/blog/que-molinillo-de-cafe-comprar).
 
 [amazon:espumador leche electrico|Ver más espumadores en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Se puede espumar leche sin lactosa?
+Sí, espuma bien. Las bebidas vegetales varían más: las versiones barista son las que mejor salen.
+
+### ¿Por qué no hace espuma?
+Suele ser por pasarse de la marca de llenado, por leche ya calentada antes o por restos en la jarra. Usa leche fría y la jarra limpia.
+
+### ¿Sirve para chocolate caliente?
+Algunos modelos tienen programa o accesorio para chocolate. En los demás, puede pegarse al fondo.
+
+### ¿Cuánta leche cabe?
+Para espuma, menos que para solo calentar. La jarra tiene dos marcas: respeta la de espuma, que sube mucho.

@@ -34,3 +34,17 @@ Vacíalo y límpialo a menudo: el agua estancada favorece bacterias y moho. Sigu
 Mídela con un [termómetro higrómetro](/blog/que-termometro-higrometro-comprar). Si está alta, lo que necesitas es lo contrario: un [deshumidificador](/blog/que-deshumidificador-comprar).
 
 [amazon:agua destilada 5 litros|Ver agua destilada en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Qué humedad conviene en casa?
+Entre el 40 y el 60 %, más o menos. Un higrostato evita pasarse, que favorece el moho.
+
+### ¿Se puede usar agua del grifo?
+En los de vapor caliente, sí. En los ultrasónicos, el agua dura deja un polvo blanco: mejor agua destilada o de baja mineralización.
+
+### ¿Cada cuánto hay que limpiarlo?
+Vacía el agua cada día y límpialo una vez a la semana. El agua estancada favorece bacterias y mal olor.
+
+### ¿Se pueden poner aceites esenciales?
+Solo si el aparato está pensado para eso. En los demás pueden estropear el depósito y las piezas.

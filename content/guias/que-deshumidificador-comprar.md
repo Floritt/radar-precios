@@ -39,3 +39,17 @@ Mídela con un [termómetro higrómetro](/blog/que-termometro-higrometro-comprar
 Para armarios y sitios pequeños, hay absorbentes sin enchufe. Y si lo que te preocupa es el aire, mira [qué purificador de aire comprar](/blog/que-purificador-de-aire-comprar).
 
 [amazon:deshumidificador desecante|Ver deshumidificadores desecantes en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Qué humedad es la adecuada en casa?
+Entre el 40 y el 60 %, más o menos. Por encima aparecen condensación y moho; por debajo, el aire reseca.
+
+### ¿Cuántos litros al día necesito?
+Para un piso pequeño suele bastar uno de 10 a 12 litros al día. Para casas grandes, sótanos o zonas muy húmedas, uno de más capacidad.
+
+### ¿Sirve para secar la ropa en casa?
+Sí. En una habitación cerrada con el modo ropa, la colada se seca mucho antes y sin dejar humedad en las paredes.
+
+### ¿Quita el moho?
+Evita que vuelva al bajar la humedad, pero el moho que ya hay hay que limpiarlo. Si sale siempre en el mismo sitio, puede haber una filtración o un puente térmico.

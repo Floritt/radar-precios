@@ -34,3 +34,17 @@ Llega a zonas concretas con más intensidad y sin tumbarte en el suelo, pero cue
 Para la rutina en casa, una [esterilla](/blog/que-esterilla-de-yoga-comprar).
 
 [amazon:pelota masaje lacrosse|Ver pelotas de masaje en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Es normal que duela?
+Algo de molestia en un punto cargado es normal. Si es dolor fuerte o pinchazo, baja la presión o para.
+
+### ¿Antes o después de entrenar?
+Las dos cosas sirven: un par de minutos antes para activar y un rato después para soltar. No sustituye al calentamiento.
+
+### ¿Liso o con relieve?
+El liso, para empezar y para un masaje suave. El de relieve, más intenso, cuando ya estés acostumbrado.
+
+### ¿Se puede usar en la zona lumbar?
+Mejor no apoyar directamente la zona lumbar ni las articulaciones. Para la espalda, la parte media y alta.

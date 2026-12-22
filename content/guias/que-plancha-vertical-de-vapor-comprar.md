@@ -38,3 +38,17 @@ Una que caliente en menos de un minuto, con vapor continuo y potente, depósito 
 Para las bolitas de los jerséis, mira [qué quitapelusas comprar](/blog/que-quitapelusas-comprar).
 
 [amazon:plancha vapor vertical viaje|Ver planchas verticales de viaje en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Sustituye a la plancha de siempre?
+Para quitar arrugas a camisas, vestidos y ropa colgada, sí. Para dejar raya en pantalones o planchar sábanas, sigue siendo mejor la plancha.
+
+### ¿Se puede usar con cortinas?
+Sí, es de lo más útil: se planchan colgadas, sin descolgarlas.
+
+### ¿Quita olores de la ropa?
+El vapor refresca la ropa y reduce olores ligeros, como el de tabaco o el de guardado.
+
+### ¿Agua del grifo o destilada?
+Depende del modelo y de la cal de tu zona. Con agua muy dura, el antical o el agua desmineralizada alargan su vida.

@@ -30,3 +30,17 @@ Si vas a correr, una con superficie de carrera amplia, buena amortiguación, mot
 Combínala con una [mesa elevable](/blog/que-mesa-elevable-comprar).
 
 [amazon:cinta andar bajo mesa|Ver cintas bajo mesa en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cuánto espacio hay que dejar detrás?
+Los fabricantes recomiendan dejar unos 2 metros libres detrás de la cinta y algo de espacio a los lados, por si te caes o te bajas de golpe.
+
+### ¿Hay que lubricar la banda?
+Muchas sí, cada cierto tiempo y con el lubricante que indica el fabricante. Es lo que más alarga su vida.
+
+### ¿Molesta a los vecinos?
+Puede, sobre todo al correr. Una alfombrilla gruesa y no usarla de noche ayuda.
+
+### ¿Para andar basta una sencilla?
+Sí. Para caminar no hace falta un motor potente ni mucha velocidad; sí una banda cómoda y, mejor, algo de inclinación.

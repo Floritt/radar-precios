@@ -46,3 +46,17 @@ Para la espalda y el cuello después de muchas horas sentado.
 [amazon:soporte portatil elevador escritorio|Ver soportes para portátil]
 
 Si es para Navidad, mira [cuándo comprar los regalos para que lleguen a tiempo](/blog/cuando-comprar-regalos-para-que-lleguen-a-tiempo).
+
+## Preguntas frecuentes
+
+### ¿Qué regalar a alguien que teletrabaja con poco presupuesto?
+Un soporte para el portátil, una alfombrilla grande de escritorio o un vaso térmico. Se usan cada día y no hace falta saber mucho de sus gustos.
+
+### ¿Unos auriculares para las videollamadas?
+Sí, mejor con buen micrófono y cancelación de ruido. Comprueba que funcionan con su móvil y su ordenador.
+
+### ¿Y una silla de oficina?
+Es el regalo que más se nota, pero también el más personal y caro. Si quieres acertar, pregúntale o regala una tarjeta para que la elija.
+
+### ¿Algo para desconectar?
+Una cafetera, un masajeador para el cuello o un juego para las pausas. Ayudan a separar el trabajo del descanso.

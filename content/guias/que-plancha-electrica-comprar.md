@@ -28,3 +28,17 @@ Una de superficie grande, con termostato regulable, buen antiadherente y bandeja
 Precaliéntala bien, no la llenes de golpe y usa espátula de madera o silicona.
 
 [amazon:plancha asar gas|Ver planchas de gas en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Lisa, estriada o mixta?
+La lisa sirve para todo, también huevos y verduras. La estriada marca la carne y deja caer la grasa. La mixta tiene las dos zonas.
+
+### ¿Se puede usar en la mesa?
+Sí, es para lo que se usa: deja el cable por donde nadie tropiece y la plancha sobre una superficie estable.
+
+### ¿Cómo se limpia?
+Templada, retira la grasa con papel. Luego la placa desmontable se lava con agua y jabón, sin estropajos metálicos.
+
+### ¿Echa mucho humo?
+Menos que una sartén muy caliente, si no te pasas de temperatura y retiras la grasa de la bandeja.

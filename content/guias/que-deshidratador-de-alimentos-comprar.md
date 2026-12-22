@@ -35,3 +35,17 @@ Uno con termostato, temporizador y ventilador en la parte de atrás, que reparte
 ¿Y la freidora de aire? Algunas tienen modo deshidratar, pero con poca capacidad: lo contamos en [qué se puede hacer en una freidora de aire](/blog/que-se-puede-hacer-en-una-freidora-de-aire).
 
 [amazon:deshidratador alimentos|Ver más deshidratadores en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cuánto tarda en deshidratar fruta?
+Muchas horas: según la fruta, el grosor y la temperatura, entre unas 6 y 12 horas o más. Cortar en láminas finas y iguales ayuda.
+
+### ¿Cuánto consume?
+Gasta poco por hora, pero funciona muchas horas seguidas. Multiplica su potencia por las horas de uso para calcularlo.
+
+### ¿Cuánto se conserva la fruta deshidratada?
+Bien seca y en un bote hermético, en un sitio fresco y oscuro, varias semanas. Si ves humedad o moho, tírala.
+
+### ¿Se puede hacer carne seca?
+Algunos modelos tienen programa para carne. Sigue las temperaturas del fabricante y las recomendaciones de seguridad alimentaria.

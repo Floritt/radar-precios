@@ -29,3 +29,17 @@ Precaliéntalo: llénalo de agua hirviendo unos minutos, vacíalo y mete la comi
 Si en el trabajo hay microondas, quizá te sirvan más unas [fiambreras de cristal](/blog/que-fiambreras-comprar).
 
 [amazon:bolsa termica comida|Ver bolsas térmicas en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cuántas horas mantiene la comida caliente?
+Varias horas si lo precalientas y lo llenas con la comida muy caliente. Cuanto más lleno, mejor aguanta.
+
+### ¿Va al lavavajillas?
+Muchos no, porque el calor puede afectar al vacío. Mira la etiqueta; si no lo dice, a mano.
+
+### ¿Sirve para comida fría?
+Sí: preenfríalo con agua fría y hielo y lleva ensaladas o fruta frescas.
+
+### ¿Se derrama la sopa?
+No si la tapa es estanca y la llevas de pie. Revisa que la goma esté bien colocada.

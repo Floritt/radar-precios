@@ -28,3 +28,17 @@ Uno con buena precisión de temperatura, potencia suficiente para calentar el ag
 Sigue las tablas de tiempos y temperaturas de fuentes fiables, sobre todo con aves y cuando cocines para niños, embarazadas o personas mayores. Un [termómetro de cocina](/blog/que-termometro-de-cocina-comprar) ayuda a comprobar.
 
 [amazon:recipiente sous vide tapa|Ver recipientes para sous vide en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Es seguro cocinar a baja temperatura?
+Sí, si respetas las temperaturas y los tiempos de cada receta y usas bolsas aptas para cocinar. Es una técnica precisa: no improvises con el pollo o el cerdo.
+
+### ¿Hace falta una envasadora al vacío?
+Ayuda, pero no es imprescindible: con bolsas con cierre de zip se saca el aire metiéndolas poco a poco en el agua.
+
+### ¿Qué temperatura para un filete de ternera?
+Para un punto jugoso, muchas recetas usan entre 54 y 57 °C. Luego se dora en una sartén muy caliente.
+
+### ¿Cuánto consume?
+Más al calentar el agua al principio; luego, poco. Un recipiente tapado o aislado gasta menos.

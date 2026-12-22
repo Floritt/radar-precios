@@ -35,3 +35,17 @@ Depende de lo que las desgaste paseando. Si las oyes al andar sobre el suelo, to
 Para el pelo, mira [qué cepillo para quitar pelo al perro comprar](/blog/que-cepillo-para-quitar-pelo-al-perro-comprar).
 
 [amazon:lima electrica unas perro|Ver limas eléctricas en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cada cuánto hay que cortarle las uñas?
+Cuando las oigas sonar al andar sobre el suelo o toquen el suelo con el perro de pie. Según el perro, cada pocas semanas.
+
+### ¿Qué hago si sangra?
+Presiona con una gasa y aplica polvo hemostático, o en su defecto harina de maíz. Si no para en unos minutos, al veterinario.
+
+### ¿Y si no se deja?
+Ve poco a poco, una uña al día, con premios. Si no hay manera, una lima eléctrica, la peluquería canina o el veterinario.
+
+### ¿Sirve para gatos?
+Para gatos, mejor uno de tipo tijera, más pequeño y preciso.

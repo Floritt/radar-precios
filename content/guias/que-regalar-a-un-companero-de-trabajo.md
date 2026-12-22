@@ -37,3 +37,17 @@ Tienes ideas concretas en [qué regalar a alguien que teletrabaja](/blog/que-reg
 ## Si es el amigo invisible
 
 Ajústate al presupuesto que hayáis acordado. Tienes ideas por precio en [qué regalar en el amigo invisible](/blog/amigo-invisible-ideas-por-presupuesto).
+
+## Preguntas frecuentes
+
+### ¿Cuánto gastar en el regalo de un compañero?
+Lo que se haya acordado. En el amigo invisible de la oficina suele fijarse un límite: respétalo para que nadie quede mal.
+
+### ¿Qué no conviene regalar?
+Cosas demasiado personales, como perfume o ropa, salvo que lo conozcas bien.
+
+### ¿Y para una despedida?
+Un regalo entre todos: algo útil para su nueva etapa o una experiencia, con una tarjeta firmada.
+
+### ¿Un regalo para compartir en la oficina?
+Turrón, bombones o café de calidad funcionan siempre.

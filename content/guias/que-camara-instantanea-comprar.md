@@ -26,3 +26,17 @@ Una de formato mini si quieres que cada foto salga más barata y la cámara sea 
 Si prefieres elegir antes la foto, una [impresora de fotos portátil](/blog/que-impresora-de-fotos-portatil-comprar). Más ideas en [qué regalar a un adolescente](/blog/que-regalar-a-un-adolescente).
 
 [amazon:album fotos instantaneas|Ver álbumes para fotos instantáneas en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Caduca la película?
+Sí: lleva fecha de caducidad y se conserva mejor en un sitio fresco. Pasada la fecha, los colores salen peor.
+
+### ¿Salen bien las fotos de noche?
+Con flash y de cerca, sí. De lejos y con poca luz, salen oscuras.
+
+### ¿Se pueden escanear las fotos?
+Sí, con el móvil o un escáner. Así guardas una copia digital por si se estropea el original.
+
+### ¿Formato mini o cuadrado?
+El mini es más barato por foto y la cámara es más pequeña. El cuadrado y el grande lucen más, pero cada foto cuesta más.

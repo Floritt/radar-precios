@@ -29,3 +29,17 @@ Uno específico para perros, porque su piel tiene un pH distinto al nuestro y el
 Con toalla y, si tiene mucho pelo, un [secador para perros](/blog/que-secador-para-perros-comprar). Antes del baño, un buen cepillado: [qué cepillo para quitar pelo al perro comprar](/blog/que-cepillo-para-quitar-pelo-al-perro-comprar).
 
 [amazon:toallitas perros|Ver toallitas para perros en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cada cuánto hay que bañar al perro?
+Depende del perro y de cuánto se ensucie. En muchos basta con un baño cada uno o dos meses; bañarlo demasiado reseca la piel.
+
+### ¿Puedo usar champú de bebé?
+No es lo ideal: la piel del perro tiene otro pH. Mejor uno específico para perros, suave si tiene la piel sensible.
+
+### ¿Sirve un champú de perro para el gato?
+No lo hagas sin mirar bien la etiqueta: algunos champús y antiparasitarios para perros llevan permetrina, que es tóxica para los gatos.
+
+### ¿Y el champú en seco?
+Sirve para un apaño entre baños, sobre todo en perros que no toleran bien el agua. No sustituye al baño cuando está muy sucio.

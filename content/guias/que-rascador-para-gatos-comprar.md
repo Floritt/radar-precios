@@ -37,3 +37,17 @@ Uno muy estable, que no se mueva cuando el gato salta o rasca con fuerza, con po
 - Una [fuente](/blog/por-que-usar-una-fuente-para-gatos) para que beba más.
 
 [amazon:rascador carton gatos|Ver rascadores de cartón en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cómo hago que use el rascador y no el sofá?
+Ponlo justo al lado del sitio que rasca, frota un poco de hierba gatera y prémiale cuando lo use. Tapa el sofá mientras se acostumbra.
+
+### ¿Cuántos rascadores hacen falta?
+Uno por gato, y mejor alguno más en las zonas donde pasan tiempo.
+
+### ¿Cuánto dura?
+El sisal se gasta con el uso. Los que tienen recambios de poste duran años.
+
+### ¿Se le pueden quitar las uñas al gato para que no rasque?
+No. La ley de bienestar animal prohíbe las mutilaciones sin necesidad veterinaria. Rascar es una necesidad: lo que hay que hacer es darle dónde.

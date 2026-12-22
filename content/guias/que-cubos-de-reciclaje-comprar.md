@@ -31,3 +31,17 @@ Consulta las normas de tu ayuntamiento: cambian de un sitio a otro.
 Un [cubo con sensor](/blog/que-cubo-de-basura-con-sensor-comprar) para la fracción resto.
 
 [amazon:cubo organico compost cocina|Ver cubos para orgánico en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Dónde se tira el aceite usado de cocinar?
+En el punto limpio o en los contenedores de aceite que hay en muchos municipios, en una botella cerrada. Nunca por el fregadero.
+
+### ¿Las servilletas y el papel de cocina sucios van al azul?
+No. El papel manchado de comida va al orgánico, donde lo haya, o al resto.
+
+### ¿Los briks van al amarillo?
+Sí, con las latas y los envases de plástico.
+
+### ¿Y los tickets de compra?
+Al resto: la mayoría son de papel térmico y no se reciclan con el papel.

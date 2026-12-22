@@ -28,3 +28,17 @@ Para más capacidad:
 [producto:anker-bateria-externa]
 
 [amazon:funda magnetica movil|Ver fundas magnéticas en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cuántas cargas da una batería magnética?
+Menos de lo que sugieren sus mAh, porque la carga inalámbrica pierde energía en calor. Una de 5.000 mAh suele dar algo menos de una carga completa a un móvil actual.
+
+### ¿Calienta el móvil?
+Un poco, como cualquier carga inalámbrica. Si se calienta mucho, quita la funda gruesa o carga por cable.
+
+### ¿Sirve para móviles Android?
+Si son compatibles con Qi2, sí. Si no, con una funda o un anillo magnético pegado al móvil.
+
+### ¿Se puede llevar en el avión?
+Sí, en el equipaje de mano, nunca en la maleta facturada. Las pequeñas están muy por debajo del límite habitual de 100 Wh.

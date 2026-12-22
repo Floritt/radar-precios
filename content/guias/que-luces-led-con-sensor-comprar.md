@@ -29,3 +29,17 @@ Unas recargables por USB, con tira metálica adhesiva e imán para quitarlas al 
 Si lo que buscas es una luz para que los niños no tengan miedo, mira [qué luz quitamiedos comprar](/blog/que-luz-quitamiedos-comprar).
 
 [amazon:tira led cocina bajo mueble|Ver tiras LED para cocina en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cuánto dura la batería?
+De unas semanas a varios meses, según cuántas veces se encienda al día y cuánto rato.
+
+### ¿Se encienden de día?
+Las que tienen sensor de luz ambiental, no: solo se activan cuando hay poca luz.
+
+### ¿Luz cálida o fría?
+Cálida para pasillos y dormitorios de noche, que no deslumbra. Fría para armarios y despensas, donde ayuda a distinguir colores.
+
+### ¿Se pueden poner en el exterior?
+Solo las que tienen protección contra el agua indicada para exterior. Las de interior se estropean con la humedad.

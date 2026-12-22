@@ -32,3 +32,17 @@ Una con grosor regulable, cuchilla para juliana, patas o base antideslizante y, 
 - Calabacín y berenjena para lasañas o la [freidora de aire](/blog/que-se-puede-hacer-en-una-freidora-de-aire).
 
 [amazon:guante anticorte cocina|Ver guantes anticorte en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Es peligrosa la mandolina?
+Corta mucho, y la mayoría de cortes vienen al apurar el último trozo. Usa siempre el protector o un guante anticorte.
+
+### ¿Qué grosor para patatas chips?
+Muy fino, de uno o dos milímetros, para que queden crujientes.
+
+### ¿Va al lavavajillas?
+Muchas sí. Lava las cuchillas con cuidado y sin dejarlas sueltas en el cesto.
+
+### ¿Se puede afilar la cuchilla?
+Normalmente no: cuando pierde filo, se cambia por un recambio, si el fabricante lo vende.

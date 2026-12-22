@@ -26,3 +26,17 @@ Depende de tu gato. Una cueva o iglú si es friolero o tímido, porque los sitio
 Para jugar, [qué juguete interactivo para gato comprar](/blog/que-juguete-interactivo-para-gato-comprar).
 
 [amazon:cama radiador gato|Ver camas de radiador en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Dónde se pone la cama del gato?
+En un sitio tranquilo y caliente, a ser posible algo elevado: a los gatos les gusta vigilar desde arriba.
+
+### ¿Son seguras las camas de radiador?
+Si van bien enganchadas y el radiador no quema al tacto, sí. Comprueba que aguanta el peso de tu gato.
+
+### ¿Cómo se lava?
+La mayoría tienen funda lavable o se pueden meter enteras en la lavadora. Mira la etiqueta.
+
+### ¿Por qué no usa la cama?
+Muchos gatos eligen su sitio. Pon la cama donde ya suele dormir, con una manta suya o una prenda con tu olor.

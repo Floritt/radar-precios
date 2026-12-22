@@ -28,3 +28,17 @@ Uno regulable en dos o tres alturas, con superficie antideslizante y patas de go
 [Esterilla](/blog/que-esterilla-de-yoga-comprar), [bandas](/blog/que-bandas-elasticas-comprar) y [comba](/blog/que-comba-comprar).
 
 [amazon:plataforma step|Ver más steps en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Qué altura de step usar?
+Empieza por la más baja y sube cuando domines los pasos. A más altura, más esfuerzo y más carga en las rodillas.
+
+### ¿Hace ruido?
+Algo, al bajar. Una esterilla debajo amortigua el golpe para los vecinos.
+
+### ¿Cuánto peso aguanta?
+Lo que indique el fabricante, pensado para tu peso más el de las pesas si las usas.
+
+### ¿Sirve como escalera?
+No: está pensado para hacer ejercicio en el suelo, no para subirte a alcanzar cosas en alto.

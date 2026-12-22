@@ -28,3 +28,17 @@ Una de cinta plana, más visible y menos peligrosa que la de cordón fino, adecu
 Un [collar luminoso](/blog/que-collar-luminoso-para-perro-comprar) para que lo veáis tú y los coches.
 
 [amazon:correa perro adiestramiento larga|Ver correas largas de adiestramiento en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Son peligrosas las correas extensibles?
+Pueden serlo si se enredan en las piernas o los dedos, o si el perro sale corriendo hacia la calzada. Bloquéala en la ciudad y cerca de coches.
+
+### ¿Sirven para perros que tiran?
+No es lo más recomendable: el perro aprende que tirando consigue más cuerda. Para eso, mejor una correa fija y un arnés con anilla delantera.
+
+### ¿Qué longitud elegir?
+Entre 3 y 5 metros es lo habitual. Más largas son útiles en el campo, pero más difíciles de controlar.
+
+### ¿Hay para perros grandes?
+Sí, con cinta y un peso máximo alto. Elige siempre una que admita algo más de lo que pesa tu perro.

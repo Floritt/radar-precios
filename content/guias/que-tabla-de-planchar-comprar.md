@@ -29,3 +29,17 @@ La tabla debe quedar más o menos a la altura de tu cadera, para planchar con el
 - Si planchas mucho, un [centro de planchado](/blog/que-centro-de-planchado-comprar).
 
 [amazon:funda tabla planchar|Ver fundas para tabla en Amazon]
+
+## Preguntas frecuentes
+
+### ¿A qué altura debe estar la tabla?
+Más o menos a la altura de tu cadera, para planchar con el brazo relajado y sin encorvarte.
+
+### ¿Cuándo hay que cambiar la funda?
+Cuando esté fina, quemada o con manchas que pasan a la ropa. Una funda gruesa con espuma plancha mejor.
+
+### ¿Vale para un centro de planchado?
+Si tiene un reposaplanchas ancho y resistente al peso del calderín, sí. Muchas lo indican.
+
+### ¿Por qué tiembla al planchar?
+Por el suelo irregular, tacos gastados en las patas o una estructura poco rígida. Las de patas anchas y tubo grueso son más estables.

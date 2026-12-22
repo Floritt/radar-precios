@@ -30,3 +30,17 @@ De cristal de borosilicato con tapa hermética de cuatro cierres, que van del co
 Un [termo para comida](/blog/que-termo-para-comida-comprar) la mantiene caliente hasta la hora de comer sin microondas.
 
 [amazon:fiambrera electrica calentar|Ver fiambreras eléctricas en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Se puede meter la tapa en el microondas?
+Normalmente no: se calienta la fiambrera sin tapa o con la tapa apoyada y el cierre abierto, si el fabricante lo permite.
+
+### ¿Las de cristal van al horno?
+Las de borosilicato suelen ir al horno sin la tapa. Evita pasarlas del congelador al horno caliente: el cambio brusco puede romperlas.
+
+### ¿Cuántos días aguanta la comida en la nevera?
+Como norma general, las sobras cocinadas conviene tomarlas en unos tres o cuatro días. Si no, congélalas.
+
+### ¿Cómo se quitan las manchas de tomate del plástico?
+Con bicarbonato y agua, o dejándola al sol unas horas. El cristal no se mancha.

@@ -38,3 +38,17 @@ Casi todo lo que harías en un horno pequeño, pero más rápido: patatas fritas
 [producto:ninja-foodi-dual-zone]
 
 Si dudas con el tamaño, mira [qué capacidad de freidora necesitas](/blog/freidora-de-aire-que-capacidad-necesitas) y la comparativa [de cesta, doble cesta o tipo horno](/comparativas/freidora-de-aire-cesta-doble-cesta-o-horno-comparativa).
+
+## Preguntas frecuentes
+
+### ¿Hace falta aceite en la freidora de aire?
+Poco o nada. Una pulverización fina sobre la comida ayuda a que dore y quede crujiente.
+
+### ¿Hay que precalentarla?
+No siempre, pero unos minutos de precalentado ayudan con patatas y rebozados.
+
+### ¿Cuánto consume?
+Tiene bastante potencia, pero cocina en poco tiempo. Para raciones pequeñas suele gastar menos que encender el horno.
+
+### ¿Se puede usar papel de horno?
+Sí, el perforado para freidora, siempre con comida encima: suelto, el aire lo levanta hacia la resistencia.

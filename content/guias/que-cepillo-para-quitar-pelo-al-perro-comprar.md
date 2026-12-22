@@ -32,3 +32,17 @@ Depende del pelo. Un cepillo deslanador si tu perro tiene doble capa y suelta mu
 - Para el coche, una [funda de asiento](/producto/funda-asiento-perro).
 
 [amazon:guante quitapelos mascotas|Ver guantes quitapelos en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cada cuánto hay que cepillar al perro?
+En época de muda, a diario si suelta mucho. El resto del año, una a tres veces por semana según el pelo.
+
+### ¿Se puede rapar a un perro de doble capa para que suelte menos?
+No se recomienda: la doble capa le protege del calor y del frío, y al raparlo puede crecer mal.
+
+### ¿Bañarlo más reduce el pelo?
+No. Bañarlo demasiado reseca la piel. El cepillado es lo que más pelo quita.
+
+### ¿Sirven para gatos?
+Muchos deslanadores tienen versiones para gatos, más pequeñas y suaves.

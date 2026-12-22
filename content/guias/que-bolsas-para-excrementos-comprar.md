@@ -27,3 +27,17 @@ Consulta las normas de tu ayuntamiento: en muchos sitios van al contenedor de re
 - Una [correa adecuada](/blog/que-arnes-para-perro-comprar).
 
 [amazon:dispensador bolsas perro|Ver dispensadores de bolsas en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Las bolsas biodegradables son compostables?
+No siempre. Las compostables de verdad indican la norma EN 13432. Una bolsa que solo diga biodegradable puede tardar mucho en descomponerse.
+
+### ¿En qué contenedor se tiran?
+Depende de tu ayuntamiento: en muchos sitios van al contenedor de resto o a papeleras específicas, aunque sean compostables.
+
+### ¿Me pueden multar por no recoger?
+Sí, las ordenanzas municipales sancionan no recoger los excrementos, y en muchas ciudades también no limpiar los orines con agua.
+
+### ¿Qué tamaño de bolsa elegir?
+Para perros grandes, bolsas más grandes y gruesas. Las de asas se atan mejor.

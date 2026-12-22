@@ -27,3 +27,17 @@ Una pared blanca y lisa funciona, pero una pantalla de proyección mejora el con
 El altavoz de los proyectores suele ser flojo: mira [qué barra de sonido comprar](/blog/que-barra-de-sonido-comprar).
 
 [amazon:pantalla proyector|Ver pantallas de proyección en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cuántos lúmenes necesito?
+Para una habitación a oscuras, con unos 1.000 a 2.000 lúmenes ANSI se ve bien. Con algo de luz ambiente hacen falta bastantes más.
+
+### ¿Se puede ver de día?
+Solo con persianas bajadas o un proyector muy luminoso. La luz del día apaga la imagen.
+
+### ¿A qué distancia de la pared se pone?
+Depende de su relación de proyección, que indica qué tamaño de imagen da a cada distancia. Míralo antes de comprar, sobre todo en salones pequeños.
+
+### ¿Tiene Netflix y otras apps?
+Algunos traen sistema propio con apps. Si no, con un dispositivo de streaming conectado por HDMI.

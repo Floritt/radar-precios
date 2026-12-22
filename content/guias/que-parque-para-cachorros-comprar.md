@@ -31,3 +31,17 @@ Uno de paneles metálicos con puerta, de altura suficiente para que el cachorro 
 Para que no se aburra cuando te vas, mira [cómo entretener a un perro que se queda solo en casa](/blog/como-entretener-a-un-perro-que-se-queda-solo).
 
 [amazon:empapadores perro|Ver empapadores en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cuánto tiempo puede estar el cachorro en el parque?
+Ratos, no el día entero. Los cachorros necesitan juego, compañía y salir a hacer sus necesidades a menudo.
+
+### ¿Ayuda a enseñarle a hacer pis?
+Sí: con la cama en un lado y los empapadores en el otro, aprende a no ensuciar donde duerme.
+
+### ¿Metal o tela?
+Metal si muerde o es de raza grande. Tela para viajes o perros pequeños tranquilos.
+
+### ¿Sirve para otros animales?
+Sí, también se usa para conejos o para separar zonas de casa.

@@ -34,3 +34,17 @@ Más recetas en [qué se puede hacer en una freidora de aire](/blog/que-se-puede
 [producto:cosori-freidora-de-aire]
 
 [amazon:papel perforado freidora aire|Ver papel para freidora de aire en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Es segura la silicona a altas temperaturas?
+La silicona alimentaria aguanta la temperatura que indique el fabricante. Comprueba que supera la máxima de tu freidora.
+
+### ¿Se puede usar papel de aluminio en la freidora de aire?
+Sí, en el fondo y sin tapar toda la cesta, para que circule el aire. Con alimentos muy ácidos, mejor silicona o papel de horno.
+
+### ¿Se pueden hacer bizcochos?
+Sí, en un molde, a algo menos de temperatura que en el horno y vigilando, porque se dora antes por arriba.
+
+### ¿Van al lavavajillas?
+Los de silicona, sí. Lávalos pronto para que no se queden pegados restos de grasa.

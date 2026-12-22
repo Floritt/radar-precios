@@ -32,3 +32,17 @@ Uno eléctrico y recargable, con cuchillas de acero inoxidable, una rejilla con 
 Más ideas para cuidar la ropa en [qué plancha vertical de vapor comprar](/blog/que-plancha-vertical-de-vapor-comprar).
 
 [amazon:quitapelusas electrico|Ver más quitapelusas en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Estropea la ropa?
+Si aprietas o lo usas sin protector en tejidos finos, puede hacer agujeros. Pásalo suave y prueba primero en una zona que no se vea.
+
+### ¿Sirve para el sofá?
+Sí, en tapicerías de tela. Prueba antes en un lateral o en la parte de atrás.
+
+### ¿Cuándo se cambian las cuchillas?
+Cuando dejen de cortar bien las bolitas o tiren del tejido. Algunos modelos venden cuchillas de repuesto.
+
+### ¿Por qué salen bolitas en la ropa?
+Por el roce, sobre todo en tejidos de mezcla. Lavarla del revés y con programas suaves ayuda a que salgan menos.

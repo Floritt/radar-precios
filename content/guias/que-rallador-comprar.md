@@ -24,3 +24,17 @@ Uno de tipo lima, con cuchillas de acero grabadas que cortan en vez de arrancar,
 - Para láminas de verdura, mejor una [mandolina](/blog/que-mandolina-de-cocina-comprar).
 
 [amazon:rallador caja acero|Ver ralladores de caja en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Lima o rallador de caja?
+La lima, para cosas pequeñas y duras: parmesano, piel de cítricos, ajo o jengibre. El de caja, para verdura y queso tierno en cantidad.
+
+### ¿Cómo no rallarse los dedos?
+Para antes del último trozo o usa un protector. Las limas finas cortan mucho.
+
+### ¿Va al lavavajillas?
+Muchos sí. Lávalo enseguida, o pásale un cepillo antes de que el queso se seque.
+
+### ¿Se puede afilar?
+Los de cuchillas grabadas no se afilan. Cuando dejan de cortar y arrancan, toca cambiarlo.

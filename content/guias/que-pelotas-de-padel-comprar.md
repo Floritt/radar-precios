@@ -25,3 +25,17 @@ Si al dejarlas caer desde la altura del hombro botan claramente menos que unas n
 Mira [qué pala de pádel comprar](/blog/que-pala-de-padel-comprar).
 
 [amazon:presurizador pelotas padel|Ver presurizadores en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cuánto duran las pelotas de pádel?
+Depende del uso: unos pocos partidos antes de notar que botan menos. Para entrenar, pueden aprovecharse más.
+
+### ¿Cómo se conservan mejor?
+Cerradas en su bote y, si quieres alargarlas, con un presurizador que mantiene la presión entre partidos.
+
+### ¿Sirven las de tenis?
+No para jugar bien: las de pádel tienen menos presión y botan distinto.
+
+### ¿Por qué hay pelotas para altitud?
+Porque en zonas altas la presión del aire es menor y las pelotas normales botan demasiado.

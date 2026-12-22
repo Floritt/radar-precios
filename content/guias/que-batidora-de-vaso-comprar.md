@@ -30,3 +30,17 @@ Echa agua tibia con una gota de jabón y bátela unos segundos. Después aclara.
 Más ideas para la cocina en [qué regalar a alguien que le gusta cocinar](/blog/que-regalar-a-alguien-que-le-gusta-cocinar).
 
 [amazon:batidora vaso individual smoothie|Ver batidoras de vaso individual en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Puede triturar hielo?
+Las de buena potencia y con cuchillas preparadas, sí. Mira que la ficha lo indique o tenga programa de hielo.
+
+### ¿Se puede triturar algo caliente?
+Solo si el fabricante lo permite y con cuidado: sin llenar del todo, quitando el tapón central y cubriéndolo con un paño, porque el vapor empuja la tapa.
+
+### ¿Jarra de cristal o tritán?
+El cristal no se raya ni coge olores, pero pesa más y puede romperse. El tritán es ligero y resistente.
+
+### ¿Sirve para hacer leche vegetal?
+Sí: tritura los frutos secos con agua y cuela después. Con una de buena potencia sale más fina.

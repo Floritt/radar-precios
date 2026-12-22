@@ -27,3 +27,17 @@ Una que encaje en el ancho de tu marco de puerta, con un peso máximo muy por en
 Con [bandas elásticas](/blog/que-bandas-elasticas-comprar) colgadas de la barra puedes ayudarte hasta tener fuerza suficiente.
 
 [amazon:anillas gimnasia|Ver anillas de gimnasia en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Estropea el marco de la puerta?
+Puede marcarlo si no lleva protectores. Las que se apoyan en el marco reparten mejor el peso que las de presión.
+
+### ¿En qué marcos no se puede poner?
+En marcos débiles, de pladur o con molduras finas que no aguantan el apoyo. Compruébalo antes de colgarte.
+
+### ¿Y si no hago ni una dominada?
+Empieza con bandas elásticas de ayuda o bajando despacio desde arriba. Poco a poco irás haciendo la primera.
+
+### ¿Cuánto peso aguanta?
+Lo que indique el fabricante, pero depende también del marco. Cuélgate primero con los pies cerca del suelo para probar.

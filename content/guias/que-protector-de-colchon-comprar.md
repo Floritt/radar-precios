@@ -28,3 +28,17 @@ Con frecuencia, según el uso. Ten dos para ir alternando.
 - En invierno, [sábanas de franela](/blog/que-sabanas-de-franela-comprar).
 
 [amazon:protector colchon cuna|Ver protectores para cuna en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cada cuánto hay que lavar el protector?
+Cada pocas semanas, y siempre que se manche. Con dos, uno se lava mientras usas el otro.
+
+### ¿Hace ruido o da calor?
+Los de rizo de algodón con membrana transpirable, no. Los de plástico sin tejido sí suenan y dan calor.
+
+### ¿Protege de los ácaros?
+Reduce el polvo y el sudor que llegan al colchón. Para alergia a los ácaros hay fundas específicas que envuelven el colchón entero.
+
+### ¿Qué altura de colchón admite?
+La que indique la ficha. Mide tu colchón con el topper, si lo usas, para que el ajuste no se salga.

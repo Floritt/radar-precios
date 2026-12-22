@@ -35,3 +35,17 @@ Una enrollable de aluminio si buscas algo duradero que se recoja cuando no la us
 Si además quieres luz por la noche sin atraer tantos insectos, mira [qué luces solares para jardín comprar](/blog/que-luces-solares-para-jardin-comprar).
 
 [amazon:mosquitera magnetica puerta|Ver mosquiteras magnéticas para puertas en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Se puede poner una mosquitera sin taladrar?
+Sí: las magnéticas y las de velcro adhesivo se ponen sin herramientas. Son buena opción en pisos de alquiler.
+
+### ¿Cómo se limpia?
+Con agua y un cepillo suave, o con el aspirador por las dos caras. Las enrollables, con la tela extendida.
+
+### ¿Hay mosquiteras para mascotas?
+Sí, con malla reforzada que aguanta mejor las uñas de gatos y perros.
+
+### ¿Sirven contra el polen?
+Hay mallas antipolen, más tupidas, que frenan parte del polen. Dejan pasar algo menos de aire.

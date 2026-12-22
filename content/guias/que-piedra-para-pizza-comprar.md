@@ -34,3 +34,17 @@ Una de cordierita, que aguanta bien los cambios de temperatura, del tamaño de t
 Una plancha de acero para pizza calienta aún más rápido, aunque pesa más.
 
 [amazon:pala pizza madera|Ver palas para pizza en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Se lava con jabón?
+No. La piedra absorbe el jabón. Se rasca en seco y, si hace falta, se cepilla con agua sola y se deja secar del todo.
+
+### ¿Es normal que se manche?
+Sí, se oscurece con el uso. No afecta a cómo cocina.
+
+### ¿Por qué se rompe una piedra de pizza?
+Por un cambio brusco de temperatura: meterla en el horno caliente o mojarla en caliente. Métela siempre con el horno frío.
+
+### ¿Sirve en la barbacoa?
+Muchas sí, con la tapa cerrada y calentándola poco a poco con la barbacoa.

@@ -32,3 +32,17 @@ Los de doble tubo cogen aire de fuera para enfriar el aparato y son algo más ef
 Si solo necesitas mover el aire, un [ventilador](/blog/que-ventilador-comprar) gasta mucho menos.
 
 [amazon:kit sellado ventana aire acondicionado|Ver kits para la ventana en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cuántas frigorías necesito?
+Como orientación, unas 100 frigorías por metro cuadrado, algo más si la habitación da al sol, es un ático o tiene mucho cristal.
+
+### ¿Hace falta sacar el tubo por la ventana?
+Sí. El aparato expulsa el calor por el tubo: si lo dejas dentro, la habitación no se enfría. Por eso conviene el kit para sellar el hueco.
+
+### ¿Monotubo o de dos tubos?
+El de dos tubos toma el aire de fuera para enfriarse y no crea depresión en la habitación, así que rinde mejor. El monotubo es más barato y sencillo.
+
+### ¿Consume más que un split?
+Normalmente sí, para el mismo frío. Es la opción cuando no se puede instalar un aire fijo, por ejemplo en un piso de alquiler.

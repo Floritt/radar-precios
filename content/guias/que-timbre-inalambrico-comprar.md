@@ -27,3 +27,17 @@ En un enchufe central de la casa, lejos de grandes electrodomésticos metálicos
 Si quieres ver quién llama, mira [qué mirilla digital comprar](/blog/que-mirilla-digital-comprar). Los videotimbres con wifi muestran la imagen en el móvil, pero suelen necesitar conexión y, a veces, suscripción.
 
 [amazon:timbre inalambrico sin pilas|Ver timbres sin pilas en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Qué alcance real tiene?
+Menos del que pone la caja, que se mide sin obstáculos. Cada pared, y sobre todo los muros gruesos, lo reducen.
+
+### ¿Cómo funciona el pulsador sin pilas?
+Genera la energía al pulsarlo, con un pequeño mecanismo. No hay que cambiarle pilas nunca.
+
+### ¿Puede sonar con el timbre del vecino?
+Es raro, pero si usan la misma frecuencia puede pasar. Muchos permiten cambiar el código para evitarlo.
+
+### ¿Timbre o videotimbre?
+El timbre solo avisa. El videotimbre te muestra quién llama en el móvil, pero necesita wifi y más instalación.

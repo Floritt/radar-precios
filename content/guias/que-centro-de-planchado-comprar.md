@@ -31,3 +31,17 @@ Uno con buena presión y caudal de vapor, depósito grande que se pueda rellenar
 El centro de planchado pesa: necesita una [tabla con reposaplanchas](/blog/que-tabla-de-planchar-comprar) firme.
 
 [amazon:plancha vapor suela ceramica|Ver planchas de vapor en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cuántos bares necesita un centro de planchado?
+Más bares dan más vapor y planchan más rápido. Para uso doméstico, a partir de unos 5 o 6 bares la diferencia con una plancha normal se nota mucho.
+
+### ¿Agua del grifo o destilada?
+Depende del modelo: muchos admiten agua del grifo y tienen sistema antical. Sigue el manual, porque algunas mezclas o aguas perfumadas lo estropean.
+
+### ¿Cada cuánto hay que quitar la cal?
+Según la dureza del agua de tu zona. Muchos avisan con una luz cuando toca.
+
+### ¿Centro de planchado o plancha vertical?
+El centro de planchado es para planchar mucha ropa en la tabla. La plancha vertical sirve para quitar arrugas a la ropa colgada, pero no deja la raya de un pantalón.

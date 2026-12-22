@@ -35,3 +35,17 @@ Las que graban pueden captar zonas comunes. Antes de activar la grabación, inf�
 - [Timbre inalámbrico](/blog/que-timbre-inalambrico-comprar), si el de siempre no se oye.
 
 [amazon:mirilla digital wifi|Ver mirillas digitales con wifi en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Es legal una mirilla digital?
+Para ver quién llama, sí. Grabar de forma continua el rellano, que es zona común, puede chocar con la protección de datos y con las normas de la comunidad.
+
+### ¿Hace falta hacer obra?
+No: sustituye a la mirilla actual por el mismo agujero, si el diámetro y el grosor de la puerta encajan.
+
+### ¿Vale para puertas blindadas?
+Sí, si el grosor de la puerta entra en el rango del modelo. Mídelo antes de comprar.
+
+### ¿Cuánto dura la batería?
+Depende de si solo ves la imagen al pulsar o graba y avisa al móvil. Las más completas gastan más.

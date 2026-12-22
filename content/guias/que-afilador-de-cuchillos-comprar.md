@@ -40,3 +40,17 @@ Uno de ranura si quieres algo rápido y sin complicaciones: pasas el cuchillo un
 Para cortar mejor, una buena tabla: lo contamos en [qué tabla de cortar comprar](/blog/que-tabla-de-cortar-comprar).
 
 [amazon:chaira afilar cuchillos|Ver chairas en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cada cuánto hay que afilar los cuchillos?
+Depende del uso. Una pasada de chaira cada pocos usos mantiene el filo; el afilado de verdad, cada pocos meses en una cocina normal.
+
+### ¿Sirve para cuchillos japoneses?
+Solo si el afilador admite su ángulo, que suele ser más agudo que el de los cuchillos europeos. Mira la ficha o usa piedra.
+
+### ¿Se pueden afilar los cuchillos de sierra?
+Con la mayoría de afiladores de ranura, no. Se usan varillas finas específicas o se llevan a afilar.
+
+### ¿Cómo sé si un cuchillo está afilado?
+Si corta un tomate o una hoja de papel sin aplastarlos ni rasgarlos. Si resbala sobre la piel del tomate, toca afilar.

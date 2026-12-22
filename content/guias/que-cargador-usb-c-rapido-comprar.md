@@ -31,3 +31,17 @@ Mira el cargador original de tu portátil: es la referencia.
 Un cable que no admita esa potencia limita la carga: mira [qué cable USB-C comprar](/blog/que-cable-usb-c-comprar).
 
 [amazon:cargador usb c 30w|Ver cargadores de 30 W en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Un cargador potente estropea la batería del móvil?
+No. El móvil y el cargador acuerdan la potencia: si el móvil admite 25 W, no cogerá más aunque el cargador dé 65.
+
+### ¿Sirve el cargador del portátil para el móvil?
+Si es USB-C con Power Delivery, sí. Y al revés, uno pequeño cargará el portátil despacio o no lo cargará.
+
+### ¿Qué es un cargador GaN?
+Uno con componentes de nitruro de galio, que permiten cargadores más pequeños y que se calientan menos a igual potencia.
+
+### ¿Es normal que se caliente?
+Que esté templado, sí. Si quema al tacto, desenchúfalo y deja de usarlo.

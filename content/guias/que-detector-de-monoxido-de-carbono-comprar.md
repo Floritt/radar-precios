@@ -39,3 +39,17 @@ Uno que cumpla la norma EN 50291, con pantalla que muestre el nivel de gas y bat
 Para el humo de un incendio necesitas otro aparato: [qué detector de humo comprar](/blog/que-detector-de-humo-comprar).
 
 [amazon:detector monoxido carbono|Ver más detectores de monóxido en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Qué es el monóxido de carbono?
+Un gas sin olor ni color que se produce cuando un aparato quema combustible sin suficiente aire. Por eso solo se detecta con un aparato.
+
+### ¿Lo necesito si en casa todo es eléctrico?
+Si no hay caldera, calentador, estufa de gas o chimenea, ni un garaje unido a la casa, el riesgo es muy bajo.
+
+### ¿Sirve un detector de humo para el monóxido?
+No. Son aparatos distintos; hay modelos combinados que detectan las dos cosas.
+
+### ¿Cuánto dura?
+Según el modelo, entre unos 7 y 10 años. Avisa al final de su vida y la fecha viene en el aparato.

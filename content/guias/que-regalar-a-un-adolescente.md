@@ -44,3 +44,17 @@ Si tiene una tele en su cuarto que no es inteligente, con esto puede ver sus pla
 - Comprueba qué móvil tiene: algunos accesorios funcionan mejor con una marca.
 - Si es para Reyes, mira [cuándo comprar los regalos para que lleguen a tiempo](/blog/cuando-comprar-regalos-para-que-lleguen-a-tiempo).
 - Si te equivocas, Amazon amplía el plazo de devolución en Navidad. Te lo explicamos en [hasta cuándo devolver las compras de Navidad](/blog/hasta-cuando-devolver-en-amazon-las-compras-de-navidad).
+
+## Preguntas frecuentes
+
+### ¿Qué regalar a un adolescente si no sé qué le gusta?
+Unos auriculares, un altavoz portátil o una tarjeta regalo de su tienda o plataforma favorita, para que elija él.
+
+### ¿Una consola es buena idea?
+Si no tiene, sí, pero pregunta antes qué consola tienen sus amigos: así pueden jugar juntos online.
+
+### ¿Un reloj inteligente?
+Mejor uno compatible con su móvil, sea Android o iPhone. Para deporte, una pulsera de actividad es más barata.
+
+### ¿Y un juego de mesa?
+Uno rápido y de grupo, para las quedadas con amigos.

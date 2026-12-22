@@ -32,3 +32,17 @@ Apaga con el interruptor la tele, el router o el ordenador cuando no los uses. P
 Para el escritorio, también [qué hub USB-C comprar](/blog/que-hub-usb-c-comprar).
 
 [amazon:regleta usb c|Ver más regletas con USB en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cuántos vatios aguanta una regleta?
+La mayoría admiten unos 3.500 W en total. Mira la cifra de la tuya y no te acerques a ella sumando todo lo enchufado.
+
+### ¿Protege de los rayos?
+La protección contra sobretensiones reduce los picos de la red, pero no protege de un rayo directo. En tormentas fuertes, mejor desenchufar los equipos caros.
+
+### ¿Por qué se calienta la regleta?
+Por sobrecarga o un mal contacto. Si está caliente, desenchufa lo que tenga y cámbiala.
+
+### ¿Cargan rápido sus puertos USB?
+Solo si indican carga rápida o Power Delivery en USB-C. Los USB-A normales cargan despacio.

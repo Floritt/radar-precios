@@ -30,3 +30,17 @@ Paella o arroz caldoso al estilo de aquí: para eso, sartén o paellera.
 Si te interesa cocinar al vapor más cosas, mira [qué vaporera eléctrica comprar](/blog/que-vaporera-electrica-comprar).
 
 [amazon:arrocera electrica|Ver más arroceras en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cuánta agua lleva el arroz en la arrocera?
+La que indican las marcas del cuenco o el manual para cada tipo de arroz. El integral necesita más agua y más tiempo.
+
+### ¿Se puede hacer paella en una arrocera?
+No sale igual: la arrocera cuece el arroz, pero no hace el socarrat ni el sofrito como una paellera.
+
+### ¿Sirve para quinoa y otros cereales?
+Sí, muchas tienen programas para quinoa, avena o cuscús, o se hacen con el programa normal ajustando el agua.
+
+### ¿Cuánto tiempo puede mantener el arroz caliente?
+Unas horas como mucho. Si sobra, enfríalo pronto y guárdalo en la nevera: el arroz cocido no debe pasar horas templado.

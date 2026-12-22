@@ -32,3 +32,17 @@ En la habitación donde pasas más tiempo, normalmente el dormitorio, con espaci
 Combínalo con un buen cepillado: mira [qué cepillo para quitar pelo al perro comprar](/blog/que-cepillo-para-quitar-pelo-al-perro-comprar).
 
 [amazon:filtro HEPA H13 recambio purificador|Ver filtros de recambio en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cada cuánto se cambia el filtro?
+Según el uso y el modelo, normalmente entre 6 y 12 meses. Muchos avisan con una luz. Mira el precio del filtro antes de comprar el aparato.
+
+### ¿Quita los olores?
+Solo si lleva filtro de carbón activo. El HEPA atrapa partículas como polvo o polen, no olores.
+
+### ¿Se puede dejar encendido todo el día?
+Sí, en velocidad baja o automática. Es como mejor funciona y gasta poco.
+
+### ¿Sirve para el polen?
+Un filtro HEPA H13 retiene la mayor parte del polen y el polvo del aire de la habitación, siempre que el caudal sea el adecuado a sus metros.

@@ -35,3 +35,17 @@ En rutas largas, una [batería externa](/producto/anker-bateria-externa) en la b
 Y para circular de noche, [qué luces para bici comprar](/blog/que-luces-para-bici-comprar).
 
 [amazon:soporte movil patinete|Ver soportes para patinete en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Se puede usar el móvil en la bici?
+No sujetarlo con la mano ni manipularlo mientras pedaleas. En un soporte, como navegador, sí. Y los auriculares conectados al móvil están prohibidos también en bici.
+
+### ¿Se cae con los baches?
+Los que tienen cierre o seguro, no. Revisa que el móvil quede bien sujeto antes de salir.
+
+### ¿Y si llueve?
+Uno con funda impermeable protege el móvil, aunque la pantalla táctil responde peor.
+
+### ¿Vale para cualquier manillar?
+Mira el diámetro que admite. Si tu manillar es de carbono, no aprietes de más los tornillos.

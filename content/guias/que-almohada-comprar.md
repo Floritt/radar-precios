@@ -34,3 +34,17 @@ Si se queda plana, tiene bultos o te levantas con el cuello cargado. Si tienes d
 - [Topper](/blog/que-topper-de-colchon-comprar) si el colchón está duro o gastado.
 
 [amazon:protector almohada impermeable|Ver protectores de almohada en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cada cuánto hay que cambiar la almohada?
+Muchos fabricantes recomiendan cada dos o tres años, o antes si se ha aplastado, ha perdido forma o te levantas con molestias en el cuello.
+
+### ¿Viscoelástica o de fibra?
+La viscoelástica se adapta y sujeta bien el cuello, pero da más calor. La de fibra es más fresca, más barata y suele poder lavarse en casa.
+
+### ¿Se puede lavar la almohada?
+Las de fibra, muchas en lavadora. Las viscoelásticas no: se lava la funda y se airean.
+
+### ¿Qué altura necesito?
+Depende de la anchura de tus hombros y de la postura: de lado, más alta; boca arriba, media; boca abajo, baja. Que el cuello quede recto con la espalda.

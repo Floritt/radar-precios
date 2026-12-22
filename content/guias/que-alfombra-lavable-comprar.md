@@ -28,3 +28,17 @@ Una fina, de algodón o poliéster, con base antideslizante y de un tamaño que 
 Un [cepillo deslanador](/blog/que-cepillo-para-quitar-pelo-al-perro-comprar) para el perro y un [aspirador de mano](/blog/que-aspirador-de-mano-comprar) para lo que se escapa.
 
 [amazon:alfombra cocina lavable|Ver alfombras de cocina en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cabe una alfombra grande en la lavadora?
+Mira las medidas y el peso que admite tu lavadora: mojada pesa mucho más. Si no cabe, mejor dos pequeñas que una grande.
+
+### ¿Se puede meter en la secadora?
+Depende de la etiqueta. El calor puede estropear la base antideslizante, así que muchas se secan mejor en plano o colgadas.
+
+### ¿Destiñen las alfombras lavables?
+Algunas, en los primeros lavados. Lávala sola la primera vez y en frío.
+
+### ¿Sirven para la cocina y la entrada?
+Sí, son de las mejores para esos sitios, porque se ensucian a menudo y se pueden lavar sin llevarlas a una tintorería.

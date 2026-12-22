@@ -30,3 +30,17 @@ Las temperaturas de referencia dependen de cada carne y del punto que te guste; 
 Ideal para el pavo, el cordero o el solomillo de Navidad. Más ideas para la cocina en [qué regalar a alguien que le gusta cocinar](/blog/que-regalar-a-alguien-que-le-gusta-cocinar).
 
 [amazon:termometro cocina sonda inalambrica|Ver termómetros de sonda inalámbricos en Amazon]
+
+## Preguntas frecuentes
+
+### ¿A qué temperatura está hecho el pollo?
+A unos 74 °C en la parte más gruesa, sin tocar el hueso. Es la referencia habitual de seguridad alimentaria.
+
+### ¿Sirve para el aceite de freír?
+Solo si su rango llega a temperaturas altas. Mira la máxima que admite.
+
+### ¿Cómo compruebo si mide bien?
+En un vaso con mucho hielo y un poco de agua, debe marcar 0 °C. Algunos se pueden calibrar.
+
+### ¿Se puede dejar dentro del horno?
+Los de sonda con cable, sí. Los de lectura instantánea, no: se pinchan, se leen y se sacan.

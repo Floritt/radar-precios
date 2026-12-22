@@ -32,3 +32,17 @@ Echar agua sobre aceite ardiendo: hace que el fuego salte. Tapa la sartén o usa
 Y para avisar a tiempo, un [detector de humo](/blog/que-detector-de-humo-comprar).
 
 [amazon:extintor co2 2kg|Ver extintores de CO2 en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Es obligatorio tener extintor en casa?
+En una vivienda particular, no. Sí lo es en las zonas comunes y los garajes de muchos edificios, que revisa la comunidad.
+
+### ¿Cada cuánto se revisa un extintor?
+Mira el manómetro cada pocos meses y sigue el mantenimiento que indique el fabricante. Los extintores tienen una vida útil de 20 años desde su fabricación.
+
+### ¿Dónde se pone en casa?
+Cerca de la salida de la cocina, a mano y visible, nunca encima de los fuegos. Así lo coges sin acercarte al fuego.
+
+### ¿Sirve para un fuego de aceite en la sartén?
+Para una sartén, mejor una manta ignífuga o tapar con una tapa. Nunca eches agua al aceite ardiendo.

@@ -30,3 +30,17 @@ Uno rígido, que se abra por delante y también por arriba, con cierre seguro y 
 Sujétalo con el cinturón de seguridad en el asiento trasero o encájalo en el suelo detrás de un asiento delantero. Nunca suelto en el asiento. Más ideas en [cómo llevar al perro en el coche](/blog/como-llevar-al-perro-en-el-coche), que sirve también para gatos.
 
 [amazon:transportin gato tela plegable|Ver transportines plegables en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cómo se lleva el transportín en el coche?
+Sujeto con el cinturón de seguridad en el asiento trasero o en el suelo detrás de un asiento delantero, para que no se mueva.
+
+### ¿Se puede llevar en avión?
+Depende de la aerolínea: cada una pone sus medidas y el peso máximo para viajar en cabina. Consúltalo antes de comprar.
+
+### ¿Cómo meto al gato si no quiere entrar?
+Por la apertura de arriba es mucho más fácil. Y acostúmbralo dejándolo abierto en casa con una manta y premios.
+
+### ¿Rígido o de tela?
+Rígido para el coche y el veterinario, porque protege más. El de tela pesa menos y se pliega.

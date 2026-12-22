@@ -29,3 +29,17 @@ Una de pie con manómetro bien legible y cabezal para los dos tipos de válvula,
 Para la ciudad, [luces](/blog/que-luces-para-bici-comprar) y un [casco](/blog/que-casco-de-bici-comprar).
 
 [amazon:minibomba bici|Ver minibombas en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Qué presión hay que poner a las ruedas?
+La que indica el flanco del neumático, que suele ser un rango. Dentro de él, más presión rueda más rápido y menos es más cómodo.
+
+### ¿Puedo inflar una válvula Presta con una bomba normal?
+Sí, con un adaptador barato, o con una bomba de cabezal doble.
+
+### ¿Bomba de pie o mini bomba?
+Las dos: la de pie para inflar en casa con exactitud, y la mini en la bici por si pinchas.
+
+### ¿Se puede inflar en una gasolinera?
+Con válvula Schrader sí, con cuidado: el compresor sube la presión muy rápido y puedes pasarte.

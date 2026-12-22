@@ -26,3 +26,17 @@ Una cera protectora para almohadillas, si solo quieres algo contra el frío y la
 Para el cuerpo, [qué abrigo para perro comprar](/blog/que-abrigo-para-perro-comprar).
 
 [amazon:cera almohadillas perro|Ver ceras para almohadillas en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Necesita botas mi perro?
+La mayoría no. Son útiles con nieve, sal en las aceras, asfalto muy caliente, terreno con piedras cortantes o una herida en la almohadilla.
+
+### ¿Cómo sé si el asfalto quema?
+Apoya el dorso de la mano unos segundos. Si no aguantas, también le quema a él: pasea a primera hora o al atardecer.
+
+### ¿Por qué camina raro con ellas?
+Es normal las primeras veces. Acostúmbralo poco a poco en casa, con premios y ratos cortos.
+
+### ¿Se pueden lavar?
+Sí, la mayoría a mano con agua y jabón. Sécalas bien antes de guardarlas.

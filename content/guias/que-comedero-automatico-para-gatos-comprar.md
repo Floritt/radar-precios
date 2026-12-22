@@ -31,3 +31,17 @@ Una fuente le anima a beber más: lo contamos en [por qué usar una fuente para 
 [producto:fuente-bebedero-gatos]
 
 [amazon:comedero automatico gatos camara|Ver comederos con cámara en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cuántos días puedo dejar al gato solo con un comedero automático?
+La ley de bienestar animal prohíbe dejar a un gato sin supervisión más de tres días seguidos. Lo mejor es que alguien pase a diario a verlo, cambiar el agua y limpiar el arenero.
+
+### ¿Sirve para comida húmeda?
+Algunos modelos tienen compartimentos refrigerados para comida húmeda. La mayoría son solo para pienso seco.
+
+### ¿Necesita wifi?
+No. Con botones se programa igual. El wifi sirve para cambiar horarios o recibir avisos desde fuera.
+
+### ¿Cuántas comidas al día?
+Las que indique el veterinario para tu gato. Repartir la ración en varias tomas pequeñas ayuda a los que comen con ansia.

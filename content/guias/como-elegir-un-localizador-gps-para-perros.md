@@ -33,3 +33,17 @@ Fíjate en cuatro cosas: que tenga GPS con conexión móvil para verlo en tiempo
 ## Si el problema es que se queda solo
 
 Mira [cómo entretener a un perro que se queda solo en casa](/blog/como-entretener-a-un-perro-que-se-queda-solo). Más ideas para mascotas en [qué regalar a un perro o a un gato](/blog/regalos-para-perros-y-gatos).
+
+## Preguntas frecuentes
+
+### ¿Sustituye al microchip?
+No. En España el microchip es obligatorio para identificar a perros, gatos y hurones. El localizador ayuda a encontrarlo; el microchip, a demostrar que es tuyo si alguien lo recoge.
+
+### ¿Funciona sin cobertura móvil?
+El GPS sigue sabiendo dónde está, pero sin cobertura no puede enviarte la posición hasta que la recupera. En montaña puede haber huecos.
+
+### ¿Hay localizadores para gatos?
+Sí, más pequeños y ligeros. Para gatos, que pese poco y vaya en un collar con cierre de seguridad que se abra si se engancha.
+
+### ¿Cuánto dura la batería?
+Desde un par de días hasta más de una semana, según el modelo y si usas mucho el seguimiento en directo.

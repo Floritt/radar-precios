@@ -39,3 +39,17 @@ Auriculares con cancelación de ruido para jugar sin molestar. Revisa si su cons
 Comprueba qué consola tiene exactamente: algunos accesorios y juegos son de una versión concreta.
 
 Más ideas tecnológicas en [qué regalo tecnológico hacer según el presupuesto](/blog/regalos-tecnologicos-por-presupuesto).
+
+## Preguntas frecuentes
+
+### ¿PlayStation 5 o Nintendo Switch 2?
+Depende de a qué juegue: la PS5 para juegos grandes en la tele; la Switch 2 para jugar en portátil o en compañía. Lo comparamos en [PlayStation 5 o Nintendo Switch 2](/comparativas/playstation-5-o-nintendo-switch-2).
+
+### ¿Qué tarjeta regalo comprar?
+La de la tienda de su plataforma, ya sea consola o PC, y de España: las tarjetas suelen ir por región y no sirven en cuentas de otro país.
+
+### ¿Valen unos auriculares Bluetooth para consola?
+Depende de la consola. La PS5, por ejemplo, no admite auriculares Bluetooth sin adaptador.
+
+### ¿Y si ya tiene de todo?
+Un segundo mando para jugar con alguien, una suscripción de juego online o un juego de su lista de deseos.

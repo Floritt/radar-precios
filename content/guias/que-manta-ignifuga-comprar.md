@@ -30,3 +30,17 @@ Para envolver a una persona si se le prende la ropa, junto con la regla de tirar
 Para el resto de fuegos, un [extintor para casa](/blog/que-extintor-para-casa-comprar).
 
 [amazon:manta ignifuga|Ver más mantas ignífugas en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Se puede reutilizar una manta ignífuga?
+Normalmente no: muchos fabricantes indican que se tire después de usarla en un fuego. Sigue sus instrucciones.
+
+### ¿Se puede apagar un fuego de aceite con agua?
+Nunca. El agua sobre aceite ardiendo provoca una llamarada. Apaga el fuego y cubre la sartén con la manta o una tapa.
+
+### ¿Dónde se cuelga?
+Cerca de la cocina, a mano, pero no justo encima de los fuegos, para no tener que acercarte a las llamas.
+
+### ¿Sirve si se prende la ropa?
+Sí: envuelve a la persona para ahogar las llamas. Después, llama al 112.

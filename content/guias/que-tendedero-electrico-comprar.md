@@ -29,3 +29,17 @@ Multiplica la potencia en kW por las horas de uso y por el precio del kWh de tu 
 4. Ventila la habitación o usa un [deshumidificador](/blog/que-deshumidificador-comprar) con modo ropa: tender dentro sube mucho la humedad.
 
 [amazon:tendedero electrico con funda|Ver tendederos con funda en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cuánto gasta un tendedero eléctrico?
+Su potencia por las horas de uso. Por ejemplo, uno de 300 W durante 4 horas gasta 1,2 kWh. Con funda seca antes y gasta menos.
+
+### ¿Es mejor que una secadora?
+Es más barato de comprar y gasta poco por hora, pero seca más despacio. Una secadora de bomba de calor seca mucho más rápido y gasta poco por carga.
+
+### ¿Es seguro?
+Calienta a baja temperatura. No lo tapes con mantas ni lo pongas junto a cortinas, y apágalo al salir de casa si no tiene temporizador.
+
+### ¿Seca la ropa gruesa?
+Sí, aunque los vaqueros y las toallas tardan más. Centrifugar a más revoluciones ayuda mucho.

@@ -29,3 +29,17 @@ Una que se conecte al móvil por Bluetooth con una app sencilla, que imprima en 
 Si te gusta el momento de disparar y ver salir la foto, mira [qué cámara instantánea comprar](/blog/que-camara-instantanea-comprar).
 
 [amazon:papel impresora fotos portatil|Ver papel fotográfico en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Necesita tinta?
+Las de papel adhesivo sin tinta, no. Las de sublimación usan cartuchos que vienen con el papel.
+
+### ¿Cuánto duran las fotos impresas?
+Las de sublimación con capa protectora son las que mejor aguantan el paso del tiempo y la humedad.
+
+### ¿Se puede imprimir desde el ordenador?
+La mayoría están pensadas para el móvil. Algunas tienen app de ordenador o se conectan por cable.
+
+### ¿Cuánto cuesta cada foto?
+Depende del papel: compara el precio del paquete de recambio entre las fotos que trae, no solo el de la impresora.

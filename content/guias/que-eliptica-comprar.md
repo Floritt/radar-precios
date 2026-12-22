@@ -28,3 +28,17 @@ Una magnética con zancada lo bastante larga para tu altura, porque con una zanc
 Mide la altura del techo: al subir a la elíptica estás más alto que en el suelo.
 
 [amazon:eliptica compacta|Ver elípticas compactas en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Qué zancada necesito?
+Depende de tu altura. Las personas altas, a partir de 1,75 m más o menos, notan la diferencia con zancadas de unos 45 cm o más.
+
+### ¿Cabe en casa con el techo normal?
+Ten en cuenta que los pedales te suben unos centímetros. Si eres alto, mide que no toques el techo con la cabeza al pedalear.
+
+### ¿Para qué sirve un volante pesado?
+Hace el movimiento más suave y continuo, sin tirones en cada pedalada.
+
+### ¿Elíptica o bici estática?
+La elíptica trabaja también brazos y sin impacto. La bici ocupa menos y es más sencilla.

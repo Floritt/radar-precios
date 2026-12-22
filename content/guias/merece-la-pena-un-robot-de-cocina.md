@@ -38,3 +38,17 @@ Una buena batidora de mano con accesorios hace cremas, purés y picadas por much
 [producto:braun-multiquick]
 
 Y si lo que quieres es cocinar rápido y sano, quizá te encaje más una freidora de aire: lo explicamos en [qué se puede hacer en una freidora de aire](/blog/que-se-puede-hacer-en-una-freidora-de-aire). Más ideas en [qué regalar a alguien que le gusta cocinar](/blog/que-regalar-a-alguien-que-le-gusta-cocinar).
+
+## Preguntas frecuentes
+
+### ¿Para cuántas personas cocina un robot de cocina?
+Para una familia de cuatro, en la mayoría de recetas. Para comidas grandes hay que hacer varias tandas, porque el vaso tiene un límite.
+
+### ¿Robot de cocina u olla programable?
+El robot pica, tritura, amasa y cocina removiendo. La olla programable cocina sola guisos y arroces, pero no pica ni amasa. Si solo quieres guisar sin vigilar, la olla es más barata.
+
+### ¿Ocupa mucho?
+Bastante: necesita un hueco fijo en la encimera para usarlo a diario. Si lo guardas en un armario, acabarás usándolo menos.
+
+### ¿Hace falta comprar recetas aparte?
+Algunos incluyen recetas guiadas con suscripción. Muchas recetas sencillas se pueden hacer sin ella, siguiendo las de siempre.

@@ -31,3 +31,17 @@ Una con el cuenco integrado, que se despliega o se llena apretando un botón, y 
 - Para el agua: [qué chaleco salvavidas para perro comprar](/blog/que-chaleco-salvavidas-para-perro-comprar).
 
 [amazon:cuenco plegable silicona perro|Ver cuencos plegables en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cuánta agua llevar en un paseo?
+Depende del tamaño del perro, del calor y de la duración. En verano, más de lo que creas, y ofrécesela a menudo.
+
+### ¿Cómo reconozco un golpe de calor?
+Jadeo muy intenso, mucha baba, debilidad o vómitos. Llévalo a la sombra, dale agua fresca, mójale y acude al veterinario cuanto antes.
+
+### ¿Agua fría o del tiempo?
+Fresca, no helada. Lo importante es que beba poco y a menudo.
+
+### ¿Puedo compartir la botella con mi perro?
+Mejor una para cada uno, o una con cuenco propio para él.

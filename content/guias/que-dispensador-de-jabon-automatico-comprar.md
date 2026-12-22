@@ -26,3 +26,17 @@ Para los de espuma, diluye jabón líquido con agua según indique el fabricante
 Combínalo con un [cubo de basura con sensor](/blog/que-cubo-de-basura-con-sensor-comprar) y casi no tocas nada con las manos sucias.
 
 [amazon:jabon espuma recambio|Ver recambios de jabón en espuma en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Se puede usar cualquier jabón?
+En los de líquido, sí, si no es muy espeso. Los de espuma necesitan jabón diluido o uno específico de espuma.
+
+### ¿Cuánto dura la batería?
+Varias semanas o meses, según el uso. Los recargables por USB evitan cambiar pilas.
+
+### ¿Sirve para gel hidroalcohólico?
+Algunos modelos sí y lo indican. En los que no, el gel puede atascar la bomba.
+
+### ¿Por qué no sale jabón?
+Casi siempre porque se ha atascado con jabón espeso o seco. Pásale agua templada por el depósito y la boquilla.

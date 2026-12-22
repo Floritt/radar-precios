@@ -35,3 +35,17 @@ Uno de muelas, no de cuchillas, con el molido regulable para tu cafetera. Manual
 Una [báscula de cocina](/blog/que-bascula-de-cocina-comprar) para pesar el café y un [espumador](/blog/que-espumador-de-leche-comprar) si te gustan los capuchinos. Y si dudas de cafetera, [Nespresso o cafetera espresso](/comparativas/nespresso-o-cafetera-espresso).
 
 [amazon:molinillo cafe manual muelas|Ver molinillos manuales en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Manual o eléctrico?
+Manual si tomas uno o dos cafés al día: es silencioso y suele dar mejor molido por el mismo precio. Eléctrico si moles para varios o quieres comodidad.
+
+### ¿Se pueden moler especias?
+En uno de muelas para café, mejor no: los aceites y aromas se quedan. Para especias, uno de cuchillas aparte.
+
+### ¿Cada cuánto se limpia?
+Cada pocas semanas, con un cepillo, para quitar restos y aceites del café que dan sabor rancio.
+
+### ¿Por qué moler el café al momento?
+Porque el café molido pierde aroma muy rápido. Molido justo antes, se nota mucho en la taza.

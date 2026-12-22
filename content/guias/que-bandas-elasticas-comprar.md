@@ -38,3 +38,17 @@ Un set con varias resistencias, para empezar suave e ir subiendo. Las de circuit
 - Una [esterilla](/blog/que-esterilla-de-yoga-comprar).
 
 [amazon:bandas elasticas tela gluteos|Ver bandas de tela en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Sirven para ganar fuerza?
+Sí, si subes la resistencia poco a poco, igual que con pesas. Son muy útiles para entrenar en casa o de viaje.
+
+### ¿Cuánto duran las bandas elásticas?
+Desde meses hasta años, según el uso. Revísalas antes de entrenar: si ves grietas o zonas finas, cámbialas, porque pueden romperse.
+
+### ¿Hay bandas sin látex?
+Sí, de tela o de TPE, para quien tiene alergia al látex o prefiere que no se enrollen.
+
+### ¿Cómo se cuidan?
+Lejos del sol y del calor, limpias con un paño húmedo y sin estirarlas más de lo que indique el fabricante.

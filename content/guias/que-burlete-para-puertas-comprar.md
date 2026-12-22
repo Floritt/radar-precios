@@ -38,3 +38,17 @@ Para el hueco de debajo de la puerta, un bajo de puerta de cepillo o de silicona
 - Un [termómetro higrómetro](/blog/que-termometro-higrometro-comprar) para saber la temperatura real de cada habitación.
 
 [amazon:burlete goma adhesivo ventanas|Ver burletes de goma en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Se puede quitar el burlete sin dejar marca?
+Los adhesivos suelen dejar algo de pegamento, que se quita con alcohol o un quitapegatinas. Los bajos de puerta deslizantes no dejan nada.
+
+### ¿Qué burlete va mejor en ventanas correderas?
+Los de cepillo, porque dejan deslizar la hoja. Los de goma se usan más en ventanas y puertas abatibles.
+
+### ¿Puedo tapar todas las rendijas de la casa?
+No las de ventilación. Nunca tapes las rejillas de una cocina o un baño con aparatos de gas: son obligatorias y necesarias para tu seguridad.
+
+### ¿Sirve también contra el ruido?
+Algo, sí: el aire y el ruido entran por las mismas rendijas. No sustituye a una buena ventana, pero se nota.

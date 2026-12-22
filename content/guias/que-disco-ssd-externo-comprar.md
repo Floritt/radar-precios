@@ -32,3 +32,17 @@ Ten al menos una copia de tus fotos fuera del ordenador, y mejor otra en la nube
 Para pasar archivos sueltos, un [pendrive](/blog/que-pendrive-comprar) es más cómodo.
 
 [amazon:disco duro externo 4tb|Ver discos duros externos en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cuánto dura un SSD externo?
+Años con un uso normal. El fabricante indica cuántos datos se pueden escribir en su vida útil, muy por encima de lo que gasta una persona.
+
+### ¿Basta un disco para la copia de seguridad?
+Mejor dos copias, en sitios distintos, por ejemplo un disco en casa y otra copia en la nube. Un solo disco puede fallar o perderse.
+
+### ¿Sirve para Mac y Windows a la vez?
+Sí, formateado en exFAT, que leen y escriben los dos.
+
+### ¿Por qué no llega a la velocidad que promete?
+Porque el puerto o el cable del ordenador es más lento. Para aprovecharlo, hace falta un puerto USB rápido y el cable que trae.

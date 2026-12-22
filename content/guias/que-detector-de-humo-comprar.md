@@ -35,3 +35,17 @@ Uno que cumpla la norma europea EN 14604 y, si puede ser, con batería sellada d
 Un detector de humo no detecta el monóxido de carbono, que no huele ni se ve. Si tienes caldera, estufa o chimenea de combustión, mira [qué detector de monóxido de carbono comprar](/blog/que-detector-de-monoxido-de-carbono-comprar).
 
 [amazon:detector humo interconectado|Ver detectores interconectados en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Es obligatorio tener detector de humo en casa?
+En una vivienda particular, por lo general no, aunque es de lo más útil que puedes poner. Si alquilas a turistas, mira la norma de tu comunidad autónoma.
+
+### ¿Cada cuánto hay que probarlo?
+Una vez al mes, con el botón de prueba. Si lleva pila normal, cámbiala cuando avise o una vez al año.
+
+### ¿Cuánto dura un detector de humo?
+Unos 10 años en la mayoría de modelos. Muchos avisan al llegar al final de su vida, y la fecha suele venir en el propio aparato.
+
+### ¿Por qué pita de vez en cuando?
+Un pitido corto cada poco suele ser batería baja. Si salta sin humo, puede tener polvo o estar demasiado cerca de la cocina o el baño.

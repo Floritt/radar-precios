@@ -33,3 +33,17 @@ Una con tarros de cristal individuales con tapa, temporizador y apagado automát
 Más aparatos para quien cocina en casa en [qué regalar a alguien que le gusta cocinar](/blog/que-regalar-a-alguien-que-le-gusta-cocinar).
 
 [amazon:yogurtera tarros cristal|Ver más yogurteras en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cuántas horas tarda en hacer yogur?
+Entre unas 8 y 12 horas según el modelo y lo espeso que lo quieras. Después, unas horas en la nevera.
+
+### ¿Se puede hacer con leche vegetal?
+Con bebida de soja sale bien. Otras bebidas vegetales necesitan fermentos específicos o espesante.
+
+### ¿Cómo se hace yogur griego?
+Cuela el yogur con un paño o un colador fino unas horas en la nevera, hasta que pierda el suero.
+
+### ¿Cuánto dura el yogur casero?
+Alrededor de una semana en la nevera, bien tapado.

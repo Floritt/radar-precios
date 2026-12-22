@@ -40,3 +40,17 @@ Si tienes alguna lesión, consulta antes con un profesional.
 - Más regalos en [regalos para deportistas](/blog/regalos-para-deportistas).
 
 [amazon:banco ejercicio plegable|Ver bancos de ejercicio en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Qué peso máximo necesito?
+Depende de tu nivel. Para entrenar todo el cuerpo en casa, muchas personas se apañan con mancuernas que llegan a 20 o 25 kg cada una.
+
+### ¿Son seguras las de selector?
+Si el mecanismo encaja bien, sí. No las dejes caer al suelo y comprueba el bloqueo antes de cada serie.
+
+### ¿Se pueden caer los discos de las de rosca?
+Si la rosca se afloja, sí. Revisa el cierre entre series.
+
+### ¿Cuánto espacio ocupan?
+Mucho menos que un juego de mancuernas fijas: suelen ocupar lo de dos mancuernas grandes y su soporte.

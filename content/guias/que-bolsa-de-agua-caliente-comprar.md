@@ -35,3 +35,17 @@ Revísala antes de cada invierno. Si la goma está agrietada, rígida o pierde, 
 Una [manta eléctrica](/blog/que-manta-electrica-comprar) para el sofá y [burletes](/blog/que-burlete-para-puertas-comprar) contra las corrientes.
 
 [amazon:saco semillas microondas|Ver sacos de semillas en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cada cuánto hay que cambiar la bolsa de agua caliente?
+La goma envejece con el tiempo. Cámbiala si ves grietas, si está pegajosa o tras unos años de uso; muchas llevan grabada la fecha de fabricación.
+
+### ¿Se puede llenar con agua hirviendo?
+No. Deja reposar el agua unos minutos después de hervir, llena como mucho dos tercios y saca el aire antes de cerrar.
+
+### ¿Es segura para niños?
+Con cuidado: agua templada, funda puesta y un adulto pendiente. Para bebés, mejor no usarla.
+
+### ¿Cuánto tiempo se calienta la de semillas?
+El que indique el fabricante, en tandas cortas. Si se calienta de más puede quemar o incluso chamuscarse por dentro.

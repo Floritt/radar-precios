@@ -32,3 +32,17 @@ Pisa el centro de la comba con los pies juntos y sube los mangos: deberían lleg
 Sobre una [esterilla](/blog/que-esterilla-de-yoga-comprar) gruesa o un suelo de madera. Evita el hormigón directo. Si vives en un piso, piensa en los vecinos de abajo.
 
 [amazon:comba saltar contador|Ver combas con contador en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cuánto tiempo hay que saltar a la comba?
+Empieza con intervalos cortos, de 30 segundos a un minuto con descanso, y ve sumando. Es un ejercicio intenso.
+
+### ¿En qué suelo se salta?
+Mejor en madera, en una esterilla o en suelo de goma. Evita el hormigón directo, que castiga más las piernas.
+
+### ¿Qué calzado usar?
+Zapatillas deportivas con amortiguación en la parte delantera del pie.
+
+### ¿Combas con peso o rápidas?
+Las de peso trabajan más brazos y hombros. Las de cable fino y rápidas son para dobles saltos y entrenamientos intensos.

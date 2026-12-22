@@ -31,3 +31,17 @@ Una con temporizador para dejarla programada por la noche, varios tamaños y tos
 3. Saca el pan al terminar para que no se humedezca.
 
 [amazon:panificadora|Ver más panificadoras en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Por qué se hunde el pan de la panificadora?
+Suele ser por demasiada agua o levadura. Pesa los ingredientes con báscula y sigue las cantidades de la receta del fabricante.
+
+### ¿Hace pan sin gluten?
+Las que tienen programa sin gluten, sí, con harinas sin gluten y su receta específica.
+
+### ¿Se puede hacer masa de pizza?
+Sí, con el programa de masa. Después la estiras y la horneas en el horno.
+
+### ¿Por qué queda el agujero de la pala?
+Porque la pala se queda dentro al hornear. Algunos modelos avisan para sacarla antes de la cocción.

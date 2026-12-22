@@ -28,3 +28,17 @@ Una de una marca conocida con la clase de velocidad que pida tu aparato: V30 o U
 Mira [qué cámara de coche comprar y si son legales](/blog/son-legales-las-camaras-de-coche).
 
 [amazon:lector tarjetas usb c|Ver lectores de tarjetas en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cómo sé si una microSD es falsa?
+Las falsas dicen tener más capacidad de la real. Hay programas gratuitos que llenan la tarjeta y comprueban que guarda bien. Cómprala en tiendas fiables.
+
+### ¿Qué capacidad admite mi aparato?
+La indica su manual. Si pones una más grande de la que admite, puede no leerla.
+
+### ¿Cuál para una cámara de coche?
+Una de alta resistencia, pensada para grabación continua, que aguanta mejor estar escribiendo sin parar.
+
+### ¿Hay que formatearla?
+Mejor formatearla en el propio aparato donde la vas a usar, la primera vez.

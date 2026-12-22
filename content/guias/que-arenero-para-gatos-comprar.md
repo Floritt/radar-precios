@@ -40,3 +40,17 @@ Ahorran trabajo pero son caros, hacen ruido y no todos los gatos los aceptan. Si
 Más cosas para gatos en [qué rascador para gatos comprar](/blog/que-rascador-para-gatos-comprar) y [regalos para perros y gatos](/blog/regalos-para-perros-y-gatos).
 
 [amazon:alfombrilla arenero gatos|Ver alfombrillas para arenero en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cuántos areneros necesito?
+La recomendación habitual es uno por gato más uno extra, en sitios distintos de la casa.
+
+### ¿Cada cuánto se limpia el arenero?
+Retira los restos a diario. La arena entera se cambia cada cierto tiempo según el tipo, y el arenero se lava con agua y jabón suave.
+
+### ¿Dónde se pone?
+En un sitio tranquilo, lejos de su comida y su agua, y fácil de alcanzar a cualquier hora.
+
+### ¿Y si mi gato deja de usarlo?
+Puede ser por la arena, el sitio o la limpieza, pero también por un problema de salud. Si cambia de golpe, consulta al veterinario.

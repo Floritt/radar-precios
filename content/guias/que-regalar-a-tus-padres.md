@@ -46,3 +46,17 @@ Una pistola de masaje para quien hace deporte o pasa muchas horas sentado.
 - Piensa en lo que ya usan: un regalo que sustituya algo que tienen se usa más que uno nuevo.
 - Si es tecnología, configúralo con ellos y deja apuntado lo básico.
 - Mira [cuándo comprar los regalos para que lleguen a tiempo](/blog/cuando-comprar-regalos-para-que-lleguen-a-tiempo).
+
+## Preguntas frecuentes
+
+### ¿Qué regalar a unos padres que no son muy tecnológicos?
+Algo que funcione desde el primer día: una cafetera de cápsulas, un libro electrónico ya configurado o una manta eléctrica.
+
+### ¿Y algo para compartir con ellos?
+Una experiencia juntos, como una comida, una escapada o un juego de mesa para las reuniones familiares.
+
+### ¿Un regalo para la cocina?
+Una freidora de aire o una olla lenta, que se usan mucho y ahorran tiempo.
+
+### ¿Cómo acierto con la tecnología?
+Déjalo instalado, conectado al wifi y explicado con calma. Un aparato que no saben usar acaba en un cajón.

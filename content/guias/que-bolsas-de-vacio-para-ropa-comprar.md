@@ -31,3 +31,17 @@ Plumón natural y lana durante mucho tiempo: pueden perder volumen. Para esos, b
 Para viajes, también sirven los [cubos organizadores](/blog/que-cubos-organizadores-de-maleta-comprar).
 
 [amazon:fundas edredon tela armario|Ver fundas de tela en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Se estropea la ropa en las bolsas de vacío?
+La ropa normal no. Los edredones y prendas de plumas pierden algo de volumen si pasan mucho tiempo comprimidos, pero lo recuperan al airearlos.
+
+### ¿Pierden el vacío con el tiempo?
+Algunas, poco a poco, sobre todo si la válvula o la cremallera no cierran bien. Basta con volver a aspirar.
+
+### ¿Cuánto espacio se ahorra?
+Bastante, sobre todo con edredones, mantas y ropa de abrigo, que es lo que más abulta.
+
+### ¿Se pueden usar para viajar?
+Sí, hay bolsas de vacío de enrollar que no necesitan aspiradora. Ojo con el peso: la maleta abulta menos, pero pesa lo mismo.

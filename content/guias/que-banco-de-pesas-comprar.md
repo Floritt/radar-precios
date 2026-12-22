@@ -24,3 +24,17 @@ Uno con respaldo regulable en varias inclinaciones, desde declinado hasta casi v
 - [Bandas elásticas](/blog/que-bandas-elasticas-comprar).
 
 [amazon:suelo goma gimnasio|Ver suelos de goma para gimnasio en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Qué peso máximo necesito?
+Suma tu peso y el de las pesas más pesadas que vayas a usar, y deja margen. Ese total tiene que quedar bastante por debajo del máximo del banco.
+
+### ¿Plano o regulable?
+El regulable permite muchos más ejercicios, con inclinado y declinado. El plano es más barato y estable, pero se queda corto pronto.
+
+### ¿Son estables los plegables?
+Los buenos, sí. Fíjate en la base, las patas y el peso máximo, y pruébalo antes de cargarlo mucho.
+
+### ¿Cuánto espacio ocupa?
+Además del banco, necesitas sitio a los lados para mover las mancuernas sin golpear nada.

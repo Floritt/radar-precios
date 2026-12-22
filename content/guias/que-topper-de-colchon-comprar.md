@@ -27,3 +27,17 @@ Uno viscoelástico de unos 5 a 7 cm si tu colchón te resulta demasiado duro, co
 Un [protector de colchón](/blog/que-protector-de-colchon-comprar) encima del topper y una [almohada](/blog/que-almohada-comprar) a tu medida.
 
 [amazon:topper latex colchon|Ver toppers de látex en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Topper o colchón nuevo?
+Si el colchón está hundido o tiene muchos años, un topper no lo arregla. Sirve para cambiar la firmeza de un colchón en buen estado.
+
+### ¿Viscoelástica o látex?
+La viscoelástica se adapta más y da sensación de hundirse; el látex es más elástico y fresco.
+
+### ¿Se puede lavar?
+La funda, sí. El núcleo de espuma no: se airea y se limpia en seco.
+
+### ¿Cuánto dura un topper?
+Unos pocos años, según el uso y el material. Cuando se marca la forma del cuerpo, toca cambiarlo.

@@ -26,3 +26,17 @@ A medio camino entre el router y la zona sin señal, donde todavía llegue bien 
 - **[Sistema mesh](/blog/que-sistema-wifi-mesh-comprar):** para toda la casa.
 
 [amazon:plc wifi|Ver adaptadores PLC en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Un repetidor baja la velocidad?
+Puede bajarla, porque recibe y reenvía la señal por el mismo wifi. Los de doble banda y wifi 6 pierden menos.
+
+### ¿Repetidor o PLC?
+El PLC lleva internet por los cables de la luz y va mejor con paredes gruesas o entre plantas. El repetidor es más sencillo si la señal llega aunque sea débil.
+
+### ¿Se puede usar el mismo nombre de red?
+Muchos permiten copiar el nombre y la contraseña del router, para que el móvil pase de uno a otro.
+
+### ¿Dónde no ponerlo?
+Donde ya no hay señal, detrás de muebles metálicos o junto al microondas.

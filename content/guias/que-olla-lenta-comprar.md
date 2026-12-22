@@ -32,3 +32,17 @@ Son lo contrario: la lenta tarda horas sin vigilancia; la de presión cocina en 
 No la abras a menudo, porque pierde calor. Y sigue las indicaciones de seguridad del fabricante con carnes y legumbres.
 
 [amazon:slow cooker grande|Ver ollas lentas grandes en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cuánto consume una olla lenta?
+Poco por hora, unos cientos de vatios, aunque funcione muchas horas. Gasta menos que tener el horno o el fuego encendidos.
+
+### ¿Se puede dejar encendida sin estar en casa?
+Está pensada para eso: déjala sobre una superficie resistente al calor, lejos de cortinas y con el cable bien colocado.
+
+### ¿Se pueden echar legumbres crudas?
+Remojadas, sí. Las alubias rojas conviene hervirlas unos minutos antes, porque la cocción lenta no siempre elimina sus toxinas naturales.
+
+### ¿Se puede poner carne congelada?
+Mejor no: descongélala antes en la nevera, para que no pase demasiado tiempo a temperaturas poco seguras.

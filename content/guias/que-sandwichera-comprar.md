@@ -29,3 +29,17 @@ Una con placas antiadherentes desmontables, porque se lavan mucho mejor en el fr
 No uses utensilios metálicos y límpiala templada con un paño húmedo.
 
 [amazon:sandwichera grill panini|Ver sandwicheras grill en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cómo se limpia una sandwichera?
+Si las placas son desmontables, en el fregadero o el lavavajillas. Si no, templada, con un paño húmedo y sin estropajos.
+
+### ¿Se puede hacer gofres?
+Solo si tiene placas intercambiables de gofre. Las de sándwich triangular no sirven.
+
+### ¿Vale para pan de barra o pan grueso?
+Con bisagra flotante, sí: la tapa se adapta al grosor sin aplastarlo.
+
+### ¿Por qué se pega el queso?
+Porque sale por los bordes. Pon menos queso cerca del borde y unta el pan por fuera con un poco de mantequilla.

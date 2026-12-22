@@ -32,3 +32,17 @@ Si solo te falla una habitación, mira [qué repetidor wifi comprar](/blog/que-r
 A medio camino entre el router y la zona sin señal, en alto y sin muebles metálicos delante.
 
 [amazon:cable red cat 6|Ver cables de red en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Tengo que cambiar el router de mi compañía?
+No. El mesh se conecta a tu router y se encarga del wifi. A veces conviene apagar el wifi del router para que no haya dos redes.
+
+### ¿Cuántos nodos necesito?
+Dos para un piso grande, tres para una casa de varias plantas. Más nodos de los necesarios no mejoran la velocidad.
+
+### ¿Es mejor conectar los nodos por cable?
+Sí, si puedes: con cable entre nodos, la velocidad se mantiene mucho mejor.
+
+### ¿Wifi 6 o wifi 7?
+Wifi 6 basta para la mayoría de casas. El wifi 7 se nota si tus aparatos son compatibles y tienes fibra muy rápida.

@@ -28,3 +28,17 @@ Mide el contorno de la cabeza por encima de las cejas y las orejas, y compara co
 [Luces](/blog/que-luces-para-bici-comprar) y [candado](/blog/que-candado-para-bici-comprar).
 
 [amazon:casco bici niño|Ver cascos infantiles en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cada cuánto hay que cambiar el casco?
+Siempre después de un golpe fuerte, aunque no se vea nada. Además, muchos fabricantes recomiendan cambiarlo cada pocos años por el envejecimiento de los materiales.
+
+### ¿Es obligatorio en ciudad para adultos?
+No, en vías urbanas es obligatorio para los menores de 16 años. Para todos, en vías interurbanas, con algunas excepciones.
+
+### ¿Qué casco para un niño?
+Uno homologado de su talla, bien ajustado y con colores visibles. Revisa la talla a menudo, porque crece.
+
+### ¿Merece la pena uno con luz?
+Ayuda a que te vean, sobre todo en ciudad, pero no sustituye a las luces de la bici.

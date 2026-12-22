@@ -31,3 +31,17 @@ La fondue es una olla con queso o chocolate fundido para mojar; la raclette fund
 Más planes de cocina en la mesa en [qué plancha eléctrica comprar](/blog/que-plancha-electrica-comprar).
 
 [amazon:fondue electrica|Ver fondues en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cuánto queso se calcula por persona?
+Como plato principal, unos 200 g de queso por persona. Si hay mucha guarnición, algo menos.
+
+### ¿Qué queso se usa si no encuentro de raclette?
+Cualquiera que funda bien y sin soltar mucha grasa: emmental, gouda o un queso semicurado suave.
+
+### ¿Cómo se limpian las sartencitas?
+Con agua templada y jabón, sin estropajo, para no estropear el antiadherente. Retira antes el queso con la espátula de madera.
+
+### ¿Echa humo en la mesa?
+Algo, por la carne y el queso. Ventila un poco el comedor y no subas el termostato al máximo.

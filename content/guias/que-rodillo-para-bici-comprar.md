@@ -29,3 +29,17 @@ Uno de rueda si buscas algo sencillo y barato: se apoya en la rueda trasera y re
 Un ventilador potente, una toalla y una alfombrilla para el sudor. Si no tienes bici, quizá te interese más [una bicicleta estática](/blog/que-bicicleta-estatica-comprar).
 
 [amazon:cubierta rodillo bici|Ver cubiertas para rodillo en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Desgasta la cubierta?
+Los de rueda, sí. Mucha gente usa una cubierta específica para rodillo o una rueda vieja.
+
+### ¿Sirve para apps de entrenamiento?
+Los rodillos inteligentes de transmisión directa se conectan a apps que ajustan la resistencia solas. Los básicos, solo con un sensor aparte.
+
+### ¿Hace ruido?
+Los de transmisión directa son bastante silenciosos. Los de rueda hacen más ruido, sobre todo con cubiertas de montaña.
+
+### ¿Hay que proteger la bici del sudor?
+Sí: el sudor corroe. Usa una toalla o un protector para el cuadro y un ventilador delante.

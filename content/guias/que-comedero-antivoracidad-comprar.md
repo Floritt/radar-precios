@@ -26,3 +26,17 @@ Uno con relieves o laberinto de dificultad adecuada para tu animal, ni tan fáci
 Para dar las raciones a sus horas, mira [qué comedero automático para gatos comprar](/blog/que-comedero-automatico-para-gatos-comprar).
 
 [amazon:alfombra olfato perro|Ver alfombras de olfato en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Por qué mi perro come tan rápido?
+Muchas veces por costumbre o porque compite con otros animales. Si además vomita a menudo o cambia de golpe, consúltalo con el veterinario.
+
+### ¿Sirve para comida húmeda?
+Muchos sí, aunque cuesta más limpiarlos. Mira que vaya al lavavajillas.
+
+### ¿Hay versiones para gatos?
+Sí, más planos y con relieves más bajos, adaptados a su hocico.
+
+### ¿Y si se frustra?
+Empieza con un nivel fácil y sube la dificultad poco a poco. Comer tiene que seguir siendo agradable.

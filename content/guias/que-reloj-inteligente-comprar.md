@@ -25,3 +25,17 @@ Si solo quieres contar pasos y sueño, una pulsera basta. Si entrenas en serio, 
 Para cargarlo junto al móvil, un [cargador 3 en 1](/blog/que-cargador-inalambrico-3-en-1-comprar).
 
 [amazon:correa reloj inteligente|Ver correas en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cuánto dura la batería de un reloj inteligente?
+Desde uno o dos días en los más completos hasta una o varias semanas en otros. Cuanto más usas el GPS y la pantalla siempre encendida, menos dura.
+
+### ¿Se puede nadar con él?
+Si indica resistencia al agua para natación, sí. Mira la ficha: no todos sirven para sumergirse.
+
+### ¿Puede llamar sin el móvil?
+Las versiones con eSIM, sí, pero necesitan una línea asociada en tu operador, que suele cobrarse aparte.
+
+### ¿Sirve para pagar?
+Muchos sí, con pago sin contacto, si tu banco es compatible con su sistema.

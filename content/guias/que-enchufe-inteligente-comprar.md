@@ -37,3 +37,17 @@ Con un altavoz inteligente puedes encender y apagar con la voz:
 [producto:echo-dot]
 
 [amazon:enchufe inteligente matter|Ver enchufes compatibles con Matter en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cuánto consume el propio enchufe inteligente?
+Muy poco, alrededor de un vatio o menos. Lo que ahorras apagando aparatos en espera suele compensar de sobra.
+
+### ¿Funciona sin internet?
+Depende del modelo. Muchos necesitan la nube para la app; los compatibles con Matter o con control local siguen funcionando en casa.
+
+### ¿Puedo enchufar un calefactor o un termo?
+Solo si el enchufe admite su potencia con margen. Si va justo, se calienta: mira los vatios del aparato y los del enchufe.
+
+### ¿Necesito un concentrador o hub?
+Los wifi, no. Los Zigbee o Thread necesitan un concentrador o un altavoz que haga de puente.

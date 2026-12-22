@@ -30,3 +30,17 @@ Los espaguetis de calabacín se hacen en un minuto en la sartén, o se toman cru
 Para láminas finas, una [mandolina](/blog/que-mandolina-de-cocina-comprar).
 
 [amazon:espiralizador mano|Ver espiralizadores de mano en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cómo se cocinan los espaguetis de calabacín?
+Uno o dos minutos en la sartén con un poco de aceite, o crudos en ensalada. Si se cuecen de más, sueltan agua y quedan blandos.
+
+### ¿Se puede usar con patata?
+Sí, aunque cuesta más girar la manivela por la dureza. Las patatas en espiral se pueden freír o hornear.
+
+### ¿Va al lavavajillas?
+Muchos sí, en la bandeja de arriba. Las cuchillas conviene lavarlas con cepillo para no cortarse.
+
+### ¿Es peligroso?
+Las cuchillas cortan mucho. Usa siempre el protector o el empujador, sobre todo con los últimos trozos.

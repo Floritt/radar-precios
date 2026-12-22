@@ -39,3 +39,17 @@ Si su tele no es inteligente, para ver plataformas y YouTube.
 - Si es tecnología, configúralo, apunta en un papel cómo se usa y prueba con ellos.
 
 Más ideas en [qué regalar a tus padres](/blog/que-regalar-a-tus-padres).
+
+## Preguntas frecuentes
+
+### ¿Qué regalo tecnológico es más fácil para los abuelos?
+Un marco de fotos digital o un altavoz inteligente, siempre que se lo dejes configurado. Luego solo tienen que usarlo.
+
+### ¿Un móvil para personas mayores?
+Si les cuesta el móvil normal, uno con teclas grandes, sonido alto y botón de emergencia. Si ya usan uno, mejor configurarles el suyo con letra grande.
+
+### ¿Les servirá un libro electrónico?
+Sí, si les gusta leer: se puede agrandar la letra todo lo que quieran y pesa poco.
+
+### ¿Y algo sin pantallas?
+Un álbum de fotos impreso, una manta suave o una experiencia para compartir con la familia.

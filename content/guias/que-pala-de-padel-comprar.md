@@ -31,3 +31,17 @@ Si puedes, prueba palas de amigos o en tu club antes de comprar. Y cuida la pala
 Para las bolas, [qué pelotas de pádel comprar](/blog/que-pelotas-de-padel-comprar).
 
 [amazon:protector pala padel|Ver protectores de pala en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cuánto pesa una pala de pádel?
+La mayoría, entre unos 340 y 380 gramos. Para empezar o si tienes molestias en el brazo, mejor en la parte baja.
+
+### ¿Cuánto dura una pala?
+Depende de cuánto juegues. Jugando varias veces por semana, muchas pierden respuesta en un año o dos.
+
+### ¿Hace falta protector?
+Es recomendable: protege el marco de los golpes contra el suelo y la pared.
+
+### ¿Una de carbono para empezar?
+Mejor no: las de carbono suelen ser más rígidas y exigentes. Para empezar, una redonda con cara de fibra de vidrio.

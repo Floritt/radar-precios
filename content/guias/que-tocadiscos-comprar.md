@@ -27,3 +27,17 @@ Uno con preamplificador integrado, para conectarlo directamente a unos altavoces
 Los vinilos de segunda mano son una buena forma de empezar: revisa que no tengan rayas profundas.
 
 [amazon:altavoces activos estanteria|Ver altavoces activos en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Necesito un amplificador?
+Si el tocadiscos tiene preamplificador integrado, basta con unos altavoces activos. Si no, necesitas un amplificador con entrada de phono.
+
+### ¿Puede estropear los discos?
+Uno mal ajustado o de brazo muy pesado, sí. Con el contrapeso bien regulado y una aguja en buen estado, no.
+
+### ¿Cada cuánto se cambia la aguja?
+Según la cápsula, tras varios cientos de horas de uso, o antes si notas el sonido sucio o distorsionado.
+
+### ¿Cómo se limpian los discos?
+Con un cepillo antiestático antes de cada escucha. Guárdalos en vertical y en su funda.

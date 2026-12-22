@@ -33,3 +33,17 @@ En un sitio sin corrientes, lejos de radiadores y donde pueda ver a la familia. 
 - Consulta con el veterinario si notas cojera o dolor.
 
 [amazon:cama perro grande lavable|Ver más camas para perro en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Qué perros necesitan una cama ortopédica?
+Sobre todo los mayores, los de razas grandes y los que tienen molestias en las articulaciones. Si tu perro tiene un problema concreto, pregunta al veterinario.
+
+### ¿Qué grosor necesita?
+El suficiente para que, al tumbarse, no toque el suelo. Cuanto más pesa el perro, más grosor.
+
+### ¿Cómo se lava?
+La funda, en la lavadora. La espuma no: se airea y se limpia en seco.
+
+### ¿Da calor la espuma viscoelástica?
+Algo. Hay modelos con espuma transpirable o con gel, mejores para verano o perros calurosos.

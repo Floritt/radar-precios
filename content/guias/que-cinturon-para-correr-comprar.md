@@ -33,3 +33,17 @@ Una [linterna frontal](/blog/que-linterna-frontal-comprar) y ropa con reflectant
 Más ideas en [regalos para deportistas](/blog/regalos-para-deportistas).
 
 [amazon:brazalete running movil|Ver brazaletes para el móvil en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Bota al correr?
+Si está bien ceñido y no lo cargas de más, no. Colócalo en la cadera, no en la cintura.
+
+### ¿Cabe un móvil grande?
+Mira las medidas del bolsillo y compáralas con tu móvil con funda. Los móviles grandes no caben en todos.
+
+### ¿Se puede lavar?
+Sí, la mayoría a mano o en la lavadora en frío, sin la cremallera abierta.
+
+### ¿Sirve para un maratón?
+Sí, mejor uno con sitio para geles, porta dorsal y, si quieres, portabotellas.

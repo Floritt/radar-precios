@@ -30,3 +30,17 @@ La eléctrica programable hace lo mismo sin vigilar el fuego. La tradicional es 
 Para cocinar sin prisa, [qué olla lenta comprar](/blog/que-olla-lenta-comprar).
 
 [amazon:olla programable electrica presion|Ver ollas programables en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cuánto tiempo se ahorra con una olla a presión?
+Mucho: las legumbres que tardan un par de horas en una olla normal se hacen en menos de media hora, y gastas menos energía.
+
+### ¿Cada cuánto se cambia la goma?
+Cuando deje escapar vapor por el borde o se endurezca, normalmente cada uno o dos años según el uso.
+
+### ¿Se puede abrir con presión?
+No. Espera a que baje toda la presión o enfríala bajo el grifo si el fabricante lo permite. Las válvulas no dejan abrirla antes.
+
+### ¿Qué capacidad necesito?
+4 litros para dos personas, 6 para cuatro y 8 o más para familias grandes o si cocinas para congelar.

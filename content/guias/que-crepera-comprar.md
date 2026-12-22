@@ -28,3 +28,17 @@ Una de placa grande, de unos 30 cm, con termostato regulable y buen antiadherent
 Dulces con chocolate o fruta, o saladas con jamón, queso y huevo. Otra opción para las cenas en familia: [qué raclette comprar](/blog/que-raclette-comprar).
 
 [amazon:crepera mini varias placas|Ver creperas de fiesta en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Por qué se rompen las crepes?
+Normalmente porque la masa no ha reposado o la placa no está bastante caliente. Deja reposar la masa y espera a que la placa llegue a temperatura.
+
+### ¿Sirve para tortitas gruesas?
+Sí, con un poco más de masa y fuego algo más bajo para que se hagan por dentro.
+
+### ¿Cómo se limpia la placa?
+Con un paño húmedo cuando esté templada. Nada de estropajos ni utensilios metálicos, que estropean el antiadherente.
+
+### ¿Hace falta engrasarla?
+Un poco de mantequilla en la primera crepe ayuda. Con buen antiadherente, después casi no hace falta.

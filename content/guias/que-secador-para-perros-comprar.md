@@ -29,3 +29,17 @@ Uno con mucho caudal de aire, temperatura y velocidad regulables y varias boquil
 Un [champú para perros](/blog/que-champu-para-perro-comprar) adecuado y un cepillado al terminar.
 
 [amazon:toalla microfibra perros|Ver toallas de microfibra para perros en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Puedo usar mi secador de pelo?
+Sí, en temperatura baja y a distancia, pero tarda mucho más con perros de pelo denso y es fácil calentar demasiado una zona.
+
+### ¿Hace falta secarlo del todo?
+Sí, sobre todo si tiene mucho pelo: la humedad pegada a la piel puede causar problemas de piel.
+
+### ¿Hace mucho ruido?
+Bastante, por el caudal. Empieza en la velocidad más baja y deja que se acostumbre.
+
+### ¿Sirve para gatos?
+Algunos gatos lo toleran a velocidad baja; muchos no. Con ellos, mejor toalla y paciencia.

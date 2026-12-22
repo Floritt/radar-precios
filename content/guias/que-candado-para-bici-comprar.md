@@ -38,3 +38,17 @@ Uno en U de acero templado, del tamaño justo para el cuadro y el punto de ancla
 - Un localizador escondido ayuda a recuperarla, como un [AirTag](/producto/apple-airtag).
 
 [amazon:candado plegable bicicleta|Ver candados plegables en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cómo hay que atar la bici?
+El cuadro y una rueda a un anclaje fijo que no se pueda desmontar, con el candado lo más ajustado posible. La otra rueda, con un cable o un segundo candado.
+
+### ¿Cuánto pesa un buen candado?
+Los de U o cadena gruesa suelen pesar más de un kilo. El peso suele ir con la seguridad.
+
+### ¿Sirve un candado de cable?
+Solo para paradas muy cortas o como complemento. Se corta en segundos.
+
+### ¿Me pide el seguro un candado concreto?
+Algunos seguros de bici exigen candados con un nivel de seguridad certificado. Míralo antes de comprar.

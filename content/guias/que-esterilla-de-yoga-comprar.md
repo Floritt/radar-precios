@@ -36,3 +36,17 @@ Límpiala con un paño húmedo y un poco de jabón neutro, y déjala secar exten
 - Unas [bandas elásticas](/blog/que-bandas-elasticas-comprar) para entrenar fuerza en casa.
 
 [amazon:esterilla yoga caucho natural|Ver esterillas de caucho natural en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cómo se limpia una esterilla de yoga?
+Con un paño húmedo y un poco de jabón suave, y deja que se seque extendida. Evita productos fuertes, que estropean el agarre.
+
+### ¿Por qué resbala?
+Algunas resbalan al principio y mejoran con el uso. Lavarla y secarla bien ayuda; con manos muy sudadas, una toalla de yoga encima.
+
+### ¿Qué grosor si me molestan las rodillas?
+Algo más gruesa, o usa una almohadilla extra para las posturas de rodillas, sin perder estabilidad en el resto.
+
+### ¿Caucho natural o TPE?
+El caucho natural agarra más, pero pesa y huele al principio; no sirve si tienes alergia al látex. El TPE es ligero y más barato.

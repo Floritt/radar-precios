@@ -28,3 +28,17 @@ Una programable para tener el café hecho al levantarte, con jarra termo, porque
 Lo comparamos en [Nespresso o cafetera espresso](/comparativas/nespresso-o-cafetera-espresso).
 
 [amazon:filtros cafe papel|Ver filtros de papel en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cuánto café se pone por taza?
+Como punto de partida, unos 60 g de café por litro de agua, que son unos 8 g por taza de 125 ml. Ajusta a tu gusto.
+
+### ¿Cada cuánto hay que descalcificarla?
+Según la dureza del agua: cada uno o dos meses en zonas de agua dura. Muchas avisan con una luz.
+
+### ¿Filtro de papel o permanente?
+El de papel deja un café más limpio. El permanente da algo más de cuerpo y evita comprar filtros.
+
+### ¿Jarra termo o de cristal?
+La termo mantiene el café caliente sin seguir calentándolo. Con la placa, el café se pasa y amarga si lo dejas mucho rato.

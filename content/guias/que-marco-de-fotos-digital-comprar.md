@@ -24,3 +24,17 @@ Conéctalo al wifi de su casa, invita a la familia en la app y carga unas fotos 
 Más ideas en [qué regalar a los abuelos](/blog/que-regalar-a-los-abuelos).
 
 [amazon:marco fotos digital tarjeta sd|Ver marcos con tarjeta en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Necesita wifi siempre?
+Para recibir fotos nuevas, sí. Sin conexión sigue mostrando las que ya tiene guardadas.
+
+### ¿Hay que pagar suscripción?
+En los buenos, no para lo básico. Algunos cobran por funciones extra o por más espacio en la nube.
+
+### ¿Son privadas las fotos?
+Pasan por los servidores del fabricante para llegar al marco. Elige una marca conocida y revisa quién puede enviar fotos.
+
+### ¿Es fácil para personas mayores?
+Si lo dejas configurado y con fotos antes de regalarlo, solo tienen que enchufarlo. Las fotos llegan solas.

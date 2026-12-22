@@ -34,3 +34,17 @@ Lo comparamos en [qué calefactor comprar](/blog/que-calefactor-comprar).
 - Mide el consumo con un [enchufe inteligente](/blog/que-enchufe-inteligente-comprar) que admita su potencia.
 
 [amazon:emisor termico bajo consumo|Ver emisores térmicos en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cuánto consume un radiador de aceite?
+Su potencia por las horas de uso a tope. Con termostato no funciona siempre al máximo: se apaga y se enciende para mantener la temperatura.
+
+### ¿Qué potencia necesito?
+Como orientación, entre 80 y 100 W por metro cuadrado en una habitación normal, más si la casa está mal aislada.
+
+### ¿Hay que rellenar el aceite?
+No. El aceite va sellado de fábrica y no se cambia nunca.
+
+### ¿Es seguro?
+Si lo usas bien, sí: lejos de cortinas y muebles, sin ropa encima y enchufado directamente a la pared, no a una regleta.

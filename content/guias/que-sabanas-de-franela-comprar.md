@@ -26,3 +26,17 @@ Las primeras veces sueltan algo de pelusa: lávalas solas, del revés y a temper
 - [Bolsa de agua caliente](/blog/que-bolsa-de-agua-caliente-comprar) para los pies.
 
 [amazon:sabanas coralina invierno|Ver sábanas de coralina en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Encogen las sábanas de franela?
+Algo, sobre todo en los primeros lavados. Lávalas a la temperatura de la etiqueta, normalmente 30 o 40 grados.
+
+### ¿Hacen bolitas?
+Las de mezcla con poliéster, más. Las de algodón 100 % suelen aguantar mejor.
+
+### ¿Se pueden meter en la secadora?
+A baja temperatura, muchas sí. El calor alto las encoge y las desgasta antes.
+
+### ¿Valen para todo el año?
+No: dan bastante calor. Son para los meses fríos o casas sin calefacción.

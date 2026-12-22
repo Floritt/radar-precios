@@ -31,3 +31,17 @@ Hay modelos específicos más pequeños, con boquillas para los huecos:
 [producto:aspirador-coche-sin-cable]
 
 [amazon:aspirador mano pelo mascotas|Ver aspiradores de mano para mascotas en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cuánto dura la batería de un aspirador de mano?
+Según el modelo y la potencia, entre unos 10 y 30 minutos. Para repasos rápidos y el coche suele bastar.
+
+### ¿Sirve para el pelo de mascota?
+Sí, mejor con un cepillo motorizado pequeño, que levanta el pelo de la tapicería y las alfombras.
+
+### ¿Con cable o sin cable?
+Sin cable es más cómodo para repasos rápidos. Con cable no se queda sin batería y suele costar menos, útil para el coche si tienes enchufe cerca.
+
+### ¿Cada cuánto se limpia el filtro?
+Cada pocos usos, sacudiéndolo y lavándolo si es lavable. Un filtro sucio hace que aspire mucho menos.

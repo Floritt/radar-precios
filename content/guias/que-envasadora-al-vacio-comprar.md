@@ -33,3 +33,17 @@ Para casa, una de succión externa, que es la doméstica habitual, con un modo p
 Más aparatos útiles en [qué regalar a alguien que le gusta cocinar](/blog/que-regalar-a-alguien-que-le-gusta-cocinar).
 
 [amazon:bolsas gofradas envasar vacio rollo|Ver rollos de bolsas gofradas en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cuánto dura la comida envasada al vacío?
+Bastante más que sin vacío, pero sigue necesitando nevera o congelador. No alarga las fechas de un alimento fresco fuera del frío.
+
+### ¿Se pueden reutilizar las bolsas?
+Si estaban limpias, se pueden cortar y volver a sellar. Las que han tenido carne o pescado crudos, mejor no.
+
+### ¿Sirve para cocinar a baja temperatura?
+Sí, con bolsas aptas para cocinar. Es lo que se usa para la cocina al vacío o sous vide.
+
+### ¿Cómo se envasan sopas o caldos?
+Congélalos primero en un recipiente y envasa el bloque congelado. Si no, la máquina aspira el líquido.

@@ -27,3 +27,17 @@ Para tostadas de pan de pueblo grandes o con aceite, una sandwichera o una planc
 - Limpia la bandeja de migas a menudo.
 
 [amazon:tostadora pan barra larga|Ver tostadoras de ranura larga en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Por qué tuesta de forma desigual?
+Por rebanadas de grosor distinto o ranuras estrechas que no centran el pan. Las de ranuras anchas con guías tuestan más parejo.
+
+### ¿Se puede tostar pan congelado?
+Sí, con la función de descongelar, que alarga el tiempo sin quemarlo por fuera.
+
+### ¿Cómo se limpia?
+Desenchufada y fría: vacía la bandeja de migas a menudo. Nunca metas cubiertos dentro.
+
+### ¿Cuánto gasta?
+Tiene potencia alta pero funciona un par de minutos, así que gasta poco por tostada.

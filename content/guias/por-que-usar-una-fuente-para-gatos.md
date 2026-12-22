@@ -32,3 +32,17 @@ Los gatos descienden de animales del desierto que obtenían gran parte del agua 
 ## Más ideas
 
 Para regalos y accesorios, mira [qué regalar a un perro o a un gato](/blog/regalos-para-perros-y-gatos). Si tienes también perro, [cómo elegir un localizador GPS](/blog/como-elegir-un-localizador-gps-para-perros).
+
+## Preguntas frecuentes
+
+### ¿Cada cuánto se cambia el filtro?
+Según el fabricante, normalmente cada pocas semanas, y antes si tienes varios gatos o el agua es dura.
+
+### ¿Cada cuánto hay que limpiarla?
+Una vez a la semana, desmontándola entera. Cambia el agua cada pocos días aunque no se haya acabado.
+
+### ¿Y si mi gato no bebe de la fuente?
+Deja también un cuenco de agua durante un tiempo y prueba otro sitio, lejos de la comida y el arenero. Algunos tardan días en acostumbrarse.
+
+### ¿Hace ruido?
+Las buenas son muy silenciosas. Si empieza a sonar, suele ser que le falta agua o que la bomba está sucia.

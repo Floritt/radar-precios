@@ -30,3 +30,17 @@ Sin ponerte la goma, presiona las gafas suavemente sobre los ojos: si se quedan 
 Más ideas en [regalos para deportistas](/blog/regalos-para-deportistas).
 
 [amazon:gorro natacion silicona|Ver gorros de silicona en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cómo evito que se empañen?
+No toques el interior de las lentes, acláralas con agua fría y guárdalas secas. Cuando se gaste el antivaho, un spray antivaho ayuda.
+
+### ¿Lentes oscuras o claras?
+Oscuras o espejadas para nadar al aire libre con sol. Claras para piscina cubierta.
+
+### ¿Hay gafas graduadas?
+Sí, con graduaciones de miopía estándar, incluso distinta en cada ojo en algunos modelos.
+
+### ¿Cómo debe quedar la goma?
+Firme pero sin apretar. Si aprietas mucho para que no entre agua, es que no sellan bien en tu cara.

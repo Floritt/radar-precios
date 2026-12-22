@@ -34,3 +34,17 @@ Sí, si tienes muchas ventanas, ventanales, mamparas de ducha o espejos grandes.
 Si buscas otras formas de ahorrar tiempo con la limpieza, mira [robot aspirador o aspiradora sin cable](/blog/robot-aspirador-o-aspiradora-sin-cable) y, para fregar sin agacharte, una fregona con escurrido de pedal.
 
 [producto:vileda-turbo]
+
+## Preguntas frecuentes
+
+### ¿Deja marcas el limpiacristales eléctrico?
+Si el cristal no está bien mojado o la goma está sucia o gastada, puede dejar franjas. Pulveriza bien, solapa las pasadas y limpia la goma de vez en cuando.
+
+### ¿Cuánto dura la batería?
+Suele bastar para varias ventanas o un baño entero. Mira la autonomía en minutos y si el depósito se vacía sin desmontar nada.
+
+### ¿Sirve para las ventanas por fuera?
+Sí, si llegas con seguridad o con un palo extensible compatible. Nunca te asomes ni te subas a una silla junto a una ventana abierta.
+
+### ¿Es mejor que una rasqueta normal?
+Hace lo mismo, pero aspira el agua sucia en lugar de dejarla caer. Se nota sobre todo en mamparas, ventanales y en cristales sobre muebles o suelos de madera.

@@ -28,3 +28,17 @@ El arnés reparte la fuerza por el pecho; el collar la concentra en el cuello. P
 Para el coche, un arnés y un [cinturón para perro](/blog/que-cinturon-de-seguridad-para-perro-comprar).
 
 [amazon:arnes perro pequeño|Ver arneses para perros pequeños en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Se puede dejar el arnés puesto todo el día?
+Mejor quitárselo en casa, para que no le roce ni le apriete. Póntelo solo para salir.
+
+### ¿Qué arnés es mejor si el perro tira?
+Uno con anilla delantera en el pecho: al tirar, le hace girar hacia ti y tira menos.
+
+### ¿Sirve para cachorros?
+Sí, uno regulable. Revisa la talla a menudo, porque crecen deprisa.
+
+### ¿Arnés o collar?
+El arnés reparte la fuerza por el pecho y es mejor para perros que tiran o con problemas respiratorios. El collar sirve para llevar su placa de identificación.

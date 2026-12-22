@@ -32,3 +32,17 @@ Pónselo en casa unos días antes, con premios. Después, en agua tranquila y po
 Lleva agua dulce para que beba: mira [qué botella de agua para perro comprar](/blog/que-botella-de-agua-para-perro-comprar). Y comprueba antes si la playa admite perros.
 
 [amazon:chaleco salvavidas perro|Ver más chalecos para perro en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Todos los perros saben nadar?
+No. A los de hocico chato, como bulldogs, y a los perros muy pesados o mayores les cuesta mantenerse a flote.
+
+### ¿Hace falta en un barco o una tabla de paddle surf?
+Es lo más recomendable: si cae al agua lejos de la orilla, el chaleco le mantiene a flote y el asa te permite subirlo.
+
+### ¿Cómo lo acostumbro?
+Pónselo en casa unos minutos con premios y luego en agua poco profunda.
+
+### ¿Cómo debe quedar?
+Ajustado, con dos dedos de holgura, sin que se le escape por la cabeza al tirar del asa.

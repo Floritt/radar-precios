@@ -29,3 +29,17 @@ Una de tipo belga si te gustan los gofres gruesos y esponjosos, con buen antiadh
 [Qué crepera comprar](/blog/que-crepera-comprar) y [qué sandwichera comprar](/blog/que-sandwichera-comprar).
 
 [amazon:gofrera giratoria|Ver gofreras giratorias en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Por qué se pegan los gofres?
+Por no precalentar bastante o no engrasar las primeras veces. Espera a que se encienda la luz de listo antes de echar la masa.
+
+### ¿Cómo se limpia la gofrera?
+Templada, con un cepillo suave y un paño húmedo. Si las placas son desmontables, se lavan aparte.
+
+### ¿Belga o fina?
+La belga hace gofres gruesos y esponjosos, de merienda. La fina, más crujientes y planos.
+
+### ¿Se pueden congelar los gofres?
+Sí, una vez fríos. Se recalientan en la tostadora o en el horno y quedan crujientes.

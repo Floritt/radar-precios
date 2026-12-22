@@ -223,7 +223,7 @@ function admin_stats(): void
         'days' => $days,
         'totals' => $totals + [
             'clicks' => (int) val('SELECT COUNT(*) FROM clicks WHERE created_at >= ?', [$fromTime]),
-            'fuel' => (int) val("SELECT COALESCE(SUM(views), 0) FROM visits WHERE day >= ? AND kind IN ('fuel', 'fprov', 'fmuni', 'fstat', 'fnear', 'fsearch', 'falert')", [$fromDay]),
+            'fuel' => (int) val("SELECT COALESCE(SUM(views), 0) FROM visits WHERE day >= ? AND kind IN ('fuel', 'fprov', 'fmuni', 'fstat', 'fnear', 'fsearch', 'falert', 'fbrand', 'f24', 'fhist', 'fcalc')", [$fromDay]),
         ],
         'series' => $series,
         'hours' => $hours,

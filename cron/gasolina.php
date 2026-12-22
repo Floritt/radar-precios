@@ -165,6 +165,10 @@ save_setting('fuel_last_run', now());
 save_setting('fuel_last_result', $result);
 echo "Día $day: $result\n";
 
+// Los cálculos de municipios y marcas se rehacen ahora y no en la primera visita.
+fuel_muni_index();
+fuel_brands();
+
 // Si el servicio estuvo caído algún día, se rellena con el histórico del Ministerio (como mucho 3 días por pasada).
 foreach (array_slice(fuel_missing_days(10), 0, 3) as $missing) {
     [$ok, $msg] = fuel_hist_import_day($missing);

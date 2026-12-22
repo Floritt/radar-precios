@@ -5,6 +5,7 @@ require __DIR__ . '/app/bootstrap.php';
 require APP . '/controllers/public.php';
 require APP . '/controllers/admin.php';
 require APP . '/controllers/fuel.php';
+require APP . '/controllers/fuel-more.php';
 
 // Un solo dominio: cualquier otro nombre que apunte a la web (alias, www, subdominio antiguo) redirige al de base_url.
 $canonicalHost = strtolower((string) parse_url((string) config('base_url'), PHP_URL_HOST));
@@ -52,6 +53,13 @@ $routes = [
     ['GET|POST', '#^/gasolina/mis-avisos/([a-f0-9]{32})$#', 'fuel_manage'],
     ['GET', '#^/gasolina/avisos/confirmar/([a-f0-9]{32})$#', 'fuel_zone_alert_confirm'],
     ['GET|POST', '#^/gasolina/avisos/baja/([a-f0-9]{32})$#', 'fuel_zone_alert_unsubscribe'],
+    ['GET', '#^/gasolina/marcas$#', 'fuel_brands_page'],
+    ['GET', '#^/gasolina/marca/([a-z0-9\-]+)$#', 'fuel_brand_page'],
+    ['GET', '#^/gasolina/historico$#', 'fuel_history_page'],
+    ['GET', '#^/gasolina/historico/(20\d\d-\d\d)$#', 'fuel_history_month_page'],
+    ['GET', '#^/gasolina/calculadora$#', 'fuel_calc_page'],
+    ['GET', '#^/gasolina/24-horas$#', 'fuel_24h_index_page'],
+    ['GET', '#^/gasolina/([a-z0-9\-]+)/24-horas$#', 'fuel_24h_page'],
     ['GET', '#^/gasolina/gasolinera/(\d+)(?:-[a-z0-9\-]*)?$#', 'fuel_station'],
     ['GET', '#^/gasolina/([a-z0-9\-]+)$#', 'fuel_province'],
     ['GET', '#^/gasolina/([a-z0-9\-]+)/([a-z0-9\-]+)$#', 'fuel_muni'],

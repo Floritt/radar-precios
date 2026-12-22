@@ -59,6 +59,7 @@
     </table></div>
   </section>
 
+  <?php partial('fuel-explore'); ?>
   <?php partial('car-strip'); ?>
 
   <section class="block fuel-faq">

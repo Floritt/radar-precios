@@ -345,6 +345,24 @@ function page_sitemap(): void
         foreach (rows('SELECT id, province_id, slug FROM fuel_munis WHERE stations > 0 ORDER BY province_id, slug') as $m) {
             $urls[] = [fuel_muni_path($m), $today];
         }
+        foreach (['gasolina/marcas', 'gasolina/24-horas', 'gasolina/historico', 'gasolina/calculadora'] as $p) {
+            $urls[] = [$p, $today];
+        }
+        foreach (fuel_brands() as $b) {
+            if (fuel_brand_has_page($b)) {
+                $urls[] = ['gasolina/marca/' . $b['slug'], $today];
+            }
+        }
+        foreach (rows('SELECT DISTINCT s.province_id FROM fuel_stations s WHERE s.active = 1 AND ' . fuel_24h_sql()) as $r) {
+            $urls[] = ['gasolina/' . fuel_province_slug((int) $r['province_id']) . '/24-horas', $today];
+        }
+        $lastMonth = substr(fuel_last_day(), 0, 7);
+        foreach (array_keys(fuel_history_months()) as $ym) {
+            $urls[] = ['gasolina/historico/' . $ym, $ym === $lastMonth ? $today : date('Y-m-t', strtotime($ym . '-01'))];
+        }
+        foreach (rows('SELECT s.id, s.name, m.name AS muni_name FROM fuel_stations s LEFT JOIN fuel_munis m ON m.id = s.muni_id WHERE s.active = 1 ORDER BY s.id') as $st) {
+            $urls[] = [fuel_station_path($st), $today];
+        }
     }
     echo '<?xml version="1.0" encoding="UTF-8"?>' . "\n" . '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' . "\n";
     foreach ($urls as [$path, $mod]) {

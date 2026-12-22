@@ -162,6 +162,8 @@ $spark = function (array $series, string $key, int $w, int $h, float $lo, float 
     <?php partial('fuel-cheapest', ['split' => $fuel['cheapest'], 'fuel' => $k, 'base' => url(''), 'hid' => 'h-cheap']); ?>
   </div>
 </section>
+
+<div class="wrap"><?php partial('fuel-explore'); ?></div>
 <?php endif; ?>
 
 <?php if ($car && ($v16 || $carProducts)): ?>

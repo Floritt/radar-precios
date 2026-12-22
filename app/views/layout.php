@@ -146,5 +146,6 @@ if ($counts['reviews']) { $footLinks[] = ['resenas', 'Reseñas']; }
 <script src="<?= e(asset('vendor/chart.umd.min.js')) ?>" defer></script>
 <script src="<?= e(asset('js/fuel-chart.js')) ?>" defer></script>
 <?php endif; ?>
+<?php if (str_contains($content, 'id="calc"')): ?><script src="<?= e(asset('js/fuel-calc.js')) ?>" defer></script><?php endif; ?>
 </body>
 </html>

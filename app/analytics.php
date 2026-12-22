@@ -20,6 +20,10 @@ const VISIT_KINDS = [
     'fnear' => 'Gasolina: cerca de mí',
     'fsearch' => 'Gasolina: búsquedas',
     'falert' => 'Gasolina: avisos',
+    'fbrand' => 'Gasolina: marcas',
+    'f24' => 'Gasolina: 24 horas',
+    'fhist' => 'Gasolina: histórico',
+    'fcalc' => 'Gasolina: calculadora',
 ];
 
 /** Suma 1 a un contador (tabla con clave compuesta), sin carreras si dos visitas llegan a la vez. */

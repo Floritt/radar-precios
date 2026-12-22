@@ -90,7 +90,7 @@ small, .muted { color: var(--gris); }
 .brand:hover { text-decoration: none; }
 .brand__mark { width: 30px; height: 30px; }
 .top__nav { display: flex; gap: 2px; }
-.top__nav a { color: #fff; font-weight: 600; font-size: 15px; padding: 8px 12px; border-radius: 8px; }
+.top__nav a { color: #fff; font-weight: 600; font-size: 15px; padding: 8px 12px; border-radius: 8px; white-space: nowrap; }
 .top__nav a:hover { background: rgba(255, 255, 255, 0.14); text-decoration: none; }
 .top__nav a[aria-current] { background: rgba(255, 255, 255, 0.18); }
 .top__search { display: flex; align-items: center; width: 270px; background: rgba(255, 255, 255, 0.16); border-radius: 10px; margin-left: 8px; }
@@ -113,6 +113,11 @@ small, .muted { color: var(--gris); }
 .cat-bar a:hover { text-decoration: none; color: var(--azul); }
 .cat-bar a[aria-current] { border-bottom-color: var(--azul); color: var(--azul); font-weight: 700; }
 
+/* Entre tablet y escritorio pequeño no caben el menú, el buscador y el botón: el buscador se esconde (sigue en el menú móvil, la portada y /buscar). */
+@media (max-width: 1180px) and (min-width: 921px) {
+  .top__search { display: none; }
+  .top__nav a { padding: 8px 10px; }
+}
 @media (max-width: 920px) {
   .top__bar { height: 60px; }
   .top__nav, .top__search, .top__cta { display: none; }
@@ -831,3 +836,105 @@ small, .muted { color: var(--gris); }
 .fw__tag { display: inline-block; margin-left: 6px; padding: 1px 8px; border-radius: 999px; background: var(--amarillo); color: var(--tinta); font-size: 12px; font-weight: 700; }
 .fw__note { margin: 10px 0 0; font-size: 13.5px; color: var(--gris); }
 .prose .fw table { margin: 0; }
+
+/* ---------- Páginas de datos de gasolina: resumen, rankings, meses, marcas, 24 horas ---------- */
+.fuel-prov em { font-style: normal; font-size: 13px; white-space: nowrap; margin-left: 4px; }
+.fuel-prov td.is-down, .fuel-prov td.is-up { font-weight: 600; }
+.fuel-sum tbody tr.is-current td { background: var(--azul-suave); }
+.fuel-sum tbody tr.is-current td:first-child { border-radius: 10px 0 0 10px; }
+.fuel-sum tbody tr.is-current td:last-child { border-radius: 0 10px 10px 0; }
+.fuel-sum strong { font-family: var(--display); font-size: 18px; }
+.fuel-week tr.is-best td:first-child { color: var(--azul); font-weight: 700; }
+.fuel-duo { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 40px; }
+.fuel-duo h3 { margin: 0 0 8px; }
+.fuel-rank { margin: 0; padding: 0; list-style: none; counter-reset: rk; }
+.fuel-rank li { counter-increment: rk; display: flex; gap: 10px; align-items: baseline; padding: 8px 0; border-bottom: 1px solid var(--linea); }
+.fuel-rank li::before { content: counter(rk); min-width: 1.6em; font-family: var(--display); font-weight: 800; color: var(--gris); }
+.fuel-rank li a { flex: 1; min-width: 0; font-weight: 600; }
+.fuel-rank li span { font-family: var(--display); font-weight: 800; font-variant-numeric: tabular-nums; color: var(--verde); }
+.fuel-rank--dear li span { color: var(--rojo); }
+.fuel-24 { list-style: none; margin: 0; padding: 0; }
+.fuel-24 li { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "name price" "addr price"; gap: 0 14px; padding: 10px 0; border-bottom: 1px solid var(--linea); }
+.fuel-24 a { grid-area: name; font-weight: 700; }
+.fuel-24 span { grid-area: addr; color: var(--gris); font-size: 14px; }
+.fuel-24 strong { grid-area: price; align-self: center; font-family: var(--display); font-size: 18px; font-variant-numeric: tabular-nums; }
+.fuel-more { display: flex; align-items: center; gap: 8px; font-weight: 700; margin: -14px 0 40px; }
+.fuel-more .icon { width: 20px; height: 20px; color: var(--azul); }
+.fuel-reads ul { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 36px; }
+.fuel-reads li { padding: 9px 0; border-bottom: 1px solid var(--linea); }
+.fuel-reads a { font-weight: 600; }
+.fuel-faq h3 + p { margin-bottom: 4px; }
+@media (max-width: 720px) {
+  .fuel-duo, .fuel-reads ul { grid-template-columns: 1fr; }
+  .fuel-prov { font-size: 15px; }
+  .fuel-prov th, .fuel-prov td { padding: 9px 8px; }
+  .fuel-prov em { display: block; margin: 0; }
+}
+.fuel-sub { font-size: 20px; margin: 30px 0 12px; }
+.fuel-badge { display: inline-flex; align-items: center; gap: 6px; font-weight: 700; color: var(--verde); }
+.fuel-badge .icon { width: 18px; height: 18px; }
+.fuel-near td:first-child { min-width: 180px; }
+.fuel-near__addr { display: block; font-size: 13px; color: var(--gris); }
+.fuel-links { list-style: none; margin: 0 0 40px; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 24px; }
+.fuel-links a { font-weight: 700; }
+/* ---------- Calculadora ---------- */
+.calc { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 24px; align-items: start; margin-bottom: 44px; }
+.calc__fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 20px; }
+.calc__f label { display: block; font-size: 14px; font-weight: 700; margin-bottom: 6px; }
+.calc__f .field { width: 100%; }
+.calc__unit { display: flex; align-items: center; gap: 8px; }
+.calc__unit .field { flex: 1; min-width: 0; }
+.calc__unit span { color: var(--gris); font-size: 14px; white-space: nowrap; }
+.calc__f .calc__check { display: inline-flex; align-items: center; gap: 8px; margin-top: 8px; font-weight: 600; cursor: pointer; }
+.calc__check input { width: 18px; height: 18px; accent-color: var(--azul); }
+.calc__hint { margin: 6px 0 0; font-size: 13px; color: var(--gris); line-height: 1.4; }
+.calc__out { position: sticky; top: 16px; background: var(--noche); color: #fff; border-radius: 18px; padding: 22px 24px; }
+.calc__total { margin: 0 0 14px; }
+.calc__total span { display: block; font-size: 14px; color: rgba(255, 255, 255, 0.75); }
+.calc__total strong { display: block; font-family: var(--display); font-size: 46px; line-height: 1.05; font-weight: 800; color: var(--amarillo); font-variant-numeric: tabular-nums; }
+.calc__more { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin: 0; padding: 14px 0 0; border-top: 1px solid rgba(255, 255, 255, 0.15); }
+.calc__more dt { font-size: 13px; color: rgba(255, 255, 255, 0.7); }
+.calc__more dd { margin: 2px 0 0; font-family: var(--display); font-weight: 800; font-size: 19px; font-variant-numeric: tabular-nums; }
+.calc__note { margin: 14px 0 0; font-size: 13px; color: rgba(255, 255, 255, 0.7); }
+.calc-tank__row { display: grid; grid-template-columns: auto 180px minmax(0, 1fr); gap: 10px 16px; align-items: center; background: var(--niebla); border-radius: 14px; padding: 16px 20px; }
+.calc-tank__row label { font-weight: 700; }
+.calc-tank__out { margin: 0; }
+.calc-tank__out strong { font-family: var(--display); font-size: 22px; }
+.prose-block p { max-width: 72ch; }
+.fuel-pager { display: flex; justify-content: space-between; gap: 12px; margin: -6px 0 30px; font-weight: 700; }
+.fw__tag--hi { background: var(--rojo-suave); color: var(--rojo); }
+.fuel-days td:first-child { white-space: nowrap; }
+.fuel-brands td.is-sorted { font-weight: 800; }
+@media (max-width: 860px) {
+  .calc { grid-template-columns: 1fr; }
+  .calc__out { position: static; }
+  .calc-tank__row { grid-template-columns: 1fr; }
+}
+@media (max-width: 520px) { .calc__fields { grid-template-columns: 1fr; } .calc__total strong { font-size: 40px; } }
+.fuel-prov td.r { white-space: nowrap; }
+@media (max-width: 720px) {
+  .hide-sm { display: none; }
+  .fuel-sum thead { display: none; }
+  .fuel-sum, .fuel-sum tbody { display: block; }
+  .fuel-sum tr { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px 14px; padding: 12px 10px; border-bottom: 1px solid var(--linea); }
+  .fuel-sum td { display: block; border: 0; padding: 0; text-align: left !important; white-space: normal; }
+  .fuel-sum td:first-child { grid-column: 1 / -1; font-weight: 700; font-size: 17px; }
+  .fuel-sum td[data-label]::before { content: attr(data-label); display: block; color: var(--gris); font-size: 12.5px; font-weight: 500; }
+  .fuel-sum tbody tr.is-current { background: var(--azul-suave); border-radius: 12px; }
+  .fuel-sum tbody tr.is-current td { background: none; }
+  .fuel-sum strong { font-size: 20px; }
+}
+@media (max-width: 720px) { .fuel-near td:first-child { min-width: 0; white-space: normal; } }
+.fuel-explore { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 0 0 44px; }
+.fuel-explore a { display: grid; grid-template-columns: auto minmax(0, 1fr); grid-template-areas: "icon title" "icon text"; gap: 2px 12px; padding: 16px 18px; border: 1.5px solid var(--linea); border-radius: 14px; color: var(--tinta); text-decoration: none; }
+.fuel-explore a:hover { border-color: var(--azul); }
+.fuel-explore .icon { grid-area: icon; width: 28px; height: 28px; color: var(--azul); margin-top: 2px; }
+.fuel-explore strong { grid-area: title; font-family: var(--display); font-size: 17px; }
+.fuel-explore span { grid-area: text; font-size: 14px; color: var(--gris); line-height: 1.4; }
+.fuel-24prov { list-style: none; margin: 0; padding: 0; columns: 3 260px; column-gap: 28px; }
+.fuel-24prov li { break-inside: avoid; display: flex; gap: 8px; align-items: baseline; padding: 7px 0; border-bottom: 1px solid var(--linea); }
+.fuel-24prov a { flex: 1; font-weight: 600; }
+.fuel-24prov span { color: var(--gris); font-size: 14px; }
+.fuel-24prov strong { font-size: 14px; font-variant-numeric: tabular-nums; }
+@media (max-width: 980px) { .fuel-explore { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .fuel-explore { grid-template-columns: 1fr; } }

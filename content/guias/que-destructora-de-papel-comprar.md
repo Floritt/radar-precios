@@ -28,3 +28,17 @@ Van del P-1 al P-7 según el tamaño de las partículas. Para casa y autónomos,
 - Revisa qué documentos debes guardar antes de destruirlos.
 
 [amazon:laminas aceite destructora|Ver láminas lubricantes en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Qué documentos conviene destruir?
+Los que tengan datos personales o bancarios: extractos, nóminas, facturas, recetas, cartas con tu dirección y cualquier papel con números de cuenta.
+
+### ¿Dónde se tira el papel triturado?
+En el contenedor azul, mejor dentro de una bolsa de papel para que no se disperse.
+
+### ¿Hay que engrasarla?
+Muchas lo agradecen: con hojas lubricantes o aceite específico cada cierto tiempo cortan mejor y se atascan menos.
+
+### ¿Destruye tarjetas y CD?
+Solo las que lo indican, normalmente con una ranura aparte.

@@ -26,3 +26,17 @@ Una de tela de paracaídas, ligera y resistente, con cintas anchas que no dañen
 Respeta las normas de cada espacio natural: en algunos no se permite colgar hamacas.
 
 [amazon:toldo hamaca|Ver toldos para hamaca en Amazon]
+
+## Preguntas frecuentes
+
+### ¿A qué altura se cuelga?
+Las cintas, a la altura de la cabeza más o menos, y con algo de curva. Sentada, la hamaca debe quedar a la altura de una silla.
+
+### ¿Se puede dormir toda la noche?
+Sí, tumbándote en diagonal para quedar más plano. Si hace fresco, pon un aislante debajo: el aire frío enfría mucho por abajo.
+
+### ¿Cuánto peso aguanta?
+Lo que indique el fabricante. Revisa también que los mosquetones y las cintas aguanten lo mismo.
+
+### ¿Dónde no se debe colgar?
+En árboles muertos o con ramas secas encima, ni en árboles finos que se doblen.

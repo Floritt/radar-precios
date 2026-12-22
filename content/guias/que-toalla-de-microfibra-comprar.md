@@ -25,3 +25,17 @@ Una de microfibra suave, mejor de las de tacto tipo ante, del tamaño que vas a 
 Para la playa, [qué sombrilla de playa comprar](/blog/que-sombrilla-de-playa-comprar). Para viajar ligero, [qué cubos organizadores de maleta comprar](/blog/que-cubos-organizadores-de-maleta-comprar).
 
 [amazon:toalla playa grande microfibra|Ver toallas de playa en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Seca igual que una de algodón?
+Seca bien y, sobre todo, se seca ella misma mucho más rápido. Es menos esponjosa al tacto.
+
+### ¿Se le pega la arena?
+Mucho menos que a una de rizo, y se sacude fácil.
+
+### ¿Cómo se lava?
+En la lavadora, sin suavizante, que tapa las fibras y le quita absorción.
+
+### ¿Por qué huele a humedad?
+Por guardarla húmeda. Déjala secar extendida antes de meterla en su funda.

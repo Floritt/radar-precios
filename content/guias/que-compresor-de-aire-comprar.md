@@ -26,3 +26,17 @@ Si solo quieres inflar ruedas, un [compresor portátil](/producto/compresor-aire
 Purga el agua del calderín después de usarlo.
 
 [amazon:kit pistola soplado compresor|Ver accesorios de compresor en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Con aceite o sin aceite?
+Sin aceite necesita menos mantenimiento y vale para casa. Con aceite suele ser más silencioso y duradero para uso frecuente.
+
+### ¿Cuántos litros para pintar con pistola?
+Más que para inflar: para pintar o usar herramientas neumáticas conviene un calderín grande y buen caudal, según la herramienta.
+
+### ¿Hay que purgarlo?
+Sí, después de usarlo: dentro del calderín se acumula agua que lo oxida.
+
+### ¿Hace mucho ruido?
+Los normales, bastante. Hay modelos silenciosos, más caros, para usar en casa sin molestar.

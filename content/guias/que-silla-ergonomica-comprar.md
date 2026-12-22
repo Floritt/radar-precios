@@ -28,3 +28,17 @@ Una con soporte lumbar regulable, asiento ajustable en altura y en profundidad, 
 [Reposapiés](/blog/que-reposapies-para-oficina-comprar) si no llegas al suelo, y la pantalla a la altura de los ojos con un [brazo de monitor](/blog/que-brazo-para-monitor-comprar). Si tienes dolor persistente, consulta con un profesional.
 
 [amazon:alfombrilla silla oficina suelo|Ver protectores de suelo para silla en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cuánto debe durar una silla ergonómica?
+Una buena, muchos años. Fíjate en la garantía del mecanismo y del pistón, que es lo primero que falla.
+
+### ¿Malla o tapizado?
+La malla transpira más en verano. El tapizado con espuma es más mullido y abriga más.
+
+### ¿Necesito reposacabezas?
+No es imprescindible. Sirve si te reclinas a menudo para leer o hablar por teléfono.
+
+### ¿Cómo sé si está bien ajustada?
+Pies apoyados, rodillas en ángulo recto, la espalda apoyada en el respaldo y los codos a la altura de la mesa con los hombros relajados.

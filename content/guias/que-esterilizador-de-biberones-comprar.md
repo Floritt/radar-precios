@@ -33,3 +33,17 @@ Uno eléctrico de vapor, con capacidad para varios biberones a la vez y función
 Para calentar, [qué calientabiberones comprar](/blog/que-calientabiberones-comprar).
 
 [amazon:cepillo biberones|Ver cepillos para biberones en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Hasta cuándo hay que esterilizar los biberones?
+Pregunta a tu pediatra. Muchos recomiendan hacerlo en los primeros meses; después suele bastar con un buen lavado.
+
+### ¿Microondas o eléctrico?
+El de microondas es barato y rápido, pero no seca. El eléctrico de vapor, con secado, es más cómodo si esterilizas a diario.
+
+### ¿Sirve para chupetes y tetinas?
+Sí, si el fabricante de los chupetes indica que se pueden esterilizar al vapor.
+
+### ¿Hay que quitarle la cal?
+Sí, cada cierto tiempo, sobre todo con agua dura. Con vinagre o el producto que recomiende el fabricante.

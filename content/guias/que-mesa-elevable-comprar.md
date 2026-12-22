@@ -31,3 +31,17 @@ Una de doble motor, que es más estable y aguanta más peso, con un rango de alt
 - Para caminar mientras trabajas, una [cinta bajo mesa](/blog/que-cinta-de-correr-comprar).
 
 [amazon:alfombrilla antifatiga|Ver alfombrillas antifatiga en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cuánto tiempo hay que estar de pie?
+Lo que se recomienda es alternar: cambiar de postura cada cierto rato y moverse, más que pasar muchas horas seguidas de pie.
+
+### ¿Hace ruido al subir y bajar?
+Un zumbido suave. Los de doble motor suelen ser más silenciosos y suben más parejo.
+
+### ¿Tiembla arriba?
+Las de doble motor y patas robustas, poco. Si escribes fuerte o tienes monitores grandes, fíjate en la estabilidad en su posición más alta.
+
+### ¿Es difícil de montar?
+Suele llevar un rato y conviene hacerlo entre dos, por el peso del tablero.

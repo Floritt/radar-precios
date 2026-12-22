@@ -31,3 +31,17 @@ Un puesto de trabajo bien montado: [soporte para portátil](/blog/que-soporte-pa
 [producto:theragun]
 
 [amazon:almohadilla termica electrica|Ver almohadillas térmicas en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cuánto tiempo se puede usar?
+Sesiones cortas, de unos 15 minutos. Por eso conviene que tenga apagado automático.
+
+### ¿Lo puede usar cualquiera?
+Los fabricantes desaconsejan su uso en algunos casos, como el embarazo, con marcapasos o con lesiones. Si tienes dudas, consulta antes a tu médico.
+
+### ¿Hace falta el calor?
+Es opcional. Muchas personas lo prefieren con calor; si te molesta, apágalo.
+
+### ¿Se puede usar en el coche?
+Algunos traen adaptador para el coche, siempre como pasajero, nunca conduciendo.

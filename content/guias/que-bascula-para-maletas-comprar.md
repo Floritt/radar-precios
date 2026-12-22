@@ -35,3 +35,17 @@ Cada aerolínea y cada tarifa tiene los suyos para el equipaje facturado y para 
 - Si dudas de maleta, [cómo elegir una maleta de cabina](/blog/como-elegir-una-maleta-de-cabina).
 
 [amazon:bascula maletas|Ver más básculas de equipaje en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Es precisa una báscula para maletas?
+Las buenas, bastante, con un margen pequeño. Puedes comprobarla con algo de peso conocido, como un paquete de botellas de agua.
+
+### ¿Cuánto puede pesar la maleta facturada?
+Depende de la aerolínea y la tarifa; una cifra muy habitual es 23 kg. Mira tu billete.
+
+### ¿Y si no tengo báscula?
+Pésate en la báscula del baño con la maleta en brazos y sin ella, y resta. Es menos preciso, pero da una idea.
+
+### ¿Sirve para la maleta de cabina?
+Sí, y conviene: en muchas aerolíneas el límite de peso de cabina es bajo y se controla en la puerta.

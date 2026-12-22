@@ -39,3 +39,17 @@ No apuntes nunca el láser a los ojos de personas ni animales.
 ## Para el resto de herramientas
 
 Mira [qué herramientas necesitas en casa](/blog/herramientas-basicas-para-casa) y [taladro atornillador o percutor](/blog/taladro-atornillador-o-percutor).
+
+## Preguntas frecuentes
+
+### ¿Es preciso un medidor láser?
+Los de buena calidad, de uno o dos milímetros arriba o abajo, más que suficiente para casa. Apoya bien la base para que la medida sea buena.
+
+### ¿Funciona al aire libre?
+Con sol fuerte cuesta ver el punto y el alcance baja. Algunos tienen visor o cámara para exteriores.
+
+### ¿Mide a través de un cristal?
+No es fiable: el láser puede reflejarse en el cristal y darte una medida equivocada.
+
+### ¿Es peligroso para la vista?
+Los domésticos tienen poca potencia, pero nunca hay que apuntar a los ojos de nadie ni de animales.

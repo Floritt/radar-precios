@@ -30,3 +30,17 @@ Un localizador dentro, como un AirTag, te dice dónde está:
 [producto:apple-airtag]
 
 [amazon:candado TSA cable|Ver candados TSA de cable en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Hace falta un candado TSA para viajar por Europa?
+No es obligatorio. Es para vuelos a o desde Estados Unidos, donde la seguridad puede abrir las maletas.
+
+### ¿Qué pasa si no es TSA y viajo a Estados Unidos?
+Si tienen que revisar la maleta, pueden romper el candado para abrirla.
+
+### ¿Cómo se cambia la combinación?
+Cada modelo tiene su sistema, normalmente con un botón o una ranura con el candado abierto. Sigue las instrucciones y apunta la nueva combinación.
+
+### ¿Evita los robos?
+Disuade y evita que la maleta se abra sola, pero no impide que alguien decidido la abra.

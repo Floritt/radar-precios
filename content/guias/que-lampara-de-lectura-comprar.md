@@ -26,3 +26,17 @@ Los Kindle con luz no necesitan lámpara y no molestan. El Paperwhite tiene adem
 Más ideas en [qué regalar a alguien que le gusta leer](/blog/que-regalar-a-alguien-que-le-gusta-leer).
 
 [amazon:lampara cuello lectura|Ver lámparas de cuello en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Hace falta con un Kindle?
+Si tu Kindle tiene luz integrada, no. Para libros en papel o un Kindle básico sin luz, sí.
+
+### ¿Marca las páginas la pinza?
+Las de pinza con goma no deberían. Engánchala en la tapa, no en las páginas.
+
+### ¿Luz cálida o fría para leer de noche?
+Cálida: molesta menos a quien duerme al lado y es más agradable antes de dormir.
+
+### ¿Cuánto dura la batería?
+Varias horas o noches, según la intensidad. Recargable por USB, como el móvil.

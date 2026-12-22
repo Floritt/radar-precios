@@ -37,3 +37,17 @@ Depende del uso: de estaca para marcar caminos y parterres, apliques con sensor 
 También hay guirnaldas solares para el balcón: lo comparamos en [luces de Navidad a pilas, enchufe, USB o solares](/comparativas/luces-de-navidad-pilas-enchufe-usb-o-solares-comparativa).
 
 [amazon:guirnalda solar exterior|Ver guirnaldas solares en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Funcionan en invierno?
+Sí, pero con menos horas de sol cargan menos y se apagan antes por la noche.
+
+### ¿Cuánto duran las pilas recargables?
+Unos uno o dos años. Cuando duran poco por la noche, cambiar las pilas suele bastar.
+
+### ¿Dónde se ponen?
+Donde les dé el sol varias horas al día, sin sombra de árboles o tejados sobre el panel.
+
+### ¿Aguantan la lluvia?
+Las de exterior, sí. Mira su protección contra el agua si van en una zona muy expuesta.

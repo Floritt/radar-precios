@@ -37,3 +37,17 @@ Una batería de 27.000 mAh ronda los 100 Wh, así que por encima de esa cifra co
 ## Más cosas para el equipaje de mano
 
 Lo que conviene llevar y lo que no en [qué accesorios llevar en el equipaje de mano](/blog/que-llevar-en-el-equipaje-de-mano). Y si viajas fuera de Europa, un [adaptador universal](/producto/skross-adaptador-universal) para cargarla.
+
+## Preguntas frecuentes
+
+### ¿Cuántas baterías externas puedo llevar?
+Las de hasta 100 Wh, normalmente varias para uso personal, aunque algunas aerolíneas ponen un número máximo. Las de 100 a 160 Wh, como mucho dos y con permiso.
+
+### ¿Puedo usarla durante el vuelo?
+Depende de la aerolínea: algunas ya no permiten usarlas ni cargarlas a bordo, solo llevarlas. Revisa sus normas antes de volar.
+
+### ¿Qué pasa si la meto en la maleta facturada?
+No está permitido: la retirarán en el control y puede retrasar tu equipaje. Llévala siempre en cabina.
+
+### ¿Cómo sé cuántos Wh tiene?
+Si no lo pone, multiplica los mAh por los voltios y divide entre 1.000. Una de 20.000 mAh a 3,7 V tiene unos 74 Wh.

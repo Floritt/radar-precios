@@ -30,3 +30,17 @@ Lo comparamos en [afeitadora de láminas o OneBlade](/comparativas/afeitadora-o-
 [producto:philips-oneblade]
 
 [amazon:aceite barba|Ver aceites para barba en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Sirve para afeitar a ras?
+Deja la barba muy corta, pero no tan apurada como una cuchilla o una afeitadora.
+
+### ¿Se puede usar en la ducha?
+Si es resistente al agua, sí. Mira la ficha: no todas lo son.
+
+### ¿Cómo se limpia?
+Quita el peine y sopla o cepilla los pelos. Las resistentes al agua se aclaran bajo el grifo.
+
+### ¿Sirve para barbas largas?
+Sí, con los peines largos. Mira hasta qué longitud llegan sus pasos.

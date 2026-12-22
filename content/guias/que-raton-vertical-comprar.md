@@ -35,3 +35,17 @@ Un ratón vertical puede ayudar a ir más cómodo, pero si tienes dolor, hormigu
 - La pantalla a la altura de los ojos con un [soporte](/blog/que-soporte-para-portatil-comprar).
 
 [amazon:raton vertical zurdo|Ver ratones verticales para zurdos en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cuánto se tarda en acostumbrarse?
+Unos días. Al principio es normal ser menos preciso; baja la velocidad del puntero mientras te adaptas.
+
+### ¿Hay ratones verticales para zurdos?
+Sí, varios modelos tienen versión para zurdos. Fíjate al comprar, porque la forma es distinta.
+
+### ¿Cómo sé mi talla?
+Mide la mano desde la muñeca hasta la punta del dedo corazón y compárala con la guía del fabricante.
+
+### ¿Sirve para jugar?
+Para juegos rápidos, cuesta más. Está pensado para trabajar muchas horas con comodidad.

@@ -27,3 +27,17 @@ Uno potente para secar rápido, con función iónica que reduce el encrespamient
 Para alisar, mira [qué plancha de pelo comprar](/blog/que-plancha-de-pelo-comprar). Si buscas peinar y secar a la vez, el [Dyson Airwrap](/producto/dyson-airwrap).
 
 [amazon:secador pelo viaje plegable|Ver secadores de viaje en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Qué potencia necesito?
+Con unos 2.000 W o más seca rápido. Más caudal de aire seca antes con menos calor.
+
+### ¿Para qué sirve la función iónica?
+Reduce el encrespamiento y deja el pelo más suave.
+
+### ¿Para qué sirve el difusor?
+Para secar el pelo rizado sin deshacer los rizos ni encresparlo.
+
+### ¿Daña el pelo el secador?
+El calor muy alto y de cerca, sí. Sécalo a una distancia de un palmo y termina con aire frío.

@@ -27,3 +27,17 @@ Calienta de forma desigual y puede dejar zonas muy calientes en la leche aunque 
 Mira [qué esterilizador de biberones comprar](/blog/que-esterilizador-de-biberones-comprar).
 
 [amazon:calientabiberones viaje|Ver calientabiberones de viaje en Amazon]
+
+## Preguntas frecuentes
+
+### ¿A qué temperatura debe estar el biberón?
+A temperatura corporal, templado. Comprueba siempre unas gotas en la parte interior de la muñeca antes de dárselo.
+
+### ¿Se puede calentar el biberón en el microondas?
+No se recomienda: calienta de forma desigual y puede dejar zonas muy calientes aunque el biberón parezca templado.
+
+### ¿Sirve para la leche materna?
+Sí, con calor suave. Muchos tienen un programa para descongelarla sin que llegue a hervir.
+
+### ¿Cuánto tarda?
+Unos minutos, según la cantidad y si la leche sale de la nevera.

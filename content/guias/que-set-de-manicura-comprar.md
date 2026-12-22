@@ -23,3 +23,17 @@ En el avión, revisa las normas sobre tijeras y objetos cortantes en cabina; lo 
 Más ideas en [regalos de cuidado personal](/blog/regalos-de-cuidado-personal).
 
 [amazon:lima electrica manicura|Ver limas eléctricas de manicura en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Se puede llevar en el avión?
+En la Unión Europea, los cortaúñas y las tijeras con hojas de menos de 6 cm se pueden llevar en cabina. Lo demás, mejor en la maleta facturada.
+
+### ¿Cómo se desinfectan las herramientas?
+Con alcohol después de cada uso, sobre todo si las compartes.
+
+### ¿Cómo se cortan las uñas de los pies?
+Rectas, sin redondear las esquinas, para evitar que se encarnen.
+
+### ¿Hay que empujar las cutículas?
+Con cuidado y la piel suave después de la ducha. Mejor no cortarlas.

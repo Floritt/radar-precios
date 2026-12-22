@@ -26,3 +26,17 @@ Busca junto al puerto USB-C el símbolo de DisplayPort o Thunderbolt, o mira la 
 En un escritorio fijo, un monitor normal en un [brazo](/blog/que-brazo-para-monitor-comprar) es más cómodo y grande.
 
 [amazon:soporte monitor portatil|Ver soportes para monitor portátil en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Funciona con cualquier portátil?
+Con un solo cable USB-C, solo si el puerto del portátil saca vídeo. Si no, por HDMI y con el monitor alimentado aparte.
+
+### ¿Sirve para el móvil o la consola?
+Muchos sí: con móviles que sacan vídeo por USB-C y con consolas por HDMI.
+
+### ¿Necesita enchufe?
+Con USB-C, muchas veces el portátil le da corriente. Con brillo alto o por HDMI, suele necesitar un cargador aparte.
+
+### ¿Qué tamaño elegir?
+Unas 15 o 16 pulgadas, el tamaño de un portátil, que cabe en la misma mochila.

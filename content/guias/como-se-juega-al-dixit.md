@@ -31,3 +31,17 @@ Cuando se acaban las cartas del mazo o alguien llega al final del marcador.
 ## Para quién es
 
 De 3 a 6 jugadores (8 en algunas ediciones), desde unos 8 años, unos 30 minutos. Es perfecto para grupos que no juegan a juegos de mesa. Lo comparamos con otro en [Dixit o Código Secreto](/comparativas/dixit-o-codigo-secreto).
+
+## Preguntas frecuentes
+
+### ¿Cuántos jugadores pueden jugar a Dixit?
+De 3 a 6 en la caja clásica y hasta 8 en algunas ediciones, a partir de unos 8 años.
+
+### ¿Cómo se puntúa?
+Si todos o nadie aciertan la carta del narrador, él no suma y los demás ganan 2. Si no, el narrador y quienes acierten ganan 3, y cada jugador suma 1 por cada voto que reciba su carta.
+
+### ¿Cuándo termina?
+Cuando se acaba el mazo o alguien llega a 30 puntos.
+
+### ¿Qué pista conviene dar?
+Ni muy obvia ni muy rara: tiene que acertar alguien, pero no todos.

@@ -34,3 +34,17 @@ Un set de varios tamaños, con cremallera de compresión, tejido ligero y una ca
 Pesa la maleta antes de salir: [qué báscula para maletas comprar](/blog/que-bascula-para-maletas-comprar).
 
 [amazon:bolsas vacio ropa viaje enrollar|Ver bolsas de compresión en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Ahorran espacio de verdad?
+Los de compresión, sí, porque aprietan la ropa. Lo que no reducen es el peso.
+
+### ¿Enrollar o doblar la ropa?
+Enrollada ocupa menos y se arruga menos la ropa de punto. Las camisas y la ropa formal, mejor dobladas.
+
+### ¿Qué tamaños elegir?
+Un set con uno grande para la ropa, uno mediano para la ropa interior y uno pequeño para cables y cosas sueltas.
+
+### ¿Se pueden lavar?
+Sí, la mayoría en la lavadora en frío o a mano.

@@ -36,3 +36,17 @@ Como idea general, la altura de trabajo es la del peldaño más alto en el que v
 - [Linterna frontal](/blog/que-linterna-frontal-comprar) para tener las manos libres.
 
 [amazon:taburete escalera plegable cocina|Ver taburetes escalera en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Qué significa la norma EN 131?
+Es la norma europea de escaleras portátiles. Garantiza que la escalera ha pasado pruebas de resistencia y estabilidad.
+
+### ¿Cuánto peso aguanta?
+Las que cumplen la EN 131 están pensadas para 150 kg, contando a la persona y lo que lleve.
+
+### ¿Se puede subir al último peldaño?
+No, salvo que la escalera esté diseñada para ello. Sigue los dibujos de la etiqueta: indican hasta dónde se puede subir.
+
+### ¿Cuántos peldaños necesito?
+Depende de la altura de tu techo y de para qué la quieres. Para la mayoría de pisos, una de tres o cuatro peldaños llega para cambiar bombillas y cortinas.

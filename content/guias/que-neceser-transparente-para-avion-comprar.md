@@ -34,3 +34,17 @@ Además de agua y colonia: cremas, geles, pasta de dientes, desodorante en roll-
 Más en [qué llevar en el equipaje de mano](/blog/que-llevar-en-el-equipaje-de-mano).
 
 [amazon:botes viaje silicona 100ml|Ver botes de viaje en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Sigue el límite de 100 ml?
+Como norma general, sí. Algunos controles con escáneres de nueva generación permiten no sacar los líquidos o llevar envases mayores, pero no todos: mira la web del aeropuerto antes de volar.
+
+### ¿Los medicamentos líquidos cuentan?
+Los que necesites durante el viaje se pueden llevar aunque pasen de 100 ml, fuera de la bolsa. Lleva la receta o un informe por si te lo piden.
+
+### ¿La pasta de dientes y las cremas son líquidos?
+Sí: geles, pastas, cremas, aerosoles y espumas cuentan como líquidos.
+
+### ¿Y la comida del bebé?
+La leche y la comida de bebé se pueden llevar en la cantidad necesaria para el viaje, aunque pasen de 100 ml.

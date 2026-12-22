@@ -34,3 +34,17 @@ Una con las medidas exactas del bulto pequeño que incluye tu aerolínea en la t
 Si necesitas más espacio, mira [cómo elegir una maleta de cabina](/blog/como-elegir-una-maleta-de-cabina).
 
 [amazon:mochila viaje cabina apertura maleta|Ver más mochilas de cabina en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Qué medidas tiene el bulto bajo el asiento?
+Depende de cada aerolínea, y cambian de vez en cuando. Mira las de la compañía con la que vuelas antes de comprar.
+
+### ¿Qué pasa si no cabe en el medidor?
+Te pueden cobrar en la puerta por llevarla como equipaje de mano grande o facturarla.
+
+### ¿Puedo llevar además un bolso?
+Con la tarifa básica de muchas aerolíneas, no: la mochila es el único bulto. El bolso tiene que ir dentro.
+
+### ¿Cabe un portátil?
+En la mayoría, uno de hasta 14 o 15 pulgadas. Mira la medida del compartimento.

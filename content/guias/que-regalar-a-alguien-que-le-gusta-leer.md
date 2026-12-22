@@ -39,3 +39,17 @@ Pantalla grande y lápiz para escribir. Ideal para estudiantes.
 ## Antes de comprar
 
 Pregunta (con disimulo) si ya tiene libro electrónico y cuál. Si tiene libros comprados en una tienda, le conviene seguir con la misma.
+
+## Preguntas frecuentes
+
+### ¿Kindle o Kobo?
+El Kindle va unido a la tienda de Amazon; el Kobo lee EPUB directamente y tiene su propia tienda. Lo comparamos en [Kindle o Kobo](/comparativas/kindle-o-kobo).
+
+### ¿Y si ya tiene libro electrónico?
+Una funda, una lámpara de lectura o una versión mejor de su lector, con luz cálida o resistente al agua.
+
+### ¿Un libro en papel?
+Siempre acierta si sabes qué le gusta. Si no, una tarjeta regalo de su librería.
+
+### ¿Algo para tomar notas?
+Una libreta bonita o, si escribe mucho, un lector con lápiz para anotar.

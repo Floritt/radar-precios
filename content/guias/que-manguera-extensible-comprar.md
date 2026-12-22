@@ -35,3 +35,17 @@ Una con conectores de latón, mejor que de plástico, tubo interior de látex de
 Si te cansa regar a mano, mira [qué programador de riego comprar](/blog/que-programador-de-riego-comprar).
 
 [amazon:enrollador manguera pared|Ver enrolladores de manguera en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cuánto dura una manguera extensible?
+Depende de la calidad del tubo interior y de cómo se guarde. Las de látex de varias capas y conectores de latón duran bastante más.
+
+### ¿Se puede dejar al sol?
+Mejor no: vacíala y guárdala a la sombra. El sol y el agua dentro estropean el tubo interior.
+
+### ¿Por qué no se estira del todo?
+Por poca presión de agua en el grifo. Con poca presión se alarga menos.
+
+### ¿Se puede usar con agua caliente?
+No, solo con agua fría del grifo.

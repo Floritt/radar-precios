@@ -34,3 +34,17 @@ Una medida muy habitual para la maleta de cabina es 55 × 40 × 20 cm, pero no e
 ## Lo que debe ir en cabina
 
 Las baterías externas, siempre: te lo explicamos en [qué batería externa se puede llevar en el avión](/blog/que-bateria-externa-se-puede-llevar-en-el-avion). Y tienes la lista completa en [qué llevar en el equipaje de mano](/blog/que-llevar-en-el-equipaje-de-mano).
+
+## Preguntas frecuentes
+
+### ¿Qué medidas tiene una maleta de cabina?
+Una medida muy habitual es 55 × 40 × 20 cm, ruedas y asas incluidas, pero cada aerolínea pone la suya. Compruébalo en su web antes de comprar.
+
+### ¿Cuánto puede pesar?
+Depende de la aerolínea y de la tarifa: muchas permiten entre 7 y 10 kg. Una maleta ligera en vacío te deja más margen.
+
+### ¿Cuentan las ruedas en la medida?
+Sí, normalmente se mide todo: ruedas, asas y bolsillos exteriores llenos.
+
+### ¿Rígida o blanda?
+La rígida protege más lo que llevas. La blanda tiene bolsillos por fuera y cede algo si vas justo de medida.

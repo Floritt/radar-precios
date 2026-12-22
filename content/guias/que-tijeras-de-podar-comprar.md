@@ -38,3 +38,17 @@ De tipo bypass, con dos hojas que se cruzan como unas tijeras, para ramas verdes
 - Guantes de jardinería gruesos, sobre todo para rosales.
 
 [amazon:guantes jardineria rosales|Ver guantes para rosales en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cuándo se poda?
+Depende de la planta: muchos frutales se podan en invierno, cuando están en reposo, y los rosales a finales del invierno. Las de flor, después de florecer.
+
+### ¿Qué grosor de rama cortan?
+Las de una mano, hasta unos 2 cm según el modelo. Para ramas más gruesas, tijeras de dos manos o un serrucho de poda.
+
+### ¿Cómo se afilan?
+Con una piedra o una lima pequeña, siguiendo el ángulo de la hoja. Un filo bueno corta limpio y la planta cicatriza mejor.
+
+### ¿Hay que desinfectarlas?
+Sí, sobre todo si podas una planta enferma: pasa alcohol por las hojas antes de cortar otra.

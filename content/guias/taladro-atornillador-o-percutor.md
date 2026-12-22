@@ -36,3 +36,17 @@ Para casa, lo más práctico es un taladro atornillador a batería que tenga tam
 ## Para completar
 
 Un [medidor láser](/producto/bosch-medidor-laser) ayuda a medir y centrar. Tienes la caja de herramientas básica en [qué herramientas necesitas en casa](/blog/herramientas-basicas-para-casa).
+
+## Preguntas frecuentes
+
+### ¿Qué brocas necesito?
+De madera, de metal y de pared o widia para ladrillo y yeso. Un juego básico con las tres trae las medidas habituales.
+
+### ¿Sirve para hormigón?
+Un atornillador con percutor hace agujeros pequeños en hormigón con paciencia. Para hormigón a menudo, un martillo perforador.
+
+### ¿Qué voltaje de batería elegir?
+Para casa, 12 V para atornillar y trabajos ligeros, 18 V si vas a taladrar paredes a menudo.
+
+### ¿Cómo evito pasarme al atornillar?
+Con el embrague, el anillo con números: a número bajo, para antes, ideal para muebles.

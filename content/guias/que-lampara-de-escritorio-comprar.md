@@ -33,3 +33,17 @@ Se apoya encima de la pantalla y alumbra solo la mesa, sin reflejos. Ocupa cero 
 ## El resto del puesto
 
 Para las videollamadas, mira [qué webcam comprar para teletrabajar](/blog/que-webcam-comprar-para-teletrabajar). Más ideas en [qué regalar a alguien que teletrabaja](/blog/que-regalar-a-alguien-que-teletrabaja).
+
+## Preguntas frecuentes
+
+### ¿Luz cálida o fría para estudiar?
+Para trabajar o estudiar, una luz neutra ayuda a concentrarse. La cálida, para la tarde y la noche, cuando quieres relajar.
+
+### ¿Qué es el IRC?
+El índice de reproducción del color: indica lo fieles que se ven los colores con esa luz. De 90 en adelante es bueno.
+
+### ¿Dónde pongo la lámpara?
+En el lado contrario a la mano con la que escribes, y orientada para que no se refleje en la pantalla.
+
+### ¿Cansa la vista una lámpara LED?
+Una sin parpadeo y bien regulada, no. Evita trabajar con la lámpara encendida y la habitación a oscuras: mejor algo de luz general.

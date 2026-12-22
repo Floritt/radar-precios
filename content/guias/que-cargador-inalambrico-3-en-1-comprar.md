@@ -25,3 +25,17 @@ Las fundas gruesas pueden impedir la carga. Y la carga inalámbrica calienta alg
 Para el coche, [qué cargador inalámbrico para coche comprar](/blog/que-cargador-inalambrico-para-coche-comprar).
 
 [amazon:cargador inalambrico plegable viaje|Ver cargadores plegables de viaje en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Carga cualquier reloj?
+No. Cada marca usa su propio cargador de reloj, así que tiene que ser compatible con el tuyo concreto.
+
+### ¿Carga igual de rápido que con cable?
+Normalmente no: la carga inalámbrica es algo más lenta y calienta más. Para cargar por la noche no importa.
+
+### ¿Estropea la batería del móvil?
+No. Muchos móviles optimizan la carga nocturna para no tenerla al 100 % todo el tiempo.
+
+### ¿Funciona con funda?
+Con fundas finas o magnéticas, sí. Las gruesas o con tarjetero pueden impedirlo.

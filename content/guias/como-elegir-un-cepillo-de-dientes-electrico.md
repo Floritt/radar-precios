@@ -31,3 +31,17 @@ Los dos tipos funcionan bien si te cepillas bien. Los redondos giran y limpian d
 ## Para regalar
 
 Más ideas en [qué regalo de cuidado personal acertar](/blog/regalos-de-cuidado-personal).
+
+## Preguntas frecuentes
+
+### ¿Rotatorio o sónico?
+Los dos limpian bien si se usan correctamente. Elige el que te resulte más cómodo y tenga sensor de presión.
+
+### ¿Cada cuánto se cambia el cabezal?
+Cada unos tres meses, o antes si las cerdas están abiertas.
+
+### ¿Hace falta una pasta especial?
+No, sirve tu pasta de siempre. Basta una cantidad del tamaño de un guisante.
+
+### ¿Pueden usarlo los niños?
+Hay modelos infantiles con cabezal pequeño y potencia reducida. Que lo usen con un adulto hasta que sepan cepillarse bien.

@@ -39,3 +39,17 @@ La primera herramienta que debería tener cualquier casa. Mira si tiene percutor
 ## Si dudas
 
 Pregunta qué le falta a alguien de su familia, o mira la lista de básicos en [qué herramientas necesitas en casa](/blog/herramientas-basicas-para-casa).
+
+## Preguntas frecuentes
+
+### ¿Qué regalar a alguien que ya tiene herramientas?
+Una versión mejor de la que más usa, accesorios de calidad como brocas y puntas, o una herramienta que le falte, como un medidor láser o un nivel láser.
+
+### ¿Y para alguien que empieza?
+Un taladro atornillador con percutor y una caja de herramientas básica. Con eso hace casi todo en casa.
+
+### ¿Un regalo pequeño?
+Una linterna frontal, una navaja multiusos o un destornillador eléctrico de precisión.
+
+### ¿Y si usa herramientas de batería de una marca?
+Busca otra herramienta de la misma marca y sistema de batería, sin batería si ya tiene: le sale mejor y no acumula cargadores.

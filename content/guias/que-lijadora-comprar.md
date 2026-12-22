@@ -42,3 +42,17 @@ Ve de grueso a fino sin saltarte muchos pasos.
 Más herramientas en [qué herramientas necesitas en casa](/blog/herramientas-basicas-para-casa) y [qué regalar a alguien que le gusta el bricolaje](/blog/que-regalar-a-alguien-que-le-gusta-el-bricolaje).
 
 [amazon:lijas velcro surtido|Ver lijas de recambio en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Qué grano de lija usar?
+Grano bajo, como 80, para quitar pintura o barniz; medio, como 120, para alisar; alto, de 180 o más, para el acabado antes de pintar o barnizar.
+
+### ¿Hace falta aspiración?
+Mucho mejor: el polvo de lijar es muy fino. Conecta un aspirador o usa la bolsa, y ponte mascarilla.
+
+### ¿Roto-orbital u orbital?
+La roto-orbital lija más rápido y deja mejor acabado en superficies grandes. La orbital cuadrada llega mejor a las esquinas rectas.
+
+### ¿Sirve para lijar paredes?
+Para pequeños retoques de masilla, sí. Para paredes enteras hay lijadoras de pared específicas.

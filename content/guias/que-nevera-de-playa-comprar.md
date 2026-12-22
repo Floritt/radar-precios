@@ -28,3 +28,17 @@ Una rígida con buen aislamiento, cierre hermético y asas cómodas o ruedas, de
 Para el resto del día de playa, [qué sombrilla de playa comprar](/blog/que-sombrilla-de-playa-comprar).
 
 [amazon:acumuladores frio nevera|Ver acumuladores de frío en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Hielo o acumuladores?
+Los acumuladores no mojan y se reutilizan. El hielo enfría rápido pero se deshace en agua. Se pueden combinar.
+
+### ¿Cuántas horas aguanta el frío?
+Depende del aislamiento, del calor y de cuántas veces la abras. Las rígidas buenas aguantan bastante más que las bolsas.
+
+### ¿Dónde se pone en la playa?
+A la sombra, bajo la sombrilla, y abriéndola lo menos posible.
+
+### ¿Y una nevera eléctrica?
+Para el coche y viajes largos enfría de verdad. Lo contamos en [qué nevera portátil para coche comprar](/blog/que-nevera-portatil-para-coche-comprar).

@@ -26,3 +26,17 @@ Muchos ayuntamientos regalan composteras o tienen programas de compostaje: pregu
 Para tu huerto, [qué mesa de cultivo comprar](/blog/que-mesa-de-cultivo-comprar).
 
 [amazon:vermicompostera|Ver vermicomposteras en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cuánto tarda en hacerse el compost?
+Varios meses, según el tiempo, el tamaño de los restos y lo que lo remuevas. En verano va más rápido.
+
+### ¿Huele mal?
+Si está bien hecho, huele a tierra. Si huele mal, suele estar demasiado húmedo: añade restos secos como hojas o cartón y remueve.
+
+### ¿Se puede hacer compost en un piso?
+Sí, con una vermicompostera, que usa lombrices y ocupa poco. Hay modelos para la cocina o la terraza.
+
+### ¿Cómo evito las moscas?
+Tapa siempre los restos de cocina con una capa de material seco y cierra la tapa.

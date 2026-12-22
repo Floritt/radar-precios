@@ -26,3 +26,17 @@ Una con las cremalleras principales ocultas o hacia la espalda, bolsillo escondi
 Para las tarjetas, [qué cartera RFID comprar](/blog/que-cartera-rfid-comprar). Para las medidas de la aerolínea, [qué mochila de cabina bajo el asiento comprar](/blog/que-mochila-de-cabina-bajo-el-asiento-comprar).
 
 [amazon:candado cable mochila|Ver candados para mochila en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Funciona de verdad una mochila antirrobo?
+Reduce mucho los robos por descuido, porque las cremalleras no están a mano de nadie. No sustituye a estar atento en aglomeraciones.
+
+### ¿Cabe en la cabina del avión?
+Muchas sí como equipaje de mano. Mira las medidas de tu aerolínea, sobre todo si es para el bulto bajo el asiento.
+
+### ¿Para qué sirve el puerto USB?
+Es solo un cable que pasa de una batería externa que lleves dentro a tu móvil. La mochila no tiene batería propia.
+
+### ¿Es impermeable?
+Muchas resisten la lluvia ligera. Para lluvia fuerte, una funda impermeable.

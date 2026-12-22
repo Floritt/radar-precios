@@ -32,3 +32,17 @@ Una grande, donde quepan el teclado y el ratón con espacio de sobra, con base d
 - Más ideas en [qué regalar a alguien que teletrabaja](/blog/que-regalar-a-alguien-que-teletrabaja).
 
 [amazon:alfombrilla escritorio polipiel|Ver alfombrillas de polipiel en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Qué tamaño de alfombrilla de escritorio necesito?
+Una en la que quepan el teclado y el ratón con margen para moverlo. Mide tu mesa antes: las de unos 80 o 90 cm de largo son las más habituales.
+
+### ¿Se puede lavar?
+Las de tela, a mano con agua templada y jabón suave, secándola en plano. Las de polipiel, con un paño húmedo.
+
+### ¿Protege la mesa?
+Sí, de arañazos, del roce de los codos y de los líquidos, sobre todo las de polipiel o con tratamiento repelente.
+
+### ¿Es normal que huela al principio?
+La base de goma puede oler unos días. Déjala extendida en un sitio ventilado.

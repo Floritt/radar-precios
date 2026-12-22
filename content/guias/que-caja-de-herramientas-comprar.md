@@ -29,3 +29,17 @@ Un maletín con las herramientas básicas de buena calidad: destornilladores pla
 Un [taladro atornillador](/blog/taladro-atornillador-o-percutor) y, para tornillos pequeños, un [juego de destornilladores de precisión](/blog/que-juego-de-destornilladores-comprar). La lista completa en [qué herramientas necesitas en casa](/blog/herramientas-basicas-para-casa).
 
 [amazon:organizador tornillos|Ver organizadores de tornillos en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Qué herramientas son imprescindibles en casa?
+Destornilladores plano y de estrella, llaves Allen, alicates, martillo, metro, nivel y cúter. Con eso montas muebles y haces casi todos los arreglos.
+
+### ¿Vale la pena un juego barato?
+Para usos puntuales, puede servir, pero las herramientas de acero malo se deforman y estropean los tornillos. Mejor pocas y buenas.
+
+### ¿Hace falta un taladro?
+Para colgar cosas en la pared, sí. Se compra aparte: lo explicamos en [taladro atornillador o percutor](/blog/taladro-atornillador-o-percutor).
+
+### ¿Dónde se guarda?
+En un sitio seco, para que no se oxiden. Un maletín que cierre bien mantiene todo en su sitio.

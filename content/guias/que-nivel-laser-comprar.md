@@ -35,3 +35,17 @@ No mires directamente al láser ni lo apuntes a los ojos.
 Antes de taladrar, mira [qué detector de cables y tuberías comprar](/blog/que-detector-de-cables-y-tuberias-comprar).
 
 [amazon:tripode nivel laser|Ver trípodes para nivel láser en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Láser verde o rojo?
+El verde se ve mucho mejor con luz de día y a más distancia. El rojo es más barato y suficiente en habitaciones pequeñas o con poca luz.
+
+### ¿Qué significa autonivelante?
+Que se coloca recto solo: al apoyarlo, la línea queda horizontal o vertical sin tener que ajustarlo a mano.
+
+### ¿Sirve en exteriores?
+Con sol, la línea cuesta de ver. Algunos tienen modo para receptor, que detecta la línea aunque no la veas.
+
+### ¿Es peligroso para la vista?
+No mires directamente al láser ni lo apuntes a los ojos de nadie.

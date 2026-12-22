@@ -28,3 +28,17 @@ Para escuchar cuentos sin pantallas antes de dormir:
 [producto:toniebox]
 
 [amazon:proyector estrellas infantil|Ver proyectores de estrellas en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Qué luz es mejor para dormir?
+Una cálida y tenue, de tono anaranjado. La luz blanca o azulada intensa puede dificultar el sueño.
+
+### ¿Se puede dejar encendida toda la noche?
+Si es muy tenue, sí. Con temporizador se apaga sola cuando ya duerme.
+
+### ¿Es segura para un bebé?
+Si no tiene piezas pequeñas y el cable queda lejos de la cuna, sí. Las de enchufe, fuera de su alcance.
+
+### ¿A partir de qué edad?
+Desde bebés, sobre todo para dar las tomas de noche sin encender la luz del techo.

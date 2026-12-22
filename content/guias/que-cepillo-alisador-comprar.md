@@ -26,3 +26,17 @@ Uno con púas cerámicas con puntas protegidas para no quemar el cuero cabelludo
 Para un liso más intenso, [qué plancha de pelo comprar](/blog/que-plancha-de-pelo-comprar).
 
 [amazon:cepillo desenredante|Ver cepillos desenredantes en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Daña el pelo?
+Como cualquier herramienta de calor, puede dañarlo si se usa muy caliente y a menudo. Usa protector térmico y la temperatura más baja que te funcione.
+
+### ¿Se puede usar con el pelo mojado?
+No: con el pelo seco o casi seco. Con el pelo mojado, el calor lo daña más.
+
+### ¿Alisa igual que una plancha?
+Deja un liso más natural y con más volumen. Para un liso muy pulido, la plancha.
+
+### ¿Sirve para pelo rizado?
+Sí, con paciencia y por mechones. En pelo muy rizado puede necesitar varias pasadas.

@@ -29,3 +29,17 @@ Uno digital con autorango, que elige solo la escala, con pitido de continuidad y
 Corta la corriente antes de manipular cualquier instalación y no midas nada si no estás seguro de lo que haces.
 
 [amazon:detector tension sin contacto|Ver detectores de tensión en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Qué significa CAT III?
+Es la categoría de seguridad para medir en la instalación de una casa, como enchufes y cuadros. Para pilas y electrónica basta menos, pero CAT III da margen.
+
+### ¿Cómo se mide la continuidad?
+Con el selector en el símbolo de continuidad, tocas los dos extremos del cable con las puntas: si pita, el cable está bien.
+
+### ¿Puedo medir un enchufe?
+Sí, en modo de tensión alterna y con cuidado: sujeta las puntas por la parte aislada. Si no estás seguro, que lo haga un electricista.
+
+### ¿Sirve para la batería del coche?
+Sí, en tensión continua. Con el coche apagado, una batería en buen estado marca alrededor de 12,6 voltios.

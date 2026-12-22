@@ -32,3 +32,17 @@ Muchos dibujos se parecen mucho, con pequeñas diferencias. Ahí está la gracia
 ## Para quién es
 
 De 2 a 10 jugadores, desde unos 7 años, unos 15 minutos. Es intenso: conviene quitarse anillos y no jugar con prisas. Lo comparamos en [Dobble o Jungle Speed](/comparativas/dobble-o-jungle-speed).
+
+## Preguntas frecuentes
+
+### ¿Cuántos jugadores pueden jugar?
+De 2 a 10, a partir de unos 7 años. Cuantos más, más caos y más risas.
+
+### ¿Qué hacen las cartas de flechas?
+Con flechas hacia dentro, todos intentan coger el tótem a la vez. Con flechas hacia fuera, todos giran una carta a la vez. Con flechas de colores, los duelos pasan a ser por color.
+
+### ¿Qué pasa si se cae el tótem?
+Quien lo tire o lo coja sin motivo se lleva las cartas giradas de los demás.
+
+### ¿Cómo se gana?
+Quedándote sin cartas antes que nadie.

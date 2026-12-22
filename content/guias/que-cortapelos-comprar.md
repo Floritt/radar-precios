@@ -28,3 +28,17 @@ El cortapelos tiene la cuchilla más ancha y peines largos; la recortadora es m�
 - Limpia y engrasa las cuchillas después.
 
 [amazon:capa corte pelo casa|Ver capas de peluquería en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cada cuánto hay que lubricar las cuchillas?
+Unas gotas del aceite que trae cada pocos usos, sobre todo si notas que tira del pelo.
+
+### ¿Sirve para la barba?
+Muchos sí, con los peines cortos. Para perfilar, mejor una recortadora de barba.
+
+### ¿Qué significa autoafilable?
+Que las cuchillas se rozan entre sí al funcionar y mantienen el filo más tiempo.
+
+### ¿Sirve para cortar el pelo a los niños?
+Sí. Uno silencioso y con peines bien sujetos les asusta menos.

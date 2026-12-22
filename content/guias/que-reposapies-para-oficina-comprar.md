@@ -31,3 +31,17 @@ Uno regulable en altura e inclinación, con superficie antideslizante, que se qu
 Si tienes molestias que no se van, consulta con un profesional.
 
 [amazon:cojin lumbar silla oficina|Ver cojines lumbares para silla en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Necesito un reposapiés?
+Si, con la silla a la altura de la mesa, no apoyas bien los pies en el suelo o los muslos se te clavan en el borde del asiento, sí.
+
+### ¿Fijo o basculante?
+El basculante te deja mover los pies mientras trabajas. El fijo es más estable.
+
+### ¿Sirve con una mesa elevable?
+Sentado, sí. De pie, no hace falta.
+
+### ¿Qué altura debe tener?
+La que deje los pies apoyados y las rodillas más o menos en ángulo recto. Por eso es mejor regulable.

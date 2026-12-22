@@ -37,3 +37,17 @@ Metales lisos, superficies que se calientan mucho o piezas que soportan peso. Pa
 Más herramientas útiles en [qué herramientas necesitas en casa](/blog/herramientas-basicas-para-casa).
 
 [amazon:barras cola caliente 11mm|Ver barras de cola en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Qué barra usar?
+La del diámetro de tu pistola: 7 mm para manualidades finas y 11 mm para uso general. Hay barras transparentes, de colores y para baja temperatura.
+
+### ¿Pega en tela, madera y plástico?
+En madera, cartón, tela y muchos plásticos, sí. En superficies lisas como el cristal o algunos plásticos, peor.
+
+### ¿Quema?
+Sí, la punta y la cola caliente queman. Úsala con cuidado y, con niños, mejor una de baja temperatura y un adulto delante.
+
+### ¿Cómo evito los hilos de cola?
+Al terminar, gira la boquilla un poco o pásala por el borde. Las de antigoteo dejan menos hilos.

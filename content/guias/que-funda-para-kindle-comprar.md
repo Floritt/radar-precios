@@ -24,3 +24,17 @@ En el Kindle, entra en los ajustes y busca la información del dispositivo. Tamb
 ¿Aún no tienes Kindle? Mira [qué Kindle comprar](/blog/que-kindle-comprar). Y para leer a oscuras con un libro de papel, una [lámpara de lectura](/blog/que-lampara-de-lectura-comprar).
 
 [amazon:funda kindle basico|Ver fundas para Kindle básico en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cómo sé qué modelo de Kindle tengo?
+En los ajustes del Kindle, en la información del dispositivo, o en tu cuenta de Amazon, en la sección de dispositivos.
+
+### ¿Qué es el autoencendido?
+La funda tiene un imán que enciende el Kindle al abrirla y lo apaga al cerrarla, como un libro.
+
+### ¿Protege del agua?
+No. Algunos Kindle son resistentes al agua, pero la funda no los hace impermeables.
+
+### ¿Silicona, tela o piel sintética?
+La silicona protege de golpes. La tela y la piel sintética son más bonitas y ligeras, y protegen la pantalla al cerrar.

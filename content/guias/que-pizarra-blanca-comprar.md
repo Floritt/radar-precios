@@ -28,3 +28,17 @@ Una magnética de borrado en seco, del tamaño que te quepa en la pared, con mar
 Una buena [lámpara de escritorio](/blog/que-lampara-de-escritorio-comprar) y una [silla ergonómica](/blog/que-silla-ergonomica-comprar).
 
 [amazon:pizarra cristal magnetica|Ver pizarras de cristal en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Por qué se quedan marcas en la pizarra?
+Por usar rotuladores que no son de borrado en seco o dejar lo escrito muchos días. Límpiala con un limpiador específico o alcohol.
+
+### ¿Magnética o normal?
+Magnética, si quieres colgar papeles con imanes. Cuesta poco más.
+
+### ¿Se puede poner sin taladrar?
+Las pequeñas, con tiras adhesivas que aguanten su peso. Las grandes conviene atornillarlas.
+
+### ¿Pizarra de cristal o blanca?
+La de cristal no se mancha nunca y queda bonita, pero pesa y es más cara.

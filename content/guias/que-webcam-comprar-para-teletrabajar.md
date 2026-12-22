@@ -33,3 +33,17 @@ Para la luz, una [lámpara regulable](/blog/que-lampara-de-escritorio-comprar) o
 Si te cuesta que te oigan, un [micrófono USB](/blog/que-microfono-usb-comprar) o unos auriculares con micro mejoran la llamada más que una cámara cara.
 
 [amazon:aro de luz escritorio|Ver aros de luz en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Hace falta una webcam 4K?
+Para reuniones, no: las plataformas de videollamada suelen enviar la imagen a menos resolución. Una buena 1080p basta.
+
+### ¿Por qué salgo oscuro?
+Por tener la luz detrás o poca luz delante. Ponte de cara a una ventana o una lámpara y verás la diferencia.
+
+### ¿El micrófono de la webcam es suficiente?
+Para reuniones sueltas, sí. Si hablas mucho, unos auriculares con micrófono o un micrófono USB suenan mejor.
+
+### ¿Funciona con cualquier ordenador?
+La mayoría se conectan por USB y funcionan sin instalar nada en Windows y Mac.

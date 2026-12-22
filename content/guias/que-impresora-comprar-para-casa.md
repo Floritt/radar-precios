@@ -29,3 +29,17 @@ De depósito de tinta recargable si imprimes a menudo y en color: la impresora c
 Mira el precio de la tinta o el tóner de recambio, no solo el de la impresora.
 
 [amazon:impresora laser monocromo|Ver impresoras láser en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Valen las tintas compatibles?
+Muchas funcionan, pero algunas impresoras las rechazan tras una actualización y pueden dar problemas de calidad. Mira las condiciones de la garantía.
+
+### ¿Se seca la tinta si no imprimo?
+En las de tinta, sí: imprime algo cada semana para que no se atasquen los cabezales. Las láser no tienen ese problema.
+
+### ¿Láser o tinta?
+Láser si imprimes sobre todo texto en blanco y negro y poco a menudo. Tinta con depósito si imprimes mucho y en color.
+
+### ¿Escanea y hace fotocopias?
+Las multifunción, sí. Para casa, suele merecer la pena pagar un poco más por una que escanee.

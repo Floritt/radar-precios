@@ -24,3 +24,17 @@ En llano, el codo debe quedar a unos 90 grados. Acórtalos un poco en subida y a
 Para la ruta, [qué mochila de trekking comprar](/blog/que-mochila-de-trekking-comprar).
 
 [amazon:tacos goma bastones|Ver tacos de recambio en Amazon]
+
+## Preguntas frecuentes
+
+### ¿A qué altura se ponen los bastones?
+En llano, con el codo doblado más o menos en ángulo recto. Algo más cortos para subir y más largos para bajar.
+
+### ¿Uno o dos bastones?
+Dos reparten mejor el esfuerzo y dan más equilibrio, sobre todo en bajadas y con mochila.
+
+### ¿Carbono o aluminio?
+El carbono pesa menos y vibra menos, pero puede partirse con un golpe. El aluminio se dobla antes de romperse y es más barato.
+
+### ¿Se pueden llevar en el avión?
+En muchos aeropuertos no se permiten en la cabina. Mejor en la maleta facturada.

@@ -34,3 +34,17 @@ Para reuniones es la opción más sencilla y se llevan a cualquier sitio. Para g
 Mira [qué webcam comprar para teletrabajar](/blog/que-webcam-comprar-para-teletrabajar).
 
 [amazon:brazo microfono escritorio|Ver brazos para micrófono en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Sirve para videollamadas?
+Sí, suena mucho mejor que el micrófono del portátil. Con patrón cardioide capta menos ruido de fondo.
+
+### ¿Cardioide u omnidireccional?
+Cardioide para una sola persona hablando delante. Omnidireccional para varias personas alrededor de una mesa.
+
+### ¿Necesita programas?
+La mayoría funcionan al enchufarlos, sin instalar nada. Algunos tienen app para ajustar el sonido.
+
+### ¿Para qué sirve el filtro antipop?
+Para suavizar los golpes de aire de letras como la p o la b, que suenan fuerte en una grabación.

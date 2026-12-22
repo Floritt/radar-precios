@@ -35,3 +35,17 @@ En Código Secreto juegan dos equipos, rojo y azul. Sobre la mesa hay 25 cartas 
 ## Para quién es
 
 De 4 a 8 jugadores o más, desde unos 10 años, unos 15 minutos por partida. Lo comparamos en [Dixit o Código Secreto](/comparativas/dixit-o-codigo-secreto) y aparece en [juegos de mesa para grupos grandes](/blog/juegos-de-mesa-para-grupos-grandes).
+
+## Preguntas frecuentes
+
+### ¿Cuántos jugadores hacen falta?
+Lo ideal es a partir de 4, en dos equipos con un jefe de espías cada uno. Con 2 o 3 se puede jugar en modo cooperativo, con un solo equipo.
+
+### ¿Qué pistas no están permitidas?
+Solo vale una palabra y un número. No se pueden dar letras, posiciones, gestos ni usar una palabra que esté sobre la mesa.
+
+### ¿Qué pasa si se toca el asesino?
+Ese equipo pierde la partida al momento.
+
+### ¿Cuántas palabras se pueden adivinar?
+Tantas como diga el número de la pista, y una más si quieres arriesgar. El turno acaba al fallar o al tocar una carta que no es tuya.

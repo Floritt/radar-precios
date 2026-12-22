@@ -40,3 +40,17 @@ Las zonas sin terminar también puntúan, pero menos: los caminos y monasterios,
 ## Para quién es
 
 De 2 a 5 jugadores, desde unos 7 años, unos 35 minutos. Funciona muy bien a dos. Lo comparamos en [Catan o Carcassonne](/comparativas/catan-o-carcassonne) y aparece en [juegos de mesa para dos personas](/blog/juegos-de-mesa-para-dos-personas).
+
+## Preguntas frecuentes
+
+### ¿Cuántos jugadores pueden jugar a Carcassonne?
+De 2 a 5, a partir de unos 7 años. Una partida dura unos 35 a 45 minutos.
+
+### ¿Cuánto vale una ciudad?
+Completa, 2 puntos por loseta y 2 por cada escudo. Si queda incompleta al final, 1 punto por loseta y 1 por escudo.
+
+### ¿Cuándo vuelve un seguidor a tu mano?
+Cuando se completa y puntúa la zona donde está. Los granjeros se quedan hasta el final.
+
+### ¿Qué pasa si hay seguidores de varios jugadores en la misma zona?
+Puntúa quien tenga más. Si empatan, puntúan todos los empatados.

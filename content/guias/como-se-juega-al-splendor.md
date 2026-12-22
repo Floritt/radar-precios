@@ -35,3 +35,17 @@ Al principio compra cartas baratas para acumular descuentos. Cuando tengas vario
 ## Para quién es
 
 De 2 a 4 jugadores, desde unos 10 años, unos 30 minutos. Lo comparamos en [Azul o Splendor](/comparativas/azul-o-splendor).
+
+## Preguntas frecuentes
+
+### ¿Cuántos puntos hacen falta para ganar?
+15 puntos de prestigio. Cuando alguien llega, se termina la ronda para que todos jueguen el mismo número de turnos, y gana quien tenga más.
+
+### ¿Cómo se consiguen los nobles?
+Vienen solos al final de tu turno cuando tienes las cartas de desarrollo que piden. Cada noble da 3 puntos.
+
+### ¿Cuántas gemas se ponen con 2 jugadores?
+4 de cada color, en lugar de 7. Con 3 jugadores, 5 de cada color. El oro, siempre 5.
+
+### ¿Cuánto dura una partida?
+Unos 30 minutos, para 2 a 4 jugadores a partir de unos 10 años.

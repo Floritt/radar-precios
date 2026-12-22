@@ -36,3 +36,17 @@ Cuando a un jugador le quedan dos vagones o menos, todos juegan un último turno
 ## Para quién es
 
 De 2 a 5 jugadores, desde unos 8 años, entre 30 y 60 minutos. Se explica en diez minutos y engancha a quien nunca ha jugado a juegos de mesa. Más ideas en [qué juego de mesa comprar para jugar en familia](/comparativas/juegos-de-mesa-familiares-comparativa).
+
+## Preguntas frecuentes
+
+### ¿Cuántos jugadores pueden jugar a Aventureros al Tren?
+De 2 a 5, a partir de unos 8 años. Una partida dura entre 30 y 60 minutos.
+
+### ¿Cuándo termina la partida?
+Cuando un jugador se queda con dos vagones o menos. A partir de ahí, todos, también él, juegan un último turno.
+
+### ¿Qué pasa si no completo un billete de destino?
+Que al final resta los puntos que indica, en lugar de sumarlos. Por eso conviene no coger demasiados al final.
+
+### ¿Se pueden usar las rutas dobles con 2 o 3 jugadores?
+No: con 2 o 3 jugadores solo se puede ocupar una de las dos vías de cada ruta doble.

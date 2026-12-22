@@ -35,3 +35,17 @@ Uno que indique con claridad qué elimina, como mínimo bacterias y protozoos, c
 Para la ruta, [qué mochila de trekking comprar](/blog/que-mochila-de-trekking-comprar).
 
 [amazon:pastillas potabilizadoras agua|Ver pastillas potabilizadoras en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Elimina los virus?
+La mayoría de filtros portátiles no: retienen bacterias y protozoos. Para los virus hace falta un purificador o un tratamiento químico.
+
+### ¿Quita la sal del agua de mar?
+No. Ningún filtro portátil normal convierte el agua de mar en potable.
+
+### ¿Elimina productos químicos?
+Los filtros normales, no. Algunos llevan carbón activo, que reduce ciertos sabores y sustancias, pero no los convierte en seguros.
+
+### ¿Cuánto dura un filtro?
+Los litros que indique el fabricante. Límpialo como explica el manual para que no pierda caudal.

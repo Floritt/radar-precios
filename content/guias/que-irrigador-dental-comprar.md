@@ -33,3 +33,17 @@ Uno con varios niveles de presión para empezar suave, varias boquillas, incluid
 Para el cepillado, mira [cómo elegir un cepillo de dientes eléctrico](/blog/como-elegir-un-cepillo-de-dientes-electrico).
 
 [amazon:boquillas irrigador recambio|Ver boquillas de recambio en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Sustituye al cepillo de dientes?
+No. Es un complemento del cepillado: limpia entre los dientes y bajo la encía. Pregunta a tu dentista si te conviene.
+
+### ¿Es normal que sangren las encías?
+Al principio puede pasar. Empieza con la presión más baja. Si sigue sangrando, consulta al dentista.
+
+### ¿Agua fría o templada?
+Templada, sobre todo si tienes los dientes sensibles.
+
+### ¿Sirve con brackets?
+Sí, y es donde más se nota. Muchos traen una boquilla específica para ortodoncia.

@@ -22,3 +22,17 @@ Una ligera que se pliegue dentro de su propio bolsillo, de tejido resistente, co
 Revisa cuántos bultos permite tu billete: una bolsa extra puede costar dinero en el aeropuerto. Pesa todo con una [báscula para maletas](/blog/que-bascula-para-maletas-comprar).
 
 [amazon:bolsa tote plegable|Ver bolsas plegables en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cuenta como equipaje de mano?
+Si la llevas llena en el avión, sí: tiene que caber en las medidas y en los bultos que permita tu billete.
+
+### ¿Cuánto peso aguanta?
+Lo que indique el fabricante. Las de tejido resistente y costuras reforzadas aguantan bien la ropa y los regalos de la vuelta.
+
+### ¿Es impermeable?
+Muchas resisten salpicaduras y lluvia ligera, pero no un chaparrón largo.
+
+### ¿Se puede lavar?
+Sí, la mayoría a mano o en la lavadora en frío.

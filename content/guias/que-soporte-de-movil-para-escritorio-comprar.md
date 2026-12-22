@@ -22,3 +22,17 @@ Uno de aluminio con ángulo y altura regulables, base pesada que no vuelque al t
 Mira [qué cargador inalámbrico 3 en 1 comprar](/blog/que-cargador-inalambrico-3-en-1-comprar).
 
 [amazon:soporte tablet escritorio|Ver soportes para tablet en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Sirve para una tablet?
+Los más grandes y con base pesada, sí. Mira el tamaño máximo que admite.
+
+### ¿Se puede cargar el móvil en el soporte?
+Sí, si tiene hueco para el cable. Algunos tienen carga inalámbrica integrada.
+
+### ¿Vuelca al tocar la pantalla?
+Los de base pesada o de aluminio macizo, no. Los ligeros pueden moverse.
+
+### ¿Para qué sirve en el escritorio?
+Para ver notificaciones y videollamadas sin coger el móvil, a la altura de los ojos.

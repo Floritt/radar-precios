@@ -27,3 +27,17 @@ Uno con temperatura regulable, para no quemar componentes, puntas intercambiable
 Para comprobar las soldaduras, un [polímetro](/blog/que-polimetro-comprar).
 
 [amazon:estaño soldar flux|Ver estaño para soldar en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Qué temperatura usar?
+Depende del estaño y de la pieza. Con temperatura regulable, empieza en un punto medio y sube si el estaño no fluye bien.
+
+### ¿Qué estaño comprar?
+Uno con alma de resina para electrónica, de diámetro fino. Si es con plomo, ventila bien y lávate las manos después.
+
+### ¿Es peligroso el humo?
+Los humos de la resina irritan. Suelda en un sitio ventilado o con un extractor de humos.
+
+### ¿Cómo se limpia la punta?
+En la esponja húmeda o en lana de latón, y vuelve a estañarla antes de guardar el soldador.

@@ -26,3 +26,17 @@ Una bandeja que se atornilla bajo la mesa para la regleta y los transformadores,
 Para conectar el portátil con un solo cable, un [hub USB-C](/blog/que-hub-usb-c-comprar).
 
 [amazon:bridas velcro cables|Ver bridas de velcro en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cómo oculto los cables de la tele?
+Con una canaleta adhesiva pintable en la pared o una funda que los agrupe hasta el mueble. En pared, la canaleta queda más limpia.
+
+### ¿Se pueden meter todos los cables en la misma funda?
+Sí, los de corriente y los de datos. Evita enrollar mucho cable sobrante de aparatos que se calientan.
+
+### ¿Es seguro poner la regleta en una bandeja bajo la mesa?
+Sí, si queda ventilada y sin papeles ni polvo acumulado alrededor.
+
+### ¿Bridas de plástico o de velcro?
+De velcro: se abren y se vuelven a usar cuando cambias algo.

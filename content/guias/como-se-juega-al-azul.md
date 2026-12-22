@@ -37,3 +37,17 @@ Cuando no quedan azulejos en la mesa:
 ## Para quién es
 
 De 2 a 4 jugadores, desde unos 8 años, unos 40 minutos. Se aprende en cinco minutos y es muy bonito en la mesa. Lo comparamos en [Azul o Splendor](/comparativas/azul-o-splendor).
+
+## Preguntas frecuentes
+
+### ¿Cuántos jugadores pueden jugar a Azul?
+De 2 a 4, a partir de unos 8 años. Con 2 jugadores se usan 5 fábricas, con 3 se usan 7 y con 4 se usan 9.
+
+### ¿Cuándo termina la partida?
+Al final de la ronda en la que alguien completa una fila horizontal de su muro.
+
+### ¿Qué puntos extra hay al final?
+2 puntos por cada fila horizontal completa, 7 por cada columna vertical completa y 10 por tener los cinco azulejos de un mismo color.
+
+### ¿Qué pasa con los azulejos que sobran?
+Van a la línea de suelo y restan puntos. Cuantos más acumules ahí, más pierdes.

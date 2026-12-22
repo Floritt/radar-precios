@@ -24,3 +24,17 @@ El farol alumbra la tienda y la mesa; la [linterna frontal](/blog/que-linterna-f
 Para el resto del equipo, [qué tienda de campaña comprar](/blog/que-tienda-de-campana-comprar).
 
 [amazon:guirnalda luces camping|Ver guirnaldas para camping en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Atrae menos mosquitos la luz cálida?
+Sí, los insectos se sienten más atraídos por la luz blanca y azulada que por la cálida.
+
+### ¿Farol de gas o LED?
+LED dentro de la tienda: no calienta ni gasta oxígeno. Un farol de gas nunca dentro de la tienda, por el riesgo de incendio y de monóxido.
+
+### ¿Cuánto dura la batería?
+Lo que indique para el modo que uses: en luz baja puede durar varias noches; a tope, muchas menos horas.
+
+### ¿Sirve para cargar el móvil?
+Los que tienen batería externa integrada, sí, aunque gastas parte de la luz.

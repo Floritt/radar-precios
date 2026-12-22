@@ -35,3 +35,17 @@ Si buscas algo más sencillo, mira [qué luces de Navidad LED comprar](/blog/luc
 [producto:calendario-adviento-lego]
 
 Un calendario de Adviento se empieza el 1 de diciembre: conviene tenerlo antes.
+
+## Preguntas frecuentes
+
+### ¿Cuándo se quita el árbol de Navidad?
+En España, lo habitual es después del Día de Reyes, el 6 de enero.
+
+### ¿Cuánto aguanta un árbol natural?
+Unas semanas si está regado y lejos de la calefacción. Si pierde muchas hojas, está pidiendo agua.
+
+### ¿Qué se hace con el árbol natural después?
+Muchos ayuntamientos lo recogen en puntos concretos para replantarlo o hacer compost. Mira en tu municipio.
+
+### ¿Y el belén?
+Se suele montar en las mismas fechas que el árbol, en el puente de diciembre, y se quita también después de Reyes.

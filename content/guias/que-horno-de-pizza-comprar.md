@@ -28,3 +28,17 @@ Uno de gas si quieres algo fácil de encender y con temperatura estable; de leñ
 Una [piedra para pizza](/blog/que-piedra-para-pizza-comprar) mejora mucho la base sin salir de casa.
 
 [amazon:termometro infrarrojos cocina|Ver termómetros de infrarrojos en Amazon]
+
+## Preguntas frecuentes
+
+### ¿A qué temperatura se hace la pizza napolitana?
+A muy alta temperatura, alrededor de 400 °C o más, en un minuto o dos. Por eso estos hornos hacen pizzas que un horno de casa no puede.
+
+### ¿Cuánto tarda en calentarse?
+Según el horno y el combustible, entre unos 15 y 30 minutos hasta que la piedra está a punto.
+
+### ¿Se puede usar en un balcón?
+Depende de las normas de tu comunidad. Los de gas y leña hacen llama y humo; pregunta antes de usarlo.
+
+### ¿Y si no tengo exterior?
+Una piedra para pizza en el horno de casa mejora mucho el resultado: lo explicamos en [qué piedra para pizza comprar](/blog/que-piedra-para-pizza-comprar).

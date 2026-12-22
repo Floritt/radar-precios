@@ -28,3 +28,17 @@ Funciona desde unos 6 años y es de los pocos juegos donde un niño puede ganar 
 ## Si te gusta
 
 Mira [qué juegos de cartas llevar de viaje](/blog/juegos-de-cartas-para-llevar-de-viaje) y la comparativa [UNO, Virus! o Dobble](/comparativas/uno-virus-o-dobble).
+
+## Preguntas frecuentes
+
+### ¿Cuántas cartas tiene el Dobble?
+55 cartas, con 8 símbolos cada una. Entre dos cartas cualesquiera siempre hay un único símbolo en común.
+
+### ¿Cuántos jugadores pueden jugar?
+De 2 a 8, a partir de unos 6 años.
+
+### ¿Por qué siempre coincide un símbolo?
+Por cómo está diseñado el mazo, basado en matemáticas. Por eso nunca hay dos símbolos comunes ni ninguno.
+
+### ¿Cuánto dura una partida?
+Unos minutos por minijuego, y se pueden encadenar varios.

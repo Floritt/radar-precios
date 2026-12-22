@@ -24,3 +24,17 @@ Uno en el bolso o la mochila y otro en el coche, en la puerta del conductor. As�
 Para el móvil bajo la lluvia o en la playa, [qué funda impermeable para móvil comprar](/blog/que-funda-impermeable-para-movil-comprar).
 
 [amazon:paraguas grande golf|Ver paraguas grandes en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Qué paraguas aguanta mejor el viento?
+Uno con varillas de fibra de vidrio y doble capa con salida de aire: se dobla con las rachas en lugar de romperse.
+
+### ¿Se puede llevar en el avión?
+En general sí, en el equipaje de mano, aunque cada aerolínea y aeropuerto pueden poner sus normas.
+
+### ¿Cómo se seca?
+Abierto, en un sitio ventilado. Guardarlo mojado en su funda hace que huela mal y se oxiden las varillas.
+
+### ¿Automático o manual?
+El automático se abre y cierra con un botón, muy cómodo al entrar y salir del coche o del metro.

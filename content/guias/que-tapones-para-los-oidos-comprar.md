@@ -31,3 +31,17 @@ Los de espuma son de pocos usos; los de silicona se lavan. Si notas molestias en
 Para dormir en el avión, también un [antifaz](/blog/que-antifaz-para-dormir-comprar) y una [almohada de viaje](/producto/trtl-almohada-viaje).
 
 [amazon:tapones conciertos filtro|Ver tapones para conciertos en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cuánto ruido reducen?
+Lo indica su valor SNR en decibelios: cuanto más alto, más aíslan. Los de espuma son los que más reducen.
+
+### ¿Se pueden reutilizar los de espuma?
+Unas pocas veces, si están limpios. Cuando pierdan forma o estén sucios, cámbialos.
+
+### ¿Sirven para el dolor de oídos en el avión?
+Los que tienen filtro para la presión ayudan a algunas personas al despegar y aterrizar.
+
+### ¿Se puede dormir con tapones todas las noches?
+Mucha gente lo hace. Mantenlos limpios y, si notas molestias o dolor, deja de usarlos y consulta.

@@ -35,3 +35,17 @@ Usar la punta correcta evita que se pase la cabeza del tornillo.
 Más en [qué caja de herramientas comprar](/blog/que-caja-de-herramientas-comprar).
 
 [amazon:destornilladores aislados electricista|Ver destornilladores aislados en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Qué diferencia hay entre Phillips y Pozidriv?
+Las dos son de estrella, pero la Pozidriv tiene unas rayas extra en la cabeza. Si usas una Phillips en un tornillo Pozidriv, resbala y estropea la cabeza.
+
+### ¿Sirven las puntas magnéticas?
+Mucho: sujetan el tornillo en la punta, sobre todo en sitios difíciles.
+
+### ¿Hay juegos para electrónica?
+Sí, de precisión, con puntas muy pequeñas para móviles, gafas o consolas.
+
+### ¿Hace falta uno aislado para electricidad?
+Para trabajos eléctricos, mejor destornilladores aislados certificados. Y siempre con la luz cortada.

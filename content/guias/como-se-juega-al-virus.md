@@ -43,3 +43,17 @@ Después roba hasta volver a tener tres cartas.
 ## Para quién es
 
 De 2 a 6 jugadores, desde unos 8 años. Partidas de unos 20 minutos, muy de reír y fastidiar a los demás. Lo comparamos en [UNO, Virus! o Dobble](/comparativas/uno-virus-o-dobble).
+
+## Preguntas frecuentes
+
+### ¿Cuántos jugadores pueden jugar a Virus?
+De 2 a 6, a partir de unos 8 años, en partidas de unos 20 minutos.
+
+### ¿Cuándo está inmunizado un órgano?
+Cuando tiene dos medicinas encima. Ya no se puede infectar ni destruir.
+
+### ¿Qué pasa si un órgano recibe dos virus?
+Se destruye y va al descarte.
+
+### ¿Qué puedo hacer en mi turno?
+Jugar una carta o descartarte de una a tres, y después robar hasta volver a tener tres.

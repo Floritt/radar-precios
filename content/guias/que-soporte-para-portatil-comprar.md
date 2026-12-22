@@ -32,3 +32,17 @@ Uno de aluminio, regulable en altura e inclinación, que no se tambalee al escri
 Más ideas en [qué regalar a alguien que teletrabaja](/blog/que-regalar-a-alguien-que-teletrabaja).
 
 [amazon:teclado raton inalambrico combo|Ver teclados y ratones inalámbricos en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Hace falta teclado y ratón aparte?
+Sí. Con el portátil elevado, escribir en su teclado es incómodo. Un teclado y un ratón externos completan el puesto.
+
+### ¿Ayuda a que no se caliente?
+Sí, los que dejan aire por debajo ayudan a refrigerar el portátil.
+
+### ¿Aguanta portátiles grandes?
+Mira el tamaño y el peso máximo. Los de 16 pulgadas o más necesitan soportes amplios y estables.
+
+### ¿Se puede llevar de viaje?
+Los plegables de aluminio pesan poco y caben en la funda del portátil.

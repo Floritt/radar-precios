@@ -32,3 +32,17 @@ Cuando un jugador echa su última carta, tiene que esperar a la siguiente coinci
 ## Para quién es
 
 De 2 a 8 jugadores, desde unos 8 años. Partidas de unos 10 minutos de risas y algún que otro manotazo. Cabe en un bolsillo: lo tienes en [juegos de cartas para llevar de viaje](/blog/juegos-de-cartas-para-llevar-de-viaje).
+
+## Preguntas frecuentes
+
+### ¿Cuántos jugadores pueden jugar?
+De 2 a 8, a partir de unos 8 años. Las partidas duran pocos minutos.
+
+### ¿Qué pasa si golpeas el montón sin motivo?
+Te llevas todas las cartas del centro, como el último en golpear.
+
+### ¿Cómo se gana?
+Cuando te quedas sin cartas sigues diciendo las palabras, y ganas si eres el primero en golpear en la siguiente coincidencia.
+
+### ¿Qué pasa si te equivocas de palabra o de gesto?
+Cuenta como fallo: te llevas el montón del centro.

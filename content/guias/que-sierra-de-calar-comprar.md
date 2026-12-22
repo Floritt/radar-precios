@@ -27,3 +27,17 @@ Una con velocidad variable, movimiento pendular para cortar más rápido en made
 Para lijar después, [qué lijadora comprar](/blog/que-lijadora-comprar).
 
 [amazon:hojas sierra calar surtido|Ver hojas de sierra en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Qué hoja usar?
+Una para cada material: de dientes grandes para cortar rápido madera, de dientes finos para un corte limpio y específica para metal o plástico.
+
+### ¿Para qué sirve el movimiento pendular?
+Para cortar más rápido en madera. Desactívalo en metal y en cortes finos o curvas cerradas.
+
+### ¿Corta en curva?
+Sí, es su gran ventaja. Para curvas cerradas, hojas estrechas y velocidad moderada.
+
+### ¿Con batería o con cable?
+Con cable para trabajos largos. Con batería si ya tienes baterías de la marca y cortas poco.

@@ -34,3 +34,17 @@ Mira junto al puerto USB-C: el símbolo de DisplayPort o de Thunderbolt indica q
 - [Soporte para portátil](/blog/que-soporte-para-portatil-comprar).
 
 [amazon:base conexion usb c doble monitor|Ver bases de conexión en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Hub o base de conexión?
+El hub es pequeño y se alimenta del portátil. La base tiene su propia fuente, más puertos y suele cargar el portátil a más potencia.
+
+### ¿Carga el portátil a través del hub?
+Si tiene entrada PD, sí, aunque el hub se queda una parte de la potencia. Usa un cargador con algo de margen.
+
+### ¿Puedo conectar dos monitores?
+Depende del portátil: algunos solo admiten una pantalla externa aunque el hub tenga dos HDMI. Míralo en la ficha de tu portátil.
+
+### ¿Es normal que se caliente?
+Que esté templado, sí, sobre todo con vídeo y carga a la vez.

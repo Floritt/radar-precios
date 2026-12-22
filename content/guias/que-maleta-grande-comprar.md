@@ -25,3 +25,17 @@ Pésala antes de salir con una [báscula para maletas](/blog/que-bascula-para-ma
 Para el equipaje de mano, [cómo elegir una maleta de cabina](/blog/como-elegir-una-maleta-de-cabina).
 
 [amazon:juego maletas rigidas|Ver juegos de maletas en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cuánto pesa una maleta grande vacía?
+Las ligeras, unos 4 o 5 kg. Cada kilo de la maleta es un kilo menos de equipaje dentro del límite.
+
+### ¿Cuánto se puede facturar?
+Depende de la aerolínea y la tarifa: muchas permiten 23 kg por maleta. Mira tu billete antes de cerrar la maleta.
+
+### ¿Policarbonato o polipropileno?
+El policarbonato es ligero y flexible, resiste golpes sin partirse. El polipropileno es aún más ligero y resistente, aunque se marca algo más.
+
+### ¿Merece la pena que sea expandible?
+Sí, para la vuelta con regalos. Pero ojo con el peso: más espacio no significa más kilos permitidos.

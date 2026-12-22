@@ -26,3 +26,17 @@ Unos de silicona transparente, que se notan poco, con buen adhesivo que no se de
 Cuando empiece a andar en casa ajena o de viaje, viene bien llevar algunos protectores en el [bolso del carrito](/blog/que-bolso-para-carrito-comprar).
 
 [amazon:protector enchufes bebe|Ver protectores de enchufe en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Desde qué edad hacen falta?
+Desde que el bebé empieza a gatear y a ponerse de pie agarrándose a los muebles.
+
+### ¿Por qué se despegan?
+Por poner el adhesivo sobre una superficie sucia o con grasa. Limpia y seca bien la esquina antes y presiona unos segundos.
+
+### ¿Dejan marca al quitarlos?
+Algunos dejan restos de adhesivo, que se quitan con alcohol. En muebles delicados, prueba primero en una zona que no se vea.
+
+### ¿Qué más hay que proteger en casa?
+Enchufes, cajones y puertas de armarios, escaleras y ventanas. Y fijar a la pared los muebles que puedan volcar.

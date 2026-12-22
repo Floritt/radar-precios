@@ -37,3 +37,17 @@ Un grupo de al menos 8 personas y alguien que haga de narrador, que no juega y d
 ## Para quién es
 
 De 8 a 18 jugadores, desde unos 10 años, unos 30 minutos. Ideal para fiestas y reuniones grandes. Más ideas en [juegos de mesa para grupos grandes](/blog/juegos-de-mesa-para-grupos-grandes).
+
+## Preguntas frecuentes
+
+### ¿Se puede jugar con menos de 8 personas?
+Se puede, pero la partida funciona mejor a partir de 8, porque con pocos jugadores se descubre enseguida quién es lobo.
+
+### ¿Quién gana?
+Los aldeanos, si eliminan a todos los hombres lobo. Los hombres lobo, si eliminan a todos los aldeanos.
+
+### ¿Qué hace la bruja?
+Tiene dos pociones para toda la partida: una para salvar a la víctima de la noche y otra para eliminar a un jugador.
+
+### ¿El narrador juega?
+No: dirige la partida y conoce todos los personajes. Conviene que sea alguien que ya haya jugado.

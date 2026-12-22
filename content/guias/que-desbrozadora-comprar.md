@@ -27,3 +27,17 @@ Una de batería con hilo para repasar bordes, rincones y alrededor de árboles e
 Para el césped, [qué cortacésped comprar](/blog/que-cortacesped-comprar). Para las hojas, [qué sopladora de hojas comprar](/blog/que-sopladora-de-hojas-comprar).
 
 [amazon:hilo desbrozadora|Ver hilo de recambio en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Hilo o cuchilla?
+Hilo para hierba y bordes, cerca de muros y árboles. Cuchilla para matorral y hierba gruesa en terrenos grandes.
+
+### ¿Qué protección necesito?
+Gafas o pantalla, protección auditiva en las de gasolina, pantalón largo y calzado cerrado. Las piedras salen disparadas.
+
+### ¿Qué hilo comprar?
+El del diámetro que admite el cabezal. Un hilo más grueso corta más, pero exige más al motor.
+
+### ¿Las de gasolina usan mezcla?
+Muchas de dos tiempos sí, gasolina con aceite en la proporción que indique el fabricante. Las de cuatro tiempos, no.

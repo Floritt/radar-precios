@@ -36,3 +36,17 @@ Un [programador de riego](/blog/que-programador-de-riego-comprar) con goteo es m
 Y si buscas un regalo para quien tiene plantas, el [ramo de LEGO](/producto/lego-botanicals-ramo) no necesita agua.
 
 [amazon:kit hierbas aromaticas cultivo|Ver kits de cultivo en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cada cuánto hay que rellenar el depósito?
+Depende de la planta, el tamaño del depósito y el calor: desde unos días en verano hasta varias semanas en invierno. El indicador te avisa.
+
+### ¿Sirven para todas las plantas?
+Para la mayoría de plantas de interior y aromáticas, sí. Para cactus y suculentas, que necesitan secarse entre riegos, no.
+
+### ¿Se pudren las raíces?
+Si el depósito está siempre lleno y la planta no lo necesita, puede pasar. Deja que se vacíe de vez en cuando.
+
+### ¿Sirven para interior?
+Sí, y es donde más se usan, sobre todo si viajas a menudo.

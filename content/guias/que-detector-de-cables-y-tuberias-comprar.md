@@ -37,3 +37,17 @@ Uno que detecte al menos tres cosas: cables con corriente, metal y madera, con p
 - [Medidor láser](/blog/merece-la-pena-un-medidor-laser) para centrar.
 
 [amazon:tacos pared ladrillo hueco|Ver tacos para pared en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Es totalmente fiable?
+No. Es una ayuda: paredes con malla metálica, humedad o mucho grosor pueden confundirlo. Úsalo junto con el sentido común.
+
+### ¿Detecta tuberías de plástico?
+Muchos no, porque buscan metal. Las tuberías de plástico, frecuentes en casas reformadas, pueden pasar desapercibidas.
+
+### ¿Hay que cortar la luz para taladrar?
+Si vas a taladrar cerca de enchufes o interruptores, es lo más seguro.
+
+### ¿Cómo se calibra?
+Apoyándolo en la pared en una zona sin nada detrás y pulsando el botón de calibrar antes de pasar.

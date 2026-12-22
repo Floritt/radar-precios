@@ -31,3 +31,17 @@ Guarda también el mando o el controlador y anota el nombre que tenían en la ap
 Cuando las saques, revisa los cables antes de enchufarlas: si alguno está pelado o con el aislante roto, no las uses.
 
 Si toca renovarlas, mira [qué luces de Navidad LED comprar](/blog/luces-de-navidad-led-como-elegir) y [luces a pilas, de enchufe, USB o solares](/comparativas/luces-de-navidad-pilas-enchufe-usb-o-solares-comparativa).
+
+## Preguntas frecuentes
+
+### ¿Dónde se guardan las luces de Navidad?
+En un sitio seco y fresco, lejos de la humedad del trastero si tiene goteras. Una caja de plástico con tapa las protege del polvo.
+
+### ¿Hay que quitar las pilas?
+Sí, en las luces a pilas: si se quedan dentro meses, pueden sulfatarse y estropear el portapilas.
+
+### ¿Cómo encuentro el tramo que falla?
+Pruébalas antes de guardarlas y apúntalo en la caja. En muchas tiras LED, si falla una parte, se apaga solo ese tramo.
+
+### ¿Dónde se tiran las luces rotas?
+En el punto limpio: son aparatos eléctricos y no van a la basura normal.

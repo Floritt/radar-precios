@@ -28,3 +28,17 @@ La sombra no sustituye a la crema: la arena refleja el sol.
 Para el día de playa, [qué nevera de playa comprar](/blog/que-nevera-de-playa-comprar) y [qué toalla de microfibra comprar](/blog/que-toalla-de-microfibra-comprar).
 
 [amazon:carpa playa|Ver carpas de playa en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Protege del sol del todo?
+No. La arena y el agua reflejan parte de la radiación, así que sigue haciendo falta crema solar aunque estés a la sombra.
+
+### ¿Qué significa UPF 50+?
+Que el tejido bloquea la gran mayoría de la radiación ultravioleta. Es la protección más alta para tejidos.
+
+### ¿Cómo se clava para que no vuele?
+Hundiéndola bien, girándola mientras la empujas e inclinándola hacia el viento. Un anclaje de rosca ayuda mucho.
+
+### ¿Qué hago si sopla mucho viento?
+Ciérrala. Con rachas fuertes una sombrilla puede salir volando y hacer daño a alguien.

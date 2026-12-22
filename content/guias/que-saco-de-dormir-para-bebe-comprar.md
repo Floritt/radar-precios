@@ -30,3 +30,17 @@ Es una medida de lo que abriga una prenda. Cuanto más alto, más abriga. Cada f
 Para saber la temperatura del cuarto, un [termómetro higrómetro](/blog/que-termometro-higrometro-comprar).
 
 [amazon:pijama manta bebe|Ver pijamas manta en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Qué TOG según la temperatura de la habitación?
+Como orientación, unos 2,5 TOG con 16 a 20 °C, 1 TOG con 20 a 24 °C y 0,5 TOG con más calor. Sigue la tabla del fabricante.
+
+### ¿Por qué saco y no manta?
+Porque no se mueve ni puede taparle la cara. Por eso se recomienda dormir sin mantas sueltas en la cuna.
+
+### ¿Cómo sé si tiene calor o frío?
+Tócale la nuca o el pecho, no las manos ni los pies, que suelen estar más fríos. Si suda, le sobra abrigo.
+
+### ¿Qué talla necesito?
+La de su edad o altura. El cuello y las sisas deben ajustar bien, para que no pueda meterse dentro del saco.

@@ -26,3 +26,17 @@ Una manual con regulación de fuerza, cuerpo metálico y que use grapas de un ti
 Para encolar, [qué pistola de cola caliente comprar](/blog/que-pistola-de-silicona-comprar).
 
 [amazon:grapas tapicero|Ver grapas en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Qué grapas usa?
+Las del tipo y medida que indique la grapadora. Antes de comprar, comprueba que son fáciles de encontrar.
+
+### ¿Sirve para madera dura?
+Con maderas duras cuesta más: una eléctrica o neumática clava mejor.
+
+### ¿Sirve para retapizar un sofá?
+Para sillas, cabeceros y cojines es perfecta. Un sofá entero lleva mucho trabajo, pero se puede.
+
+### ¿Cómo se quitan las grapas viejas?
+Con un sacagrapas de tapicero o un destornillador plano fino, con cuidado de no astillar la madera.

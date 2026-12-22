@@ -35,3 +35,17 @@ Uno de muelle de gas, que se mueve con un dedo, compatible con el anclaje VESA d
 [Hub USB-C](/blog/que-hub-usb-c-comprar) para conectar el portátil con un cable, [lámpara](/blog/que-lampara-de-escritorio-comprar) y [reposapiés](/blog/que-reposapies-para-oficina-comprar).
 
 [amazon:brazo doble monitor|Ver brazos dobles en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Cómo sé si mi monitor tiene VESA?
+Busca cuatro agujeros roscados en la parte de atrás, normalmente a 75 o 100 mm. Si no los tiene, algunos modelos admiten un adaptador.
+
+### ¿Se puede poner en una mesa de cristal?
+No es recomendable: la abrazadera concentra mucha fuerza en un punto. Mejor en madera maciza o un tablero grueso.
+
+### ¿A qué altura debe quedar el monitor?
+Con el borde de arriba a la altura de los ojos o un poco por debajo, y a una distancia de un brazo más o menos.
+
+### ¿Aguanta un monitor curvo o grande?
+Solo si su peso y su tamaño entran en el rango del brazo. Los monitores grandes y curvos suelen necesitar brazos más robustos.

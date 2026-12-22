@@ -34,3 +34,17 @@ Una eau de parfum lleva más concentración de esencia que una eau de toilette, 
 [producto:dior-sauvage]
 
 Mira también [cómo elegir un perfume para regalar](/blog/perfume-para-regalar-como-acertar).
+
+## Preguntas frecuentes
+
+### ¿Dura más un eau de parfum que un eau de toilette?
+Normalmente sí, porque tiene más concentración de perfume. Lo comparamos en [eau de toilette, eau de parfum o colonia](/comparativas/eau-de-toilette-eau-de-parfum-o-colonia-comparativa).
+
+### ¿Dónde se guarda el perfume?
+Lejos de la luz, el calor y la humedad: mejor en el dormitorio que en el baño.
+
+### ¿Caduca un perfume?
+Con los años puede cambiar el olor, sobre todo si le da la luz o el calor. Si huele a rancio o ácido, se ha estropeado.
+
+### ¿Por qué dejo de oler mi perfume?
+Por la fatiga olfativa: tu nariz se acostumbra y deja de notarlo, aunque los demás sí lo huelan. No te eches más por eso.

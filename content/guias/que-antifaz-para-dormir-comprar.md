@@ -27,3 +27,17 @@ Uno con forma de contorno 3D, que deja hueco para los ojos y no presiona las pes
 Más ideas en [qué regalar a alguien que viaja mucho](/blog/que-regalar-a-alguien-que-viaja-mucho).
 
 [amazon:antifaz seda|Ver antifaces de seda en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Qué antifaz tapa mejor la luz?
+Uno con forma 3D o contorneado, que se ajusta alrededor de los ojos y la nariz sin dejar rendijas.
+
+### ¿Seda o algodón?
+La seda es muy suave y fresca, buena si tienes la piel sensible. El algodón es más barato y fácil de lavar.
+
+### ¿Molesta con pestañas postizas o maquillaje?
+Los de forma 3D dejan hueco para los ojos y no rozan las pestañas.
+
+### ¿Se puede lavar?
+La mayoría, a mano o en la lavadora en una bolsa de lavado. Mira la etiqueta.

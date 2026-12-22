@@ -24,3 +24,17 @@ Las hojas trituradas son un buen material para el compost: mira [qué compostera
 Para el resto del jardín, [qué desbrozadora comprar](/blog/que-desbrozadora-comprar).
 
 [amazon:recogedor hojas manos|Ver recogedores de hojas en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Se puede usar a cualquier hora?
+Las ordenanzas de ruido de muchos municipios limitan los horarios. Evita las primeras horas de la mañana y la noche.
+
+### ¿Para qué sirve la función de aspirar y triturar?
+Recoge las hojas y las pica, de forma que ocupan mucho menos en la bolsa o el compost.
+
+### ¿Funciona con hojas mojadas?
+Cuesta más: las hojas mojadas pesan y se pegan al suelo. Mejor con hojas secas.
+
+### ¿Batería o gasolina?
+Batería para jardines pequeños y medianos, porque es ligera y menos ruidosa. Gasolina para terrenos grandes.

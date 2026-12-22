@@ -31,3 +31,17 @@ Se monta una torre con los bloques de madera en pisos de tres, cruzando cada pis
 ## Para quién es
 
 Desde unos 6 años, para dos o más jugadores. Es el juego perfecto para cuando hay niños y adultos juntos. Más ideas en [qué juego de mesa regalar según la edad](/blog/que-juego-de-mesa-regalar-segun-la-edad).
+
+## Preguntas frecuentes
+
+### ¿Cuántos bloques tiene el Jenga?
+54 bloques, que forman una torre de 18 pisos de tres.
+
+### ¿Quién pierde?
+Quien hace caer la torre, o cualquier bloque que no sea el que está sacando.
+
+### ¿Se puede jugar solo?
+Sí, intentando batir tu récord de pisos.
+
+### ¿Hay variantes?
+Muchas: bloques con números y retos, o con colores que decides con un dado. Basta con escribir en los bloques.

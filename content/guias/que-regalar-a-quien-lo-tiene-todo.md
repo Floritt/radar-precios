@@ -44,3 +44,17 @@ Para ver al perro cuando se queda solo, hablarle y lanzarle premios. Algunas fun
 - Una experiencia: una cena, un concierto o una escapada.
 - Un juego de mesa para jugar en familia. Tienes ideas en [juegos de mesa para grupos grandes](/blog/juegos-de-mesa-para-grupos-grandes).
 - Un perfume, si conoces sus gustos. Lee antes [cómo acertar al regalar perfume](/blog/perfume-para-regalar-como-acertar).
+
+## Preguntas frecuentes
+
+### ¿Qué regalar a alguien que lo tiene todo?
+Una experiencia, como una cena, una escapada o una actividad, o una versión mejor de algo que usa cada día.
+
+### ¿Y algo personalizado?
+Un álbum de fotos, una lámina con un lugar especial o un objeto grabado. Lo valoran más que algo caro.
+
+### ¿Un regalo útil?
+Algo que no se compraría: una buena toalla, un vaso térmico o unas zapatillas de casa de calidad.
+
+### ¿Y si es para compartir?
+Un juego de mesa o una experiencia para dos.

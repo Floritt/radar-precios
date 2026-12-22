@@ -41,3 +41,17 @@ Si sale un 7, nadie cobra. Quien tenga más de 7 cartas descarta la mitad. El ju
 ## Para quién es
 
 De 3 a 4 jugadores (hay ampliación para 5 y 6), desde unos 10 años, partidas de una hora o algo más. ¿Dudas con otro? Lee [Catan o Carcassonne](/comparativas/catan-o-carcassonne).
+
+## Preguntas frecuentes
+
+### ¿Cuántos puntos hacen falta para ganar?
+10 puntos de victoria, en tu turno.
+
+### ¿Qué pasa cuando sale un 7?
+No produce nada. Quien tenga más de 7 cartas descarta la mitad y el jugador que ha tirado mueve el ladrón y roba una carta.
+
+### ¿Se puede jugar con 2 jugadores?
+El juego básico es para 3 o 4. Con la ampliación se juega con 5 o 6, y hay variantes no oficiales para 2.
+
+### ¿Cómo se comercia con la banca?
+4 cartas iguales por 1 de otro tipo. Con un puerto, 3 por 1 o 2 por 1 del recurso del puerto.

@@ -27,3 +27,17 @@ Los mecánicos tienen muchos fans por su tacto, pero suelen ser bastante más ru
 Con un reposamuñecas o una [alfombrilla de escritorio](/blog/que-alfombrilla-de-escritorio-comprar) grande irás más cómodo. Y un [ratón vertical](/blog/que-raton-vertical-comprar) a juego.
 
 [amazon:teclado raton silencioso combo|Ver combos silenciosos en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Por qué es importante la distribución española?
+Porque trae la ñ y los acentos en su sitio. Con un teclado en otra distribución, las teclas no coinciden con lo que escribes.
+
+### ¿Se puede usar con el ordenador y la tablet a la vez?
+Los multidispositivo se emparejan con varios aparatos y cambias con una tecla.
+
+### ¿Silencioso o mecánico?
+El silencioso de teclas bajas apenas se oye en videollamadas. El mecánico tiene mejor tacto para muchos, pero suena más.
+
+### ¿Pilas o recargable?
+Los recargables evitan comprar pilas. Muchos con pilas duran meses o años con las mismas.

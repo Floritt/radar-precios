@@ -43,3 +43,17 @@ Comprueba las medidas que admite su aerolínea habitual antes de comprarla. Tien
 
 - Pregunta qué móvil tiene: el localizador de Apple solo funciona con iPhone.
 - Si es para Navidad, mira [cuándo comprar los regalos para que lleguen a tiempo](/blog/cuando-comprar-regalos-para-que-lleguen-a-tiempo).
+
+## Preguntas frecuentes
+
+### ¿Qué regalo cabe en la maleta de cabina?
+Unos auriculares con cancelación de ruido, una batería externa, un adaptador universal o unos cubos organizadores.
+
+### ¿Se puede llevar un localizador en la maleta facturada?
+Sí, los localizadores pequeños como el AirTag se pueden llevar dentro de la maleta facturada.
+
+### ¿Y un adaptador de enchufe?
+Uno universal sirve en casi todos los países. Recuerda que no cambia el voltaje: vale para móviles y portátiles, no para secadores que no admitan otro voltaje.
+
+### ¿Algo para vuelos largos?
+Una almohada de viaje, un antifaz y tapones para los oídos.

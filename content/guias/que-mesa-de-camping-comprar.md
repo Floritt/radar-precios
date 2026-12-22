@@ -24,3 +24,17 @@ Una de aluminio, ligera y que no se oxida, enrollable si quieres que ocupe muy p
 - [Farol](/blog/que-farol-de-camping-comprar).
 
 [amazon:mantel picnic impermeable|Ver mantas de picnic en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Aluminio o madera?
+El aluminio pesa poco y no se oxida. La madera es más bonita, pero pesa más y necesita cuidados.
+
+### ¿Qué altura elegir?
+La de tus sillas de camping: con sillas bajas, mesa baja. Las de patas regulables valen para las dos.
+
+### ¿Es estable una mesa enrollable?
+Para comer y cocinar, sí. Para apoyar cosas pesadas o en terreno irregular, mejor una plegable tipo maleta con patas regulables.
+
+### ¿Aguanta el viento?
+Las ligeras pueden volcar con rachas fuertes. Pon peso abajo o guarda lo que haya encima.

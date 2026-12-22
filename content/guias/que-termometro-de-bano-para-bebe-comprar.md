@@ -25,3 +25,17 @@ Uno digital con pantalla grande y un aviso de color o de luz si el agua está de
 Para la habitación, un [termómetro higrómetro](/blog/que-termometro-higrometro-comprar) te dice si hace frío o calor.
 
 [amazon:bañera plegable bebe|Ver bañeras plegables en Amazon]
+
+## Preguntas frecuentes
+
+### ¿A qué temperatura debe estar el baño del bebé?
+Entre unos 36 y 37 °C, templado. Mide siempre antes de meterlo.
+
+### ¿Y si no tengo termómetro?
+Prueba el agua con el codo o la parte interior de la muñeca: debe notarse templada, nunca caliente.
+
+### ¿Sustituye a vigilar al bebé?
+No. Nunca dejes a un bebé solo en la bañera, ni un momento, aunque haya poca agua.
+
+### ¿Son fiables los de juguete?
+Los digitales con pantalla dan la temperatura exacta. Los que solo cambian de color dan una idea aproximada.

@@ -25,3 +25,17 @@ Una con temperatura regulable, dos niveles de caudal y varias boquillas: plana p
 Para lijar después de decapar, [qué lijadora comprar](/blog/que-lijadora-comprar).
 
 [amazon:rasqueta decapar|Ver rasquetas en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Para qué sirve una pistola de calor?
+Para decapar pintura y barniz, despegar adhesivos y vinilos, moldear plástico, encoger funda termorretráctil y descongelar tuberías con cuidado.
+
+### ¿Qué temperatura usar?
+Empieza baja y sube poco a poco. Para despegar adhesivos basta poca; para decapar pintura hace falta más.
+
+### ¿Es peligrosa con pinturas antiguas?
+Algunas pinturas antiguas llevan plomo. Ventila bien, protégete y no la uses a temperaturas muy altas sobre ellas.
+
+### ¿Se puede usar como secador de pelo?
+No. Calienta muchísimo más que un secador y puede quemar.

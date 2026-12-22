@@ -36,3 +36,17 @@ Una con doble techo y buena columna de agua para la lluvia, con una plaza más d
 Antes de acampar, infórmate de dónde está permitido: la acampada libre está limitada o prohibida en muchas zonas.
 
 [amazon:martillo piquetas camping|Ver piquetas y martillos en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Qué es la columna de agua?
+La medida de lo impermeable que es la tela, en milímetros. A partir de unos 1.500 a 3.000 mm aguanta bien la lluvia normal.
+
+### ¿Cuántas plazas necesito?
+Una más de las personas que vais, para dejar las mochilas dentro sin ir apretados.
+
+### ¿Se puede guardar mojada?
+No: le saldría moho. Si la recoges mojada, extiéndela en casa hasta que se seque del todo.
+
+### ¿Es difícil de montar?
+Las de iglú y las instantáneas, poco. Practica en casa antes del viaje para no aprenderlo de noche o con lluvia.

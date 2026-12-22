@@ -34,3 +34,17 @@ El programador abre el grifo; el reparto del agua lo hacen los tubos y goteros. 
 ## Para macetas sueltas
 
 Mira [qué macetas de autorriego comprar](/blog/que-macetas-de-autorriego-comprar).
+
+## Preguntas frecuentes
+
+### ¿Funciona con poca presión de agua?
+La mayoría funcionan con la presión normal de casa. Algunos necesitan una presión mínima: míralo en la ficha.
+
+### ¿Qué pasa en invierno?
+Si hiela, quítalo del grifo y guárdalo dentro: el agua congelada puede romperlo.
+
+### ¿Cuánto duran las pilas?
+Una temporada de riego en muchos modelos. Cámbialas al empezar la primavera para no llevarte sorpresas.
+
+### ¿Se puede controlar desde el móvil?
+Los que tienen app, sí, a veces con un concentrador wifi aparte.

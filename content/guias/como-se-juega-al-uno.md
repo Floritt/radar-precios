@@ -34,3 +34,17 @@ Quien gana la mano suma los puntos de las cartas que les quedan a los demás: lo
 Desde unos 7 años, de 2 a 10 jugadores. Se aprende en un minuto, por eso sigue siendo el juego de cartas más vendido.
 
 Lo comparamos con otros en [UNO, Virus! o Dobble](/comparativas/uno-virus-o-dobble).
+
+## Preguntas frecuentes
+
+### ¿Se pueden acumular los roba dos?
+Según las reglas oficiales, no: el siguiente jugador roba y pierde el turno. Acumularlos es una regla de casa muy extendida.
+
+### ¿Qué pasa si no digo UNO?
+Si alguien te pilla antes de que el siguiente juegue, robas dos cartas.
+
+### ¿Cuándo se puede echar un roba cuatro?
+Solo cuando no tienes ninguna carta del color de la mesa. Si alguien sospecha, puede retarte.
+
+### ¿Cómo se gana la partida?
+Quien se queda sin cartas suma los puntos de las cartas de los demás. El primero que llega a 500 puntos gana.

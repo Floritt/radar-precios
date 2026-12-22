@@ -29,3 +29,17 @@ Mirar qué recoge cada uno. Si ves que alguien va a por sashimi, quizá te conve
 ## Para quién es
 
 De 2 a 5 jugadores, desde unos 8 años, unos 15 minutos. Cabe en el bolsillo y es muy fácil de enseñar. Aparece en [juegos de cartas para llevar de viaje](/blog/juegos-de-cartas-para-llevar-de-viaje).
+
+## Preguntas frecuentes
+
+### ¿Cuántas rondas tiene Sushi Go?
+Tres rondas. Al final de cada una se puntúan los platos, menos los pudines, que se cuentan al final de la partida.
+
+### ¿Cómo puntúan los pudines?
+Al final, quien tenga más gana 6 puntos y quien tenga menos pierde 6. Con 2 jugadores no se resta.
+
+### ¿Para qué sirve el wasabi?
+Triplica el valor del siguiente nigiri que pongas encima.
+
+### ¿Cuántos jugadores pueden jugar?
+De 2 a 5, a partir de unos 8 años, en partidas de unos 15 minutos.

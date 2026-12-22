@@ -24,3 +24,17 @@ Para muchas horas de llamadas, los de diadema con brazo suenan mejor para quien 
 Para grabar voz, mejor un [micrófono USB](/blog/que-microfono-usb-comprar).
 
 [amazon:auriculares usb oficina|Ver auriculares USB de oficina en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Con cable o inalámbricos?
+Con cable no se quedan sin batería y no tienen retraso. Los inalámbricos dan libertad para moverte, mejor si se conectan al ordenador y al móvil a la vez.
+
+### ¿Funcionan con el móvil?
+Los Bluetooth, sí. Los de USB, con un adaptador USB-C si el móvil lo admite.
+
+### ¿Por qué me oyen mal?
+Puede ser el micrófono lejos de la boca, el ruido de fondo o que el ordenador use otro micrófono. Revisa en los ajustes de la reunión cuál está seleccionado.
+
+### ¿Se pueden llevar muchas horas?
+Los de diadema ligeros y con almohadillas acolchadas, sí. Si te molestan las orejas, mejor almohadillas que las rodeen.

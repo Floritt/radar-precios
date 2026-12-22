@@ -39,3 +39,17 @@ Un clásico de caucho natural. Ojo al lavarla: no se sumerge.
 ## Si es para el recién nacido
 
 Mira [qué regalar a un bebé recién nacido](/blog/que-regalar-a-un-bebe). Y si llega antes de Navidad, [cuándo comprar los regalos para que lleguen a tiempo](/blog/cuando-comprar-regalos-para-que-lleguen-a-tiempo).
+
+## Preguntas frecuentes
+
+### ¿Qué regalar a unos padres que ya tienen de todo?
+Algo que les ahorre tiempo: comida casera para congelar, unas horas de canguro o una limpieza de casa.
+
+### ¿Es buena idea regalar ropa?
+Sí, pero en tallas más grandes, como de 3 a 6 meses o más: de las primeras tallas suelen tener de sobra y se les quedan pequeñas enseguida.
+
+### ¿Qué no conviene regalar?
+Cosas que eligen ellos, como la silla de coche o el carrito, salvo que te lo pidan. Y peluches grandes para la cuna: la cuna debe estar libre de peluches, almohadas y mantas sueltas.
+
+### ¿Y un vigilabebés?
+Es de los regalos más útiles. Pregunta antes si ya tienen uno.

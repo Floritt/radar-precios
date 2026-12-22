@@ -33,3 +33,17 @@ Uno de cartucho con válvula, que se puede desenroscar sin vaciar el gas, con en
 Para guardar la comida fresca, [qué nevera de playa comprar](/blog/que-nevera-de-playa-comprar).
 
 [amazon:cartucho gas camping valvula|Ver cartuchos de gas en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Se puede usar dentro de la tienda?
+No. Hay riesgo de incendio y de acumular monóxido de carbono. Cocina fuera, protegido del viento.
+
+### ¿Funciona con frío?
+El butano puro falla con frío. Para montaña y temperaturas bajas, cartuchos de mezcla de butano y propano.
+
+### ¿Qué cartucho usa?
+Los de rosca con válvula se pueden desenroscar sin vaciarlos. Los perforables tienen que quedarse puestos hasta acabarlos.
+
+### ¿Se pueden llevar cartuchos en el avión?
+No, ni en cabina ni facturados. Cómpralos en destino.

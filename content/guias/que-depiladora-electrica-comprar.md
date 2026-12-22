@@ -27,3 +27,17 @@ Una inalámbrica que se pueda usar en seco y en la ducha, porque con agua tibia 
 Más ideas de regalo en [regalos de cuidado personal](/blog/regalos-de-cuidado-personal).
 
 [amazon:guante exfoliante|Ver guantes exfoliantes en Amazon]
+
+## Preguntas frecuentes
+
+### ¿Duele mucho?
+Las primeras veces es cuando más se nota. Con el tiempo y usándola en la ducha con agua tibia molesta bastante menos.
+
+### ¿Cuánto dura la depilación?
+Varias semanas, porque arranca el pelo de raíz. El tiempo cambia de una persona a otra.
+
+### ¿Cómo evito los pelos enquistados?
+Exfoliando la piel unos días después y manteniéndola hidratada.
+
+### ¿Se puede usar en zonas sensibles?
+Con el cabezal o el accesorio que traen para esas zonas y con cuidado.

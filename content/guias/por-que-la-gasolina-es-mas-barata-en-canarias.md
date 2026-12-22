@@ -8,7 +8,7 @@ Porque en Canarias no se pagan el IVA ni el impuesto especial de hidrocarburos q
 
 ## Cuánto pesan esos impuestos en la península
 
-En la península y Baleares, con los precios del 2 de diciembre de 2026, el impuesto de hidrocarburos y el IVA sumaban casi la mitad del precio de la gasolina 95. Tienes las cuentas en [cuántos impuestos tiene la gasolina](/blog/cuantos-impuestos-tiene-la-gasolina). Sin esa carga, el precio de partida es mucho más bajo.
+En la península y Baleares, el impuesto de hidrocarburos y el IVA suman hoy el [dato:impuestospc:g95] del precio de la gasolina 95, y eso con la rebaja de impuestos de 2026; sin ella, serían casi la mitad. Las rebajas de 2026 no se aplican en Canarias, Ceuta y Melilla, porque allí no se cobra el impuesto estatal. Tienes las cuentas en [cuántos impuestos tiene la gasolina](/blog/cuantos-impuestos-tiene-la-gasolina). Sin esa carga, el precio de partida es mucho más bajo.
 
 ## Por qué los comparamos aparte
 
@@ -26,3 +26,17 @@ Que la media sea baja no quiere decir que todas las gasolineras cobren lo mismo.
 ## ¿Y Baleares?
 
 Baleares paga los mismos impuestos que la península. Sus precios pueden quedar por encima de la media por el coste de llevar el combustible a las islas. Lo ves en la tabla de arriba.
+
+## Preguntas frecuentes
+
+### ¿Cuánto más barata es la gasolina en Canarias?
+Depende del día y de la isla. Compara la media de [Las Palmas](/gasolina/las-palmas) y [Santa Cruz de Tenerife](/gasolina/santa-cruz-de-tenerife) con la del resto de provincias en la tabla de arriba.
+
+### ¿Qué impuesto pagan los carburantes en Canarias?
+Un impuesto propio de Canarias sobre los combustibles derivados del petróleo, más bajo, en lugar del impuesto estatal de hidrocarburos. Tampoco pagan el IVA.
+
+### ¿Y en Ceuta y Melilla?
+También tienen impuestos propios en lugar del IVA y del impuesto de hidrocarburos estatal. Por eso salen aparte en nuestras listas.
+
+### ¿Afectan a Canarias las rebajas de impuestos de 2026?
+No. Las rebajas del impuesto sobre hidrocarburos de 2026 solo cambian el precio en la península y Baleares, donde se cobra ese impuesto.

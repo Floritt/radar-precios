@@ -26,3 +26,17 @@ Es menos habitual, porque la manguera de diésel suele ser más ancha que la boc
 - Mira la etiqueta de la tapa del depósito y la del surtidor: círculo para gasolina y cuadrado para diésel. Lo explicamos en [qué significa E5, E10 y B7](/blog/que-significa-e5-e10-y-b7-en-la-gasolinera).
 - Si conduces un coche que no es el tuyo, pregunta antes qué combustible lleva.
 - Si un tapón no encaja con la manguera, para y comprueba.
+
+## Preguntas frecuentes
+
+### ¿Cubre el seguro echar el combustible equivocado?
+Muchas pólizas con asistencia en carretera cubren el traslado o el vaciado del depósito. Revisa las condiciones de la tuya antes de pagarlo tú.
+
+### ¿Cuánto cuesta vaciar el depósito?
+Depende de la zona y de si hay que limpiar también el circuito. Si lo pagas tú, pide antes el precio cerrado.
+
+### ¿Pasa algo si solo eché un poco?
+Aunque sea poca cantidad, lo prudente es no arrancar y consultar con la asistencia o un taller: ellos te dirán si hay que vaciar.
+
+### ¿Y si eché AdBlue en el depósito del gasóleo?
+No arranques: el AdBlue en el circuito de combustible puede causar averías graves. Llama a la asistencia para que lo vacíen.

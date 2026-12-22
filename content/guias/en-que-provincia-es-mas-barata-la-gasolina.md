@@ -25,3 +25,21 @@ Allí los carburantes pagan menos impuestos que en la península y Baleares, as�
 La diferencia entre provincias es pequeña comparada con la que hay entre gasolineras de una misma ciudad, que puede pasar de 40 céntimos. Lo explicamos en [cuánto cambia el precio de una gasolinera a otra](/blog/cuanto-cambia-el-precio-de-una-gasolinera-a-otra).
 
 Para ver las de tu zona, busca tu municipio o código postal en [Gasolina](/gasolina). La tabla de arriba se actualiza sola cada día.
+
+## Cómo ha cambiado durante el año
+
+Cada provincia tiene su página con la media de cada mes de 2026, su día más caro y más barato y sus municipios más baratos. En el [histórico por meses](/gasolina/historico) ves también qué provincias fueron las más baratas cada mes.
+
+## Preguntas frecuentes
+
+### ¿Cuál es la provincia más barata para repostar hoy?
+La primera de la tabla de arriba, que se actualiza cada día con los precios del Ministerio. Canarias, Ceuta y Melilla salen marcadas porque pagan otros impuestos.
+
+### ¿Por qué Baleares es tan cara?
+Paga los mismos impuestos que la península, pero llevar el combustible a las islas cuesta más.
+
+### ¿Compensa ir a otra provincia a repostar?
+Casi nunca a propósito: la diferencia entre provincias es de pocos céntimos por litro y el viaje gasta parte de lo que ahorras. Si te pilla de camino, sí puede compensar.
+
+### ¿Y dentro de mi provincia?
+Ahí está la diferencia grande. En la página de cada provincia salen los municipios más baratos y los más caros, y en la de cada municipio, todas sus gasolineras por precio.

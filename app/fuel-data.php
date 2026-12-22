@@ -510,6 +510,60 @@ function fuel_station_label(array $s, bool $withMuni = true): string
     return $s['name'] . ($street !== '' ? ', ' . $street : '') . ($withMuni && !empty($s['muni_name']) ? ' (' . $s['muni_name'] . ')' : '');
 }
 
+/**
+ * Datos de gasolina dentro de un texto, calculados al mostrarlo, para que los artículos no se queden viejos:
+ * [dato:fecha] «22 de diciembre» (último día con precios), [dato:media:g95] «1,433 €/l», [dato:provincia:28:diesel],
+ * [dato:deposito:50:g95] «71,65 €», [dato:viaje:621:6:g95] «53,30 €». Con «:redondo» al final, en euros sin decimales.
+ */
+function fuel_inline(string $text): string
+{
+    if (!str_contains($text, '[dato:')) {
+        return $text;
+    }
+    static $avg = [];
+    $day = fuel_enabled() ? fuel_last_day() : '';
+    $price = function (int $pid, string $f) use (&$avg, $day): ?float {
+        $f = fuel_key($f);
+        return $avg["$pid-$f"] ??= ($day !== '' ? fuel_avg_on($pid, $f, $day) : null);
+    };
+    $eur = fn (float $v, bool $round) => $round ? number_format(round($v), 0, ',', '.') . ' euros' : number_format($v, 2, ',', '.') . ' €';
+    return preg_replace_callback('/\[dato:([a-z]+)((?::[a-z0-9.]+){0,4})\]/', function ($m) use ($price, $eur, $day) {
+        $args = $m[2] === '' ? [] : explode(':', substr($m[2], 1));
+        $round = end($args) === 'redondo';
+        if ($round) {
+            array_pop($args);
+        }
+        switch ($m[1]) {
+            case 'fecha':
+                return $day !== '' ? fuel_day_text($day) : 'hoy';
+            case 'media':
+                $p = $price(0, $args[0] ?? 'g95');
+                return $p !== null ? fuel_money($p) : '';
+            case 'provincia':
+                $p = $price((int) ($args[0] ?? 0), $args[1] ?? 'g95');
+                return $p !== null ? fuel_money($p) : '';
+            case 'deposito':
+                $p = $price(0, $args[1] ?? 'g95');
+                return $p !== null ? $eur((float) ($args[0] ?? 50) * $p, $round) : '';
+            case 'viaje':
+                $p = $price(0, $args[2] ?? 'g95');
+                return $p !== null ? $eur((float) ($args[0] ?? 100) * (float) ($args[1] ?? 6) / 100 * $p, $round) : '';
+            case 'impuestos':
+            case 'impuestospc':
+                // Impuestos de un litro con la media de hoy de la península y Baleares: «52 céntimos» o «36 %».
+                static $tax = null;
+                $tax ??= fuel_widget_data('impuestos') ?? ['rows' => []];
+                foreach ($tax['rows'] as $r) {
+                    if ($r['fuel'] === fuel_key($args[0] ?? 'g95')) {
+                        return $m[1] === 'impuestos' ? (int) round($r['taxes'] * 100) . ' céntimos' : (int) round($r['taxes'] / $r['price'] * 100) . ' %';
+                    }
+                }
+                return '';
+        }
+        return '';
+    }, $text) ?? $text;
+}
+
 /** «a 300 m» o «a 2,4 km». */
 function fuel_km_text(float $km): string
 {

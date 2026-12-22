@@ -27,3 +27,17 @@ En una vía urbana o una carretera tranquila, puedes ir a pie si es seguro. Pide
 
 - No apures la reserva: lo explicamos en [cuántos kilómetros se pueden hacer en reserva](/blog/cuantos-kilometros-se-pueden-hacer-en-reserva).
 - En viajes largos, mira antes dónde repostar. Te ayuda nuestra tabla de cada ruta, como la de [Madrid a Barcelona](/blog/cuanto-cuesta-ir-de-madrid-a-barcelona-en-coche).
+
+## Preguntas frecuentes
+
+### ¿Cubre el seguro quedarse sin gasolina?
+Muchas pólizas incluyen la asistencia en carretera también por falta de combustible, y algunas te lo llevan hasta el coche. Mira las condiciones de la tuya; el teléfono suele estar en la tarjeta del seguro.
+
+### ¿Dónde se pone la baliza V16?
+En el techo del coche, sacando el brazo por la ventanilla, sin bajar. Desde el 1 de enero de 2026 es la señal obligatoria en lugar de los triángulos.
+
+### ¿Puedo llevar gasolina en una garrafa en el coche?
+Solo en un bidón homologado para combustible y en poca cantidad. No uses garrafas de agua ni botellas.
+
+### ¿Arranca un diésel después de quedarse sin combustible?
+A veces cuesta, porque puede entrar aire en el circuito. Si no arranca después de echar combustible, no insistas y llama a la asistencia.

@@ -29,3 +29,17 @@ También pesa mucho el momento del año: la gasolina 95 pasó de 1,43 €/l de m
 1. Busca tu municipio o código postal en [Gasolina](/gasolina) y mira cuáles son las más baratas cerca de ti.
 2. Crea un [aviso](/gasolina/avisos) para que te escribamos cuando alguna gasolinera de tu zona baje del precio que quieras.
 3. Reposta cuando te avisemos, sea el día que sea.
+
+## Preguntas frecuentes
+
+### ¿Es más barata la gasolina el fin de semana?
+No de forma que lo vayas a notar: la diferencia entre días es de décimas de céntimo. Según la provincia, el domingo sale algo más barato o algo más caro.
+
+### ¿Qué día es más barato en mi provincia?
+Cada página de provincia tiene su propia tabla de qué día sale más barato, calculada con sus precios. Búscala en [Gasolina](/gasolina).
+
+### ¿Cambian los precios antes de un puente?
+Cada gasolinera decide sus precios. Para ahorrar, lo que funciona es comparar gasolineras antes de salir, no esperar a un día concreto.
+
+### ¿Y la hora del día?
+Tampoco importa: lo explicamos en [¿es mejor echar gasolina por la mañana?](/blog/es-mejor-echar-gasolina-por-la-manana).

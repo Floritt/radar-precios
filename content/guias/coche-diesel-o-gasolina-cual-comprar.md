@@ -11,7 +11,7 @@ Para la mayoría de conductores, un gasolina o un híbrido. El diésel solo comp
 - **Kilómetros al año.** El diésel gasta menos litros, pero el coche suele costar más. Esa diferencia solo se recupera con muchos kilómetros.
 - **Tipo de trayectos.** Los diésel modernos llevan filtro de partículas, que necesita trayectos largos para limpiarse. Si haces casi todo por ciudad, puede dar problemas.
 - **La etiqueta ambiental.** Un diésel nuevo lleva etiqueta C, igual que un gasolina; un híbrido lleva ECO, con menos restricciones en las zonas de bajas emisiones. Lo explicamos en [qué etiqueta de la DGT tiene mi coche](/blog/que-etiqueta-dgt-tiene-mi-coche).
-- **El precio del combustible.** A 2 de diciembre de 2026, el diésel costaba 23 céntimos más por litro que la gasolina 95.
+- **El precio del combustible.** Hoy, [dato:fecha], el diésel cuesta [dato:media:diesel] de media y la gasolina 95, [dato:media:g95].
 
 [gasolina:hoy]
 
@@ -22,9 +22,32 @@ Para la mayoría de conductores, un gasolina o un híbrido. El diésel solo comp
 3. Multiplica por los kilómetros que haces al año y divide entre 100.
 4. Compara esa diferencia con lo que cuesta de más el coche.
 
-Ejemplo con precios del 2 de diciembre: un gasolina de 6 litros cada 100 km sale a 8,85 € y un diésel de 5 litros, a 8,54 €. Son 31 céntimos cada 100 km: con 20.000 km al año, unos 63 euros. Con esa diferencia tardarías muchos años en recuperar lo que suele costar de más un diésel.
+Ejemplo con el precio de hoy: un gasolina que gaste 6 litros cada 100 km sale a [dato:viaje:100:6:g95] cada 100 km, y un diésel que gaste 5 litros, a [dato:viaje:100:5:diesel]. Con 20.000 km al año son unos [dato:viaje:20000:6:g95:redondo] de gasolina frente a [dato:viaje:20000:5:diesel:redondo] de gasóleo. Con diferencias así se tarda muchos años en recuperar lo que suele costar de más un diésel, si es que se recupera.
 
 ## Y además
 
 - El diésel nuevo necesita AdBlue: te contamos qué es en [qué es el AdBlue](/blog/que-es-el-adblue).
 - Lee también [si está más caro el diésel que la gasolina](/blog/es-mas-caro-el-diesel-que-la-gasolina).
+
+## Qué te conviene según tu uso
+
+| Tu uso | Lo más razonable |
+|---|---|
+| Ciudad y trayectos cortos | Gasolina o híbrido |
+| Uso mixto, sin muchos kilómetros al año | Gasolina o híbrido |
+| Muchos kilómetros al año por autovía | El diésel puede compensar: haz la cuenta |
+| Entras a menudo en zonas de bajas emisiones | Híbrido (etiqueta ECO) o eléctrico |
+
+## Preguntas frecuentes
+
+### ¿A partir de cuántos kilómetros compensa un diésel?
+No hay una cifra fija: depende de cuánto más cueste el diésel que compares y de la diferencia de precio del combustible. Con los precios de 2026, con el gasóleo casi siempre más caro que la gasolina, la ventaja por kilómetro es pequeña y hacen falta muchos kilómetros al año para recuperar la diferencia. Haz la cuenta de arriba con los dos modelos que te interesan.
+
+### ¿Qué pasa si un diésel hace solo trayectos cortos?
+El filtro de partículas necesita trayectos largos a velocidad constante para limpiarse. Si casi nunca los hace, se puede saturar, encender un testigo y acabar en el taller.
+
+### ¿Qué etiqueta de la DGT lleva un diésel?
+La C si es de septiembre de 2015 en adelante, en general; la B si es de 2006 en adelante, y ninguna si es anterior. Un híbrido lleva la ECO. Lo explicamos en [qué etiqueta de la DGT tiene mi coche](/blog/que-etiqueta-dgt-tiene-mi-coche).
+
+### ¿Gasta menos un diésel?
+En litros, sí: un motor diésel suele gastar menos litros cada 100 km que uno de gasolina parecido. Pero en 2026 el litro de gasóleo ha costado más, así que lo que cuenta es lo que pagas por kilómetro.

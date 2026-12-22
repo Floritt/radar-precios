@@ -4,7 +4,7 @@ seo_title: Gasolina 95 o 98, cuál echar
 type: blog
 excerpt: La que indique el fabricante de tu coche. Si admite 95, la 98 cuesta unos 20 céntimos más por litro sin una ventaja que se note en el día a día.
 ---
-Echa la que indique el fabricante de tu coche. Si tu coche admite gasolina 95, la 98 no te va a dar una ventaja que notes, y a 2 de diciembre de 2026 costaba de media 1,671 €/l frente a 1,475: unos 20 céntimos más por litro, casi 10 euros en un depósito de 50 litros.
+Echa la que indique el fabricante de tu coche. Si tu coche admite gasolina 95, la 98 no te va a dar una ventaja que notes, y hoy, [dato:fecha], cuesta de media [dato:media:g98], frente a [dato:media:g95] de la 95: en un depósito de 50 litros, [dato:deposito:50:g98] frente a [dato:deposito:50:g95].
 
 [gasolina:hoy]
 
@@ -31,3 +31,17 @@ Muchas marcas venden su 95 o su 98 con aditivos de limpieza con nombre propio. S
 ## Lo que sí ahorra
 
 Elegir bien la gasolinera ahorra mucho más que cambiar de 98 a 95: en la misma ciudad hay hasta 70 céntimos por litro de diferencia. Lo tienes explicado en [cuánto cambia el precio de una gasolinera a otra](/blog/cuanto-cambia-el-precio-de-una-gasolinera-a-otra), y puedes buscar las más baratas de tu zona en [Gasolina](/gasolina).
+
+## Preguntas frecuentes
+
+### ¿Qué pasa si echo 95 a un coche que pide 98?
+De forma puntual, en la mayoría de coches modernos no pasa nada grave: el motor se adapta y rinde algo menos. Si el fabricante pide 98, úsala de forma habitual y consulta el manual.
+
+### ¿La 98 limpia el motor?
+La limpieza depende de los aditivos, no del octanaje. Hay gasolinas con aditivos de limpieza tanto de 95 como de 98.
+
+### ¿Cuánto más cuesta llenar con 98?
+Con la media de hoy, 50 litros de 98 cuestan [dato:deposito:50:g98] y de 95, [dato:deposito:50:g95].
+
+### ¿Se puede echar 98 de vez en cuando a un coche de 95?
+Sí, no le hace ningún daño. Solo es más cara.

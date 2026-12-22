@@ -23,3 +23,17 @@ Depende de la velocidad. En ciudad y a poca velocidad, las ventanillas bajadas a
 La calefacción de los coches de combustión aprovecha el calor del motor, así que apenas gasta. Lo que sí tira del aire acondicionado es el modo de desempañar. Te lo contamos en [cómo desempañar los cristales del coche](/blog/como-desempanar-los-cristales-del-coche).
 
 Más trucos en [cómo ahorrar gasolina](/blog/como-ahorrar-gasolina).
+
+## Preguntas frecuentes
+
+### ¿Cuánto gasta el aire acondicionado del coche?
+Depende del coche, del calor y de la temperatura que pidas. En ciudad y con mucho calor es un gasto extra apreciable; en carretera, con el coche ya fresco, es menor.
+
+### ¿Gasta la calefacción?
+En un coche de gasolina o diésel, apenas: aprovecha el calor del motor. Lo que sí gasta es el desempañado, que usa el compresor del aire acondicionado.
+
+### ¿A partir de qué velocidad conviene subir las ventanillas?
+No hay un punto exacto para todos los coches. En autovía, a partir de unos 80 o 90 km/h, las ventanillas bajadas ya frenan bastante: ahí es mejor subirlas y usar el aire con moderación.
+
+### ¿Y en un híbrido o un eléctrico?
+El aire acondicionado tira de la batería y reduce la autonomía, sobre todo en ciudad. En los eléctricos ayuda enfriar el coche mientras está enchufado, antes de salir.

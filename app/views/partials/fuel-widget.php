@@ -79,11 +79,11 @@ $updated = 'Datos del Ministerio a ' . fuel_day_text($d['day']) . '. Se actualiz
     <thead><tr><th scope="col">Marca</th><th scope="col">Gasolineras</th><th scope="col">Gasolina 95</th><th scope="col">Diésel</th></tr></thead>
     <tbody>
     <?php foreach ($d['rows'] as $r): $diff = $d['all']['g95'] !== null && $r['g95'] !== null ? (float) $r['g95'] - (float) $d['all']['g95'] : null; ?>
-      <tr><th scope="row"><?= e(mb_convert_case(mb_strtolower((string) $r['brand']), MB_CASE_TITLE)) ?></th><td><?= (int) $r['n'] ?></td><td><?= e($price($r['g95'])) ?> <small class="<?= ($diff ?? 0) < 0 ? 'is-down' : 'is-up' ?>"><?= e($cents($diff)) ?></small></td><td><?= e($price($r['diesel'])) ?></td></tr>
+      <tr><th scope="row"><a href="<?= e(fuel_brand_url($r['slug'])) ?>"><?= e($r['name']) ?></a></th><td><?= (int) $r['n'] ?></td><td><?= e($price($r['g95'])) ?> <small class="<?= ($diff ?? 0) < 0 ? 'is-down' : 'is-up' ?>"><?= e($cents($diff)) ?></small></td><td><?= e($price($r['diesel'])) ?></td></tr>
     <?php endforeach; ?>
     </tbody>
   </table></div>
-  <p class="fw__note">Península y Baleares, marcas con 60 gasolineras o más, en €/l. Al lado, la diferencia con la media (<?= e($price($d['all']['g95'])) ?>). <?= e($updated) ?></p>
+  <p class="fw__note">Península y Baleares, marcas con 60 gasolineras o más, en €/l. Al lado, la diferencia con la media (<?= e($price($d['all']['g95'])) ?>). <a href="<?= e(url('gasolina/marcas')) ?>">Todas las marcas</a>. <?= e($updated) ?></p>
 
 <?php elseif ($type === 'ciudades'): ?>
   <figcaption class="fw__title">Diferencia entre la gasolinera más barata y la más cara</figcaption>
@@ -119,6 +119,20 @@ $updated = 'Datos del Ministerio a ' . fuel_day_text($d['day']) . '. Se actualiz
     </tbody>
   </table></div>
   <p class="fw__note">Solo ida, con el precio medio en España (<?php foreach ($d['rows'] as $i => $r): ?><?= $i ? ' y ' : '' ?><?= e(mb_strtolower(fuel_name($r['fuel']))) ?> a <?= e($price($r['avg'])) ?> €/l<?php endforeach; ?>). Para ida y vuelta, multiplica por dos. <?= e($updated) ?></p>
+
+<?php elseif ($type === 'impuestos'): $t = $d['tax']; $c2 = fn ($v) => number_format($v * 100, 1, ',', '.') . ' cts'; ?>
+  <figcaption class="fw__title">Cuánto de cada litro son impuestos hoy</figcaption>
+  <div class="table-scroll"><table class="fw__table">
+    <thead><tr><th scope="col"></th><?php foreach ($d['rows'] as $r): ?><th scope="col"><?= e(fuel_name($r['fuel'])) ?></th><?php endforeach; ?></tr></thead>
+    <tbody>
+      <tr><th scope="row">Precio medio</th><?php foreach ($d['rows'] as $r): ?><td><b><?= e($price($r['price'])) ?> €/l</b></td><?php endforeach; ?></tr>
+      <tr><th scope="row">Impuesto sobre hidrocarburos</th><?php foreach ($d['rows'] as $r): ?><td><?= e($c2($r['ieh'])) ?></td><?php endforeach; ?></tr>
+      <tr><th scope="row">IVA (<?= (int) $t['iva'] ?> %)</th><?php foreach ($d['rows'] as $r): ?><td><?= e($c2($r['iva'])) ?></td><?php endforeach; ?></tr>
+      <tr><th scope="row">Total de impuestos</th><?php foreach ($d['rows'] as $r): ?><td><b><?= e($c2($r['taxes'])) ?></b> <small><?= e(number_format($r['taxes'] / $r['price'] * 100, 0, ',', '.')) ?> % del precio</small></td><?php endforeach; ?></tr>
+      <tr><th scope="row">Producto, logística y margen</th><?php foreach ($d['rows'] as $r): ?><td><?= e($c2($r['rest'])) ?></td><?php endforeach; ?></tr>
+    </tbody>
+  </table></div>
+  <p class="fw__note">Media de hoy de la península y Baleares. Impuestos en vigor desde el <?= e(fuel_day_text($t['from'])) ?><?php if ($t['next']): $dg = $t['next']['g95'] - $t['g95']; $dd = $t['next']['diesel'] - $t['diesel']; ?>. Desde el <?= e(fuel_day_text($t['next']['from'])) ?>, el impuesto de la gasolina <?= abs($dg) < 0.0005 ? 'no cambia' : ($dg > 0 ? 'sube ' : 'baja ') . e($c2(abs($dg))) . ' por litro' ?> y el del gasóleo <?= abs($dd) < 0.0005 ? 'no cambia' : ($dd > 0 ? 'sube ' : 'baja ') . e($c2(abs($dd))) . ' por litro' ?>, más el IVA<?php endif; ?>. <?= e($updated) ?></p>
 
 <?php elseif ($type === 'ruta'): ?>
   <figcaption class="fw__title">Precio medio en las provincias del camino</figcaption>

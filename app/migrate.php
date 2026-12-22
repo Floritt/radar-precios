@@ -5,7 +5,7 @@ declare(strict_types=1);
  * Cambios de base de datos posteriores a la instalación. Se aplican solos una vez, en la primera
  * petición o tarea cron tras subir una versión nueva. schema_version en settings guarda el último aplicado.
  */
-const SCHEMA_VERSION = 10;
+const SCHEMA_VERSION = 11;
 
 function ensure_schema(): void
 {
@@ -204,6 +204,12 @@ function ensure_schema(): void
     // v10: precio del AdBlue en cada gasolinera.
     try {
         db()->exec('ALTER TABLE fuel_stations ADD COLUMN adblue ' . ($mysql ? 'DECIMAL(6,3)' : 'REAL') . ' NULL');
+    } catch (Throwable $e) {
+        // La columna ya existe.
+    }
+    // v11: cuándo se importó por última vez un artículo de content/ (para saber si se ha editado después en el panel).
+    try {
+        db()->exec('ALTER TABLE posts ADD COLUMN imported_at ' . ($mysql ? 'DATETIME' : 'TEXT') . ' NULL');
     } catch (Throwable $e) {
         // La columna ya existe.
     }

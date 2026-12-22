@@ -13,7 +13,7 @@ $showProduct = $product && $product['status'] === 'published';
     </nav>
     <?php if ($isDraft): ?><p class="draft-note">Borrador: solo lo ves tú porque has entrado en el panel.</p><?php endif; ?>
     <h1><?= e($post['title']) ?></h1>
-    <?php if ($post['excerpt']): ?><p class="art__lead"><?= e($post['excerpt']) ?></p><?php endif; ?>
+    <?php if ($post['excerpt']): ?><p class="art__lead"><?= e(fuel_inline((string) $post['excerpt'])) ?></p><?php endif; ?>
     <p class="byline">
       <?= $post['author'] ? 'Por <strong>' . e($post['author']) . '</strong>. ' : '' ?><?= e(date_es($post['published_at'] ?: $post['created_at'])) ?><?php if ($post['updated_at'] && substr($post['updated_at'], 0, 10) > substr((string) $post['published_at'], 0, 10)): ?>, actualizado el <?= e(date_es($post['updated_at'])) ?><?php endif; ?>. <?= reading_minutes($post['body']) ?> min de lectura.
     </p>
@@ -50,6 +50,15 @@ $showProduct = $product && $product['status'] === 'published';
         </nav>
       <?php endif; ?>
       <div class="prose"><?= $bodyHtml ?></div>
+      <?php if (fuel_enabled() && mail_enabled() && (str_contains((string) $post['body'], '[gasolina:') || str_contains((string) $post['body'], '](/gasolina'))): ?>
+      <aside class="follow-cta">
+        <div>
+          <strong>¿Quieres saber cuándo baja en tu zona?</strong>
+          <p>Te escribimos cuando la gasolina o el diésel bajen en tu código postal, tu municipio o tu provincia. Gratis.</p>
+        </div>
+        <a class="btn btn--buy" href="<?= e(url('gasolina/avisos')) ?>"><?= icon('bell') ?> Crear aviso</a>
+      </aside>
+      <?php else: ?>
       <aside class="follow-cta">
         <div>
           <strong>¿Ya sabes cuál quieres?</strong>
@@ -57,6 +66,7 @@ $showProduct = $product && $product['status'] === 'published';
         </div>
         <a class="btn btn--buy" href="<?= e(url('seguir')) ?>">Seguir un precio</a>
       </aside>
+      <?php endif; ?>
     </article>
 
     <aside<?= $showProduct ? '' : ' class="sticky"' ?>>

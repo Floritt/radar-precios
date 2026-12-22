@@ -29,3 +29,17 @@ Es el octanaje, no tiene que ver con estas etiquetas. Una gasolina 95 o 98 puede
 ## Lo que no debes hacer
 
 Nunca eches gasolina en un diésel ni diésel en un coche de gasolina. Si te pasa, mira [qué pasa si echas gasolina a un diésel](/blog/que-pasa-si-echo-gasolina-a-un-diesel).
+
+## Preguntas frecuentes
+
+### ¿Qué es la gasolina E10?
+Gasolina con hasta un 10 % de bioetanol. Puede ser de 95 o de 98 octanos.
+
+### ¿Mi coche admite E10?
+La mayoría de los coches de gasolina de los últimos años, sí. Míralo en la tapa del depósito o en el manual, y si tienes dudas, pregunta al fabricante.
+
+### ¿Qué es el diésel XTL?
+Gasóleo sintético o renovable, como el HVO. Solo puedes usarlo si tu coche lo admite: lo verás con la etiqueta XTL en la tapa del depósito o en el manual.
+
+### ¿Qué significa el rombo?
+Que es un combustible gaseoso: autogás (GLP), gas natural comprimido o licuado (GNC y GNL) o hidrógeno.

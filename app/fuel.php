@@ -793,7 +793,39 @@ function fuel_build_day(array $list, string $day): array
 
 /* ---------- Datos para los artículos: [gasolina:hoy], [gasolina:dias], [gasolina:meses], ... ---------- */
 
-const FUEL_WIDGETS = ['hoy', 'dias', 'meses', 'anio', 'provincias', 'marcas', 'ciudades', 'deposito', 'viaje', 'ruta'];
+const FUEL_WIDGETS = ['hoy', 'dias', 'meses', 'anio', 'provincias', 'marcas', 'ciudades', 'deposito', 'viaje', 'ruta', 'impuestos'];
+
+/**
+ * Impuestos de los carburantes en la península y Baleares, por periodos: [desde, impuesto sobre hidrocarburos de la
+ * gasolina 95 en €/l, el del gasóleo, IVA en %]. En 2026 se rebajaron por la crisis de Oriente Medio (RDL 7/2026,
+ * 18/2026 y 25/2026) y la rebaja se prorrogó a enero de 2027 (Consejo de Ministros del 21 de diciembre de 2026).
+ * Desde febrero de 2027 vuelven los tipos normales si no hay otra prórroga.
+ */
+const FUEL_TAX_PERIODS = [
+    ['2000-01-01', 0.47269, 0.379, 21],
+    ['2026-03-22', 0.359, 0.330, 10],
+    ['2026-07-01', 0.32269, 0.229, 21],
+    ['2026-08-01', 0.37269, 0.279, 21],
+    ['2026-09-01', 0.42269, 0.179, 21],
+    ['2026-10-01', 0.27269, 0.179, 21],
+    ['2027-01-01', 0.32269, 0.179, 21],
+    ['2027-02-01', 0.47269, 0.379, 21],
+];
+
+/** Impuestos vigentes un día: ['from' => día, 'g95' => €/l, 'diesel' => €/l, 'iva' => %, 'next' => periodo siguiente o null]. */
+function fuel_taxes_on(string $day): array
+{
+    $cur = FUEL_TAX_PERIODS[0];
+    $next = null;
+    foreach (FUEL_TAX_PERIODS as $i => $p) {
+        if ($p[0] <= $day) {
+            $cur = $p;
+            $next = FUEL_TAX_PERIODS[$i + 1] ?? null;
+        }
+    }
+    $fmt = fn ($p) => $p ? ['from' => $p[0], 'g95' => $p[1], 'diesel' => $p[2], 'iva' => $p[3]] : null;
+    return $fmt($cur) + ['next' => $fmt($next)];
+}
 
 /** Datos de un bloque de gasolina para un artículo, o null si no hay datos. Se calculan al mostrar la página. */
 function fuel_widget_data(string $type, string $arg = ''): ?array
@@ -886,13 +918,28 @@ function fuel_widget_data(string $type, string $arg = ''): ?array
             return $rows ? ['day' => $last, 'rows' => $rows] : null;
 
         case 'marcas':
-            $rows = rows("SELECT UPPER(TRIM(name)) AS brand, COUNT(*) AS n, AVG(g95) AS g95, AVG(diesel) AS diesel FROM fuel_stations s
-                WHERE active = 1 AND " . fuel_low_tax_where(false) . " GROUP BY UPPER(TRIM(name)) HAVING COUNT(*) >= 60 ORDER BY AVG(g95) ASC");
+            // Las mismas cuentas que /gasolina/marcas: marcas con al menos 60 gasolineras con precio en la península y Baleares.
+            $rows = array_values(array_filter(fuel_brands(), fn ($b) => $b['g95'] !== null && $b['g95_n'] >= 60));
             if (!$rows) {
                 return null;
             }
-            $all = row("SELECT AVG(g95) AS g95, AVG(diesel) AS diesel FROM fuel_stations s WHERE active = 1 AND " . fuel_low_tax_where(false));
-            return ['day' => $last, 'rows' => array_slice($rows, 0, 18), 'all' => $all];
+            usort($rows, fn ($a, $b) => $a['g95'] <=> $b['g95']);
+            return ['day' => $last, 'rows' => array_slice($rows, 0, 18), 'all' => ['g95' => $rows[0]['g95_all'], 'diesel' => $rows[0]['diesel_all']]];
+
+        case 'impuestos':
+            // Cuánto de cada litro son impuestos, con la media de hoy de la península y Baleares.
+            $tax = fuel_taxes_on($last);
+            $rows = [];
+            foreach (['g95', 'diesel'] as $f) {
+                $r = row('SELECT SUM(avg * stations) / SUM(stations) AS p FROM fuel_stats WHERE day = ? AND fuel = ? AND province_id > 0 AND province_id NOT IN (' . implode(', ', FUEL_LOW_TAX) . ')', [$last, $f]);
+                if (!$r || $r['p'] === null) {
+                    continue;
+                }
+                $p = (float) $r['p'];
+                $iva = $p * $tax['iva'] / (100 + $tax['iva']);
+                $rows[] = ['fuel' => $f, 'price' => $p, 'ieh' => $tax[$f], 'iva' => $iva, 'taxes' => $tax[$f] + $iva, 'rest' => $p - $tax[$f] - $iva];
+            }
+            return $rows ? ['day' => $last, 'rows' => $rows, 'tax' => $tax] : null;
 
         case 'ciudades':
             $rows = rows("SELECT m.id, m.name, m.slug, m.province_id, COUNT(*) AS n, MIN(s.g95) AS lo, AVG(s.g95) AS avg, MAX(s.g95) AS hi FROM fuel_stations s

@@ -31,3 +31,21 @@ En gasolineras, talleres, tiendas de recambios y por internet, en garrafas. Much
 ## Si se enciende el aviso
 
 Rellénalo en cuanto puedas. Si el aviso no se apaga tras rellenar, puede ser un fallo del sistema: llévalo al taller. Más sobre avisos del cuadro en [qué hacer si se enciende un testigo del coche](/blog/que-hacer-si-se-enciende-un-testigo-del-coche).
+
+## Cuánto cuesta y dónde es más barato
+
+En el surtidor suele salir más barato por litro que en garrafa. Muchas gasolineras comunican al Ministerio el precio de su AdBlue: cuando lo hacen, lo verás en la ficha de la gasolinera, junto al del gasóleo. Búscalas en [Gasolina](/gasolina).
+
+## Preguntas frecuentes
+
+### ¿Cuánto AdBlue gasta un coche?
+Mucho menos que combustible: en muchos turismos, del orden de un litro cada mil kilómetros, según el coche y la forma de conducir. El manual da la capacidad del depósito.
+
+### ¿Qué pasa si me quedo sin AdBlue?
+El coche avisa con antelación. Si se agota, en muchos modelos no podrás volver a arrancar el motor hasta rellenarlo.
+
+### ¿Vale cualquier marca de AdBlue?
+Sí, siempre que cumpla la norma ISO 22241: lo pone en la garrafa o en el surtidor.
+
+### ¿Lo llevan los coches de gasolina?
+No. Solo lo usan los diésel con sistema de reducción catalítica selectiva, que es el que lo inyecta en el escape.

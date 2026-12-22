@@ -2,9 +2,9 @@
 title: ¿Cuánto cuesta llenar el depósito?
 seo_title: Cuánto cuesta llenar el depósito de gasolina
 type: blog
-excerpt: Con los precios de principios de diciembre de 2026, unos 74 euros por 50 litros de gasolina 95 y 85 de diésel de media. En las gasolineras más baratas, bastante menos.
+excerpt: Con la media de hoy, unos [dato:deposito:50:g95:redondo] por 50 litros de gasolina 95 y [dato:deposito:50:diesel:redondo] de diésel. En las gasolineras más baratas, bastante menos.
 ---
-Llenar un depósito de 50 litros costaba unos 74 euros de gasolina 95 y unos 85 euros de diésel con la media de España del 2 de diciembre de 2026. En las 100 gasolineras más baratas de la península y Baleares salía por unos 59 y 72 euros.
+Llenar un depósito de 50 litros cuesta hoy, [dato:fecha], [dato:deposito:50:g95] de gasolina 95 y [dato:deposito:50:diesel] de diésel con la media de España. En las gasolineras más baratas de la península y Baleares sale bastante menos: lo tienes en la tabla.
 
 [gasolina:deposito]
 
@@ -29,3 +29,28 @@ Más detalles en [cuánto cambia el precio de una gasolinera a otra](/blog/cuant
 [gasolina:hoy]
 
 Busca tu municipio o código postal en [Gasolina](/gasolina) para ver qué te costaría llenar en las gasolineras de tu zona. Las tablas de este artículo se actualizan solas cada día.
+
+## Cuánto cabe en el depósito
+
+| Tipo de coche | Depósito habitual |
+|---|---|
+| Utilitario | de 35 a 45 litros |
+| Compacto | de 45 a 55 litros |
+| Berlina o SUV mediano | de 50 a 65 litros |
+| SUV grande o furgoneta | de 60 a 80 litros |
+
+Son cifras orientativas: la de tu coche está en el manual y en la ficha técnica.
+
+## Preguntas frecuentes
+
+### ¿Cuánto cuesta llenar el depósito hoy?
+Con la media de España, [dato:deposito:50:g95] por 50 litros de gasolina 95 y [dato:deposito:50:diesel] por 50 litros de diésel. En tu provincia puede salir algo más o algo menos: mírala en [Gasolina](/gasolina).
+
+### ¿Es mejor llenar el depósito o echar poco cada vez?
+Llenar cuando el precio es bueno ahorra más que repostar a menudo donde te pille. Echar poco no ahorra combustible de forma apreciable: el peso de medio depósito apenas cambia el consumo.
+
+### ¿Por qué el surtidor salta antes de que esté lleno?
+Es el sistema que corta el suministro cuando el combustible llega a la boca de llenado. No sigas echando después del primer corte: el depósito necesita algo de espacio para que el combustible se dilate.
+
+### ¿Cuántos kilómetros hago con un depósito?
+Litros del depósito × 100 / consumo cada 100 km. Con 50 litros y un consumo de 6 litros, unos 830 km. Lo explicamos en [cómo calcular el consumo de mi coche](/blog/como-calcular-el-consumo-de-mi-coche).

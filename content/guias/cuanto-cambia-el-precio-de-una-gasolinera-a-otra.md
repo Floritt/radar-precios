@@ -35,3 +35,24 @@ Entre la provincia más barata y la más cara de la península hay unos 15 cént
 3. Si sueles repostar en la misma, crea un aviso en su ficha para saber cuándo baja.
 
 La tabla de arriba usa los municipios con más gasolineras y se actualiza sola cada día.
+
+## Por qué hay tanta diferencia
+
+- **Dónde está.** Las de autovía y las del centro de las ciudades suelen ser más caras; las de polígonos y entradas de los pueblos, más baratas.
+- **Si tiene personal.** Las automáticas ahorran costes y suelen cobrar menos.
+- **La marca y los servicios.** Tienda, lavado o programas de puntos se pagan de alguna forma. Mira el [precio por marca](/gasolina/marcas).
+- **La competencia de alrededor.** Donde hay varias gasolineras cerca, los precios suelen ajustarse más.
+
+## Preguntas frecuentes
+
+### ¿Es peor la gasolina de las gasolineras baratas?
+No. Todos los carburantes que se venden en España cumplen las mismas especificaciones técnicas. Las diferencias de precio vienen de los costes y del margen de cada gasolinera.
+
+### ¿Por qué son más caras las gasolineras de autovía?
+Suelen tener menos competencia cerca, abrir las 24 horas con personal y ofrecer más servicios. Si puedes, reposta antes de salir o en un pueblo cercano a la autovía.
+
+### ¿Cada cuánto cambian los precios?
+Lo decide cada gasolinera: muchas los cambian varias veces por semana y algunas, varias veces al día. Por eso actualizamos los precios cada hora.
+
+### ¿Cómo encuentro la más barata cerca de mí?
+Busca tu municipio o código postal en [Gasolina](/gasolina) o pulsa «Cerca de mí». En la ficha de cada gasolinera salen también las más baratas a menos de 5 km.

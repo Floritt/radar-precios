@@ -25,3 +25,17 @@ Otro consejo habitual es no esperar a la reserva para que se evapore menos combu
 Datos de diciembre de 2026. Más detalles en [qué día es más barato echar gasolina](/blog/que-dia-es-mas-barato-echar-gasolina) y [cuánto cambia el precio de una gasolinera a otra](/blog/cuanto-cambia-el-precio-de-una-gasolinera-a-otra).
 
 [gasolina:ciudades]
+
+## Preguntas frecuentes
+
+### ¿Influye el calor en lo que echo?
+Muy poco. El combustible está en depósitos enterrados y llega al surtidor casi a la misma temperatura a cualquier hora.
+
+### ¿Es mejor repostar con el depósito a medias?
+Para el precio, da igual. Lo que conviene es no apurar la reserva y repostar cuando encuentres un buen precio.
+
+### ¿A qué hora cambian los precios las gasolineras?
+Cada una decide cuándo, y algunas los cambian varias veces al día. Por eso actualizamos los datos cada hora.
+
+### Entonces, ¿cuándo es mejor repostar?
+Cuando estés en una gasolinera barata de tu zona y el precio no esté en máximos. En la página de tu provincia, el aviso de arriba te dice si hoy está barato frente a los últimos 90 días.

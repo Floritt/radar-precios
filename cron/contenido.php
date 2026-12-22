@@ -127,13 +127,16 @@ foreach ($files as $file) {
     }
     [$meta, $body] = $md;
     $slug = $meta['slug'] ?? basename($file, '.md');
-    $existing = row('SELECT id, title, excerpt, seo_title, body, created_at, updated_at FROM posts WHERE slug = ?', [$slug]);
+    $existing = row('SELECT id, title, excerpt, seo_title, body, created_at, updated_at, imported_at FROM posts WHERE slug = ?', [$slug]);
     $seoTitle = trim((string) ($meta['seo_title'] ?? '')) ?: null;
     if ($existing) {
         // Con --actualizar se refrescan los artículos que nadie ha tocado desde el panel.
         $changed = $existing['body'] !== $body || $existing['title'] !== ($meta['title'] ?? $slug) || (string) $existing['excerpt'] !== ($meta['excerpt'] ?? '') || $existing['seo_title'] !== $seoTitle;
-        if ($update && $existing['updated_at'] === $existing['created_at'] && $changed) {
-            q('UPDATE posts SET title = ?, seo_title = ?, excerpt = ?, body = ? WHERE id = ?', [$meta['title'] ?? $slug, $seoTitle, $meta['excerpt'] ?? '', $body, (int) $existing['id']]);
+        // Sin tocar desde el panel: la última edición es la de la importación (o la de su alta, si es anterior a imported_at).
+        $untouched = $existing['imported_at'] ? (string) $existing['updated_at'] <= (string) $existing['imported_at'] : $existing['updated_at'] === $existing['created_at'];
+        if ($update && $untouched && $changed) {
+            $at = now();
+            q('UPDATE posts SET title = ?, seo_title = ?, excerpt = ?, body = ?, updated_at = ?, imported_at = ? WHERE id = ?', [$meta['title'] ?? $slug, $seoTitle, $meta['excerpt'] ?? '', $body, $at, $at, (int) $existing['id']]);
             echo "Actualizado: $slug\n";
         }
         continue;
@@ -155,6 +158,7 @@ foreach ($files as $file) {
         'published_at' => $at,
         'created_at' => $at,
         'updated_at' => $at,
+        'imported_at' => $at,
     ]);
     $added++;
     echo "Publicado: $slug\n";

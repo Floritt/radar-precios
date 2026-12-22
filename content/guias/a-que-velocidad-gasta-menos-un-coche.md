@@ -24,3 +24,36 @@ Usa el consumo instantáneo del ordenador de a bordo en un tramo llano de autov�
 ## Lo que te ahorra
 
 Con la [tabla de coste de un viaje](/blog/como-calcular-cuanto-cuesta-un-viaje-en-coche) puedes ver lo que supone cada litro de diferencia cada 100 km. Y tienes más trucos en [cómo ahorrar gasolina](/blog/como-ahorrar-gasolina).
+
+## La resistencia del aire, en números
+
+La fuerza con la que el aire frena el coche crece con el cuadrado de la velocidad. Por cada kilómetro recorrido, esto es lo que frena el aire frente a ir a 100 km/h:
+
+| Velocidad | Resistencia del aire por km |
+|---|---|
+| 80 km/h | 64 % |
+| 90 km/h | 81 % |
+| 100 km/h | 100 % |
+| 110 km/h | 121 % |
+| 120 km/h | 144 % |
+| 130 km/h | 169 % |
+
+No es el consumo total, porque también cuentan el rozamiento de las ruedas y el rendimiento del motor, pero explica por qué a partir de 100 km/h cada 10 km/h de más se notan tanto.
+
+## Un ejemplo con el precio de hoy
+
+Si en un viaje de 300 km tu coche gasta 7 litros cada 100 km a 120 km/h y 6 litros a 100 km/h, la diferencia son 3 litros: con la media de hoy, unos [dato:viaje:300:1:g95] de gasolina 95. A cambio, tardas una media hora más.
+
+## Preguntas frecuentes
+
+### ¿Se gasta menos a 100 que a 120 km/h?
+Sí, en casi todos los coches. A 120 km/h el aire frena un 44 % más por kilómetro que a 100, y eso se nota en el consumo. Cuánto exactamente depende del coche: compruébalo con el consumo instantáneo en un tramo llano.
+
+### ¿El control de crucero ahorra gasolina?
+En llano, sí, porque mantiene la velocidad constante sin acelerones. En carreteras con muchas subidas y bajadas puede gastar algo más que un conductor que se anticipa, porque acelera para no perder velocidad en las cuestas.
+
+### ¿En qué marcha se gasta menos?
+En la más larga que el motor admita sin ir forzado, es decir, sin vibraciones ni tirones. Ir a pocas revoluciones con suavidad gasta menos que llevar una marcha corta a muchas vueltas.
+
+### ¿Gasta más un coche en ciudad o en carretera?
+Un coche de gasolina o diésel suele gastar más en ciudad, por los arranques y las paradas. Los híbridos son la excepción: recuperan energía al frenar y en ciudad pueden gastar menos que en autovía.

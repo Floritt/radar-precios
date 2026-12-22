@@ -8,7 +8,7 @@ require_once APP . '/lib/Parsedown.php';
  * Atajos disponibles, cada uno en su propia línea:
  *   [producto:slug-del-producto]         Ficha con precio y botones de compra
  *   [comparativa:slug-uno,slug-dos,...]  Tabla comparando varios productos
- *   [gasolina:hoy|dias|meses|anio|provincias|marcas|ciudades|deposito]  Datos de gasolina al día
+ *   [gasolina:hoy|dias|meses|anio|provincias|marcas|ciudades|deposito|impuestos]  Datos de gasolina al día
  *   [gasolina:viaje:621]  Coste de un viaje de 621 km   [gasolina:ruta:28-19-50]  Precio por provincia del camino
  */
 function render_markdown(?string $text): string
@@ -52,6 +52,9 @@ function render_markdown(?string $text): string
     };
     $html = preg_replace_callback('~<p>\[amazon:([^\]|<]{2,90})(?:\|([^\]<]{1,90}))?\]</p>~u', fn ($m) => $amazon($m, true), $html) ?? $html;
     $html = preg_replace_callback('~\[amazon:([^\]|<]{2,90})(?:\|([^\]<]{1,90}))?\]~u', fn ($m) => $amazon($m, false), $html) ?? $html;
+
+    // [dato:...]: cifras de gasolina del día dentro del texto.
+    $html = fuel_inline($html);
 
     // Cada h2 recibe un id para poder enlazarlo desde el índice del artículo.
     $seen = [];

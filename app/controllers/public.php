@@ -247,7 +247,7 @@ function page_post(string $slug): void
         'picks' => $picks,
         'meta' => meta([
             'title' => post_seo_title($post),
-            'description' => excerpt($post['excerpt'] ?: (string) $post['body'], 155),
+            'description' => excerpt(fuel_inline((string) ($post['excerpt'] ?: $post['body'])), 155),
             'image' => $post['cover_path'] ? absolute_url('uploads/' . $post['cover_path']) : null,
             'type' => 'article',
             'noindex' => $post['status'] !== 'published',

@@ -61,6 +61,7 @@ const FUELS = [
     'g98' => ['Gasolina 98', 'Precio Gasolina 98 E5'],
     'diesel_plus' => ['Diésel premium', 'Precio Gasoleo Premium'],
     'glp' => ['Autogás (GLP)', 'Precio Gases licuados del petróleo'],
+    'adblue' => ['AdBlue', 'Precio Adblue'],
 ];
 
 /** Los tres que tienen pestaña y gráfico. */
@@ -119,6 +120,13 @@ function fuel_key(?string $k): string
 function fuel_name(string $k): string
 {
     return FUELS[$k][0] ?? $k;
+}
+
+/** Nombre en minúscula para usar dentro de una frase: «gasolina 95», «autogás (GLP)», «AdBlue». */
+function fuel_name_lc(string $k): string
+{
+    $n = fuel_name($k);
+    return $k === 'adblue' ? $n : mb_strtolower(mb_substr($n, 0, 1)) . mb_substr($n, 1);
 }
 
 /** «la gasolina 95» o «el diésel», con su artículo. */

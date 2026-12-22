@@ -342,10 +342,12 @@ function fuel_history_month_page(string $ym): void
 function fuel_calc_page(): void
 {
     fuel_require();
-    $prices = ['es' => fuel_today_avgs(0)];
-    foreach (array_keys(FUEL_PROVINCES) as $pid) {
-        $prices['p' . $pid] = fuel_today_avgs($pid);
+    // Medias del último día de todas las zonas de una vez.
+    $prices = [];
+    foreach (rows("SELECT province_id, fuel, avg FROM fuel_stats WHERE day = ? AND fuel IN ('g95', 'diesel', 'g98')", [fuel_last_day()]) as $r) {
+        $prices[(int) $r['province_id'] === 0 ? 'es' : 'p' . (int) $r['province_id']][$r['fuel']] = round((float) $r['avg'], 3);
     }
+    $prices += ['es' => []];
     $GLOBALS['track'] = ['fcalc', 0];
     render('fuel-calc', [
         'meta' => meta([

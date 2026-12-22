@@ -117,7 +117,7 @@ unset($m);
 $pdo = db();
 $pdo->beginTransaction();
 try {
-    fuel_upsert('fuel_stations', ['id', 'name', 'address', 'cp', 'locality', 'muni_id', 'province_id', 'lat', 'lng', 'schedule', 'g95', 'diesel', 'g98', 'diesel_plus', 'glp', 'active', 'updated_at'], ['id'], array_values($stations));
+    fuel_upsert('fuel_stations', ['id', 'name', 'address', 'cp', 'locality', 'muni_id', 'province_id', 'lat', 'lng', 'schedule', 'g95', 'diesel', 'g98', 'diesel_plus', 'glp', 'adblue', 'active', 'updated_at'], ['id'], array_values($stations));
     // Las que ya no aparecen en el listado se dejan de mostrar.
     q('UPDATE fuel_stations SET active = 0 WHERE updated_at < ?', [$at]);
     q('UPDATE fuel_munis SET stations = 0');

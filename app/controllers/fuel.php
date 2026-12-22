@@ -411,7 +411,7 @@ function fuel_station_faqs(array $s, array $rank, array $x): array
     $prices = [];
     foreach (FUELS as $f => [$fname]) {
         if ($s[$f] !== null) {
-            $prices[] = mb_strtolower($fname) . ' a ' . fuel_money($s[$f]);
+            $prices[] = fuel_name_lc($f) . ' a ' . fuel_money($s[$f]);
         }
     }
     if ($prices) {

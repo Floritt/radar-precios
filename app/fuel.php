@@ -981,5 +981,7 @@ function fuel_missing_days(int $back = 10): array
 /** Último día con precios guardados (AAAA-MM-DD) o ''. */
 function fuel_last_day(): string
 {
-    return substr((string) val('SELECT MAX(day) FROM fuel_stats WHERE province_id = 0'), 0, 10);
+    static $day = null;
+    // Se guarda en la petición: muchas páginas lo piden varias veces (y dentro de bucles).
+    return $day ??= substr((string) val('SELECT day FROM fuel_stats WHERE province_id = 0 ORDER BY day DESC LIMIT 1'), 0, 10);
 }

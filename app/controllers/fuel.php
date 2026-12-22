@@ -69,12 +69,14 @@ function fuel_province(string $pslug): void
         $best[$f] = fuel_stations($where, [$pid], $f, 1)[0] ?? null;
     }
     $ranked = fuel_province_munis_ranked($pid, $fuel, 2);
+    $year = substr(fuel_last_day(), 0, 4);
+    $thisYear = array_filter($daily, fn ($d) => substr($d, 0, 4) === $year, ARRAY_FILTER_USE_KEY);
     $x = [
         'best' => $best,
         'ranked' => $ranked,
         'position' => ['g95' => fuel_province_position($pid, 'g95'), 'diesel' => fuel_province_position($pid, 'diesel')],
-        'monthly' => fuel_monthly(array_filter($daily, fn ($d) => substr($d, 0, 4) === substr(fuel_last_day(), 0, 4), ARRAY_FILTER_USE_KEY)),
-        'extremes' => fuel_extremes(array_filter($daily, fn ($d) => substr($d, 0, 4) === substr(fuel_last_day(), 0, 4), ARRAY_FILTER_USE_KEY)),
+        'monthly' => fuel_monthly($thisYear),
+        'extremes' => fuel_extremes($thisYear),
         'weekdays' => fuel_weekday_pattern($daily),
         'brands' => fuel_area_brands($where, [$pid], $fuel, 3),
         'h24' => (int) val('SELECT COUNT(*) FROM fuel_stations s WHERE s.active = 1 AND ' . fuel_24h_sql() . ' AND s.province_id = ?', [$pid]),
